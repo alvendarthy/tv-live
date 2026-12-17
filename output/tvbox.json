@@ -1,0 +1,316 @@
+{
+  "lives": [
+    {
+      "name": "全部频道（探活版）",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/live.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "全部频道（完整版）",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/full.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "央视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/cctv.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "卫视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/satellite.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "地方",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/local.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "体育",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/sports.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "影视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/movies.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "少儿",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/kids.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "纪录",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/documentary.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "音乐戏曲",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/music.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "国际",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/international.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "咪咕",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/migu.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "4K/8K",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/4k.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "春晚轮播",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/gala.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "其他",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/other.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·新闻",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-news.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·体育",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-sports.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·影视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-movies.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·少儿",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-kids.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·纪录",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-documentary.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·音乐戏曲",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-music.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·综合",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-general.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·娱乐",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-entertainment.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·剧集",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-series.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·动画",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-animation.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·喜剧",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-comedy.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·科学",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-science.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·生活",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-lifestyle.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·财经商业",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-business.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·美食",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-cooking.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·旅行",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-travel.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·天气",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-weather.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·教育",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-education.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·购物",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-shop.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·户外",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-outdoor.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·休闲",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-relax.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·政务",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-legislative.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·家庭",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-family.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    },
+    {
+      "name": "海外·其他",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-other.m3u",
+      "playerType": 1,
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+    }
+  ]
+}
