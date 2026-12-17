@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Scheduled scan on aiserver: aggregate + probe (CN vantage), push if changed.
 
-Run by the Muse cron job every 2 hours (SSH to aiserver, user codex).
+Run by the aiserver systemd user timer every 2 hours (user muse).
 Deterministic end to end: prints one JSON summary whose notify_text is
 the exact message to post (empty = stay silent). Exits 0 with the JSON
 even on failure so the caller can report the encoded error.
@@ -54,7 +54,8 @@ def tail(text, n=400):
 
 def main():
     summary = {"changed": False, "pushed": False, "commit": "", "channels": 0,
-               "lines": 0, "lines_live": 0, "lines_dead": 0, "probe": {},
+               "lines": 0, "lines_live": 0, "lines_dead": 0,
+               "live_emitted_lines": 0, "full_emitted_lines": 0, "probe": {},
                "notify_text": "", "error": ""}
     lock_path = os.path.join(REPO, ".scan.lock")
     lock_file = open(lock_path, "w")
@@ -89,6 +90,9 @@ def main():
         summary["lines"] = totals.get("lines", 0)
         summary["lines_live"] = totals.get("lines_live", 0)
         summary["lines_dead"] = totals.get("lines_dead", 0)
+        emitted = {i.get("path"): i for i in report.get("emitted", [])}
+        summary["live_emitted_lines"] = emitted.get("live.m3u", {}).get("lines", 0)
+        summary["full_emitted_lines"] = emitted.get("full.m3u", {}).get("lines", 0)
         summary["probe"] = report.get("probe", {})
     except Exception as exc:
         summary["error"] = f"report read failed: {exc}"

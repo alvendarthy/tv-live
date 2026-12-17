@@ -154,7 +154,9 @@ def emit_all(channels_by_region: dict, resolver, settings: dict, out_dir: str,
             return
         _write(os.path.join(out_dir, rel_name + ".m3u"), m3u)
         emitted.append({"name": name, "path": rel_name + ".m3u",
-                        "channels": m3u.count("#EXTINF")})
+                        "lines": m3u.count("#EXTINF"),
+                        "channels": len({l.rsplit(",", 1)[-1] for l in m3u.splitlines()
+                                          if l.startswith("#EXTINF")})})
         _write(os.path.join(out_dir, rel_name + ".txt"),
                render_txt(channels, resolver, settings, use_cap,
                           verified_only=verified_only, include_dead=include_dead))
@@ -171,7 +173,9 @@ def emit_all(channels_by_region: dict, resolver, settings: dict, out_dir: str,
     # verified first by sort), full = unfiltered (every line incl. dead).
     # Users pick either. 403/timeout lines stay in live after verified
     # ones since they may play on other networks.
-    full_cap = int(settings.get("full_max_lines_per_channel", 30))
+    # full is unfiltered and uncapped by default (0 = no per-channel cap
+    # in cap_lines); a positive setting re-imposes a cap if ever wanted.
+    full_cap = int(settings.get("full_max_lines_per_channel", 0))
     emit_playlist("live", all_channels, "全部频道（探活版）")
     emit_playlist("full", all_channels, "全部频道（完整版）",
                   cap=full_cap, include_dead=True)
@@ -232,8 +236,15 @@ def _emit_reports(report: dict, emitted: list, settings: dict, out_dir: str):
     lines.append("")
     lines.append(f"- 生成时间：{report.get('generated_at_beijing', '')}（{report.get('generated_at_utc', '')}）")
     totals = report.get("totals", {})
-    lines.append(f"- 频道总数：{totals.get('channels', 0)}，线路总数：{totals.get('lines', 0)}"
-                 f"（探活通过 {totals.get('lines_live', 0)} 条进 live，失效 {totals.get('lines_dead', 0)} 条仅在 full 中保留）")
+    by_path = {item.get("path"): item for item in emitted}
+    live_item = by_path.get("live.m3u", {})
+    full_item = by_path.get("full.m3u", {})
+    lines.append(f"- 合并结果：{totals.get('channels', 0)} 个频道、{totals.get('lines', 0)} 条线路"
+                 f"（其中确认失效 {totals.get('lines_dead', 0)} 条）")
+    lines.append(f"- live.m3u 实际收录：{live_item.get('channels', 0)} 个频道、{live_item.get('lines', 0)} 条线路"
+                 f"（剔除确认失效线路，每频道上限 {settings.get('max_lines_per_channel', 10)} 条）")
+    lines.append(f"- full.m3u 实际收录：{full_item.get('channels', 0)} 个频道、{full_item.get('lines', 0)} 条线路"
+                 "（全部线路，不设每频道上限，含确认失效线路）")
     by_region = totals.get("by_region", {})
     if by_region:
         parts = [f"{r} {v.get('channels', 0)} 频道" for r, v in by_region.items()]
@@ -269,10 +280,10 @@ def _emit_reports(report: dict, emitted: list, settings: dict, out_dir: str):
     _write(os.path.join(out_dir, "report.md"), "\n".join(lines) + "\n")
 
     idx = ["# 订阅索引", ""]
-    idx.append("把下面任一地址填入 TVBox/影视仓的直播源或配置地址即可。live.m3u 是探活版（剔除确认失效线路、可播线路优先，探活在国内网络执行），full.m3u 是未过滤完整版（全部线路）；两者都包含全部频道（国内 + 海外），海外频道以「海外·类别」分组。")
+    idx.append("把下面任一地址填入 TVBox/影视仓的直播源或配置地址即可。live.m3u 是探活版（剔除确认失效线路、可播线路优先，探活在国内网络执行，每频道上限 10 条），full.m3u 是未过滤完整版（全部线路，不设每频道上限，含确认失效线路）；两者都包含全部频道（国内 + 海外），海外频道以「海外·类别」分组。")
     idx.append("")
     for item in emitted:
-        idx.append(f"- **{item['name']}**（{item['channels']} 条线路）")
+        idx.append(f"- **{item['name']}**（{item['channels']} 个频道 · {item['lines']} 条线路）")
         idx.append(f"  - CDN：`{_cdn_url(settings, item['path'])}`")
         raw_base = settings.get("raw_base", "").rstrip("/")
         if raw_base:

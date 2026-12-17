@@ -142,6 +142,31 @@ class PipelineTest(unittest.TestCase):
             self.assertEqual(body.count(",CCTV1\n"), 3)
             self.assertEqual(body.count(",湖南卫视\n"), 2)
 
+    def test_full_is_uncapped_and_emitted_counts_are_real(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src_path = os.path.join(tmp, "many.m3u")
+            out_dir = os.path.join(tmp, "out")
+            with open(src_path, "w", encoding="utf-8") as f:
+                f.write("#EXTM3U\n")
+                for i in range(35):
+                    f.write(f'#EXTINF:-1 group-title="央视",CCTV1\nhttp://a/{i}.m3u8\n')
+            local = [{"id": "a", "name": "A", "url": "file://" + src_path,
+                      "format": "m3u", "region": "cn", "priority": 10,
+                      "enabled": True}]
+            report = run(config_dir=CONFIG, out_dir=out_dir, do_probe=False,
+                         cache_dir=None, local_sources=local)
+            with open(os.path.join(out_dir, "full.m3u"), encoding="utf-8") as f:
+                full = f.read()
+            with open(os.path.join(out_dir, "live.m3u"), encoding="utf-8") as f:
+                live = f.read()
+            # full keeps every line (no per-channel cap); live caps at 10
+            self.assertEqual(full.count("#EXTINF"), 35)
+            self.assertEqual(live.count("#EXTINF"), 10)
+            emitted = {i["path"]: i for i in report["emitted"]}
+            self.assertEqual(emitted["full.m3u"]["lines"], 35)
+            self.assertEqual(emitted["full.m3u"]["channels"], 1)
+            self.assertEqual(emitted["live.m3u"]["lines"], 10)
+
 
 if __name__ == "__main__":
     unittest.main()
@@ -184,3 +209,45 @@ class ProbeChannelsTest(unittest.TestCase):
         self.assertEqual(stats["verified"], 2)
         self.assertEqual(stats["skipped"], 4)
         self.assertEqual(len(calls), 2)
+
+
+class TestParallelProbe(unittest.TestCase):
+    def test_country_interleave_and_host_limit(self):
+        import aggregator.probe as probe_mod
+        order = []
+        host_cur = {}
+        host_max = {}
+        import threading
+        lock = threading.Lock()
+        orig = probe_mod.probe_line
+
+        def fake(url, timeout=7):
+            from urllib.parse import urlparse
+            host = urlparse(url).netloc
+            with lock:
+                order.append(url)
+                host_cur[host] = host_cur.get(host, 0) + 1
+                host_max[host] = max(host_max.get(host, 0), host_cur[host])
+            import time as _t
+            _t.sleep(0.02)
+            with lock:
+                host_cur[host] -= 1
+            return {"status": "verified", "latency_ms": 1, "kind": "fake"}
+
+        probe_mod.probe_line = fake
+        try:
+            channels = []
+            for cc in ("US", "DE"):
+                for i in range(10):
+                    channels.append({
+                        "name": f"{cc}{i}", "category": "news", "country": cc,
+                        "lines": [{"url": f"http://h-{cc.lower()}.example/{i}.m3u8",
+                                   "priority": 10}]})
+            stats = probe_mod.probe_channels(channels, workers=8, target=1)
+        finally:
+            probe_mod.probe_line = orig
+        self.assertEqual(stats["verified"], 20)
+        self.assertTrue(all(v <= 6 for v in host_max.values()), host_max)
+        first8 = order[:8]
+        countries = {"US" if "h-us" in u else "DE" for u in first8}
+        self.assertEqual(countries, {"US", "DE"})  # both countries early
