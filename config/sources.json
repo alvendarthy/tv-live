@@ -1,0 +1,149 @@
+{
+ "_comment": "Source registry. Add a source by appending an entry: id (unique), url, format (m3u|txt|tvbox_json|auto), region (cn|overseas), priority (lower = preferred when sorting lines), enabled. Optional: mirrors[], group_map {sourceGroup: categoryId}, homepage, notes.",
+ "sources": [
+  {
+   "enabled": true,
+   "format": "m3u",
+   "homepage": "https://github.com/lhw828/tvbox-sources",
+   "id": "lhw828",
+   "mirrors": [
+    "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/subscriptions/iptv_own.m3u"
+   ],
+   "name": "lhw828 自建稳定源",
+   "notes": "Daily auto-built, jsDelivr direct for TVs; author-verified subset exists (iptv_verified.m3u).",
+   "priority": 10,
+   "region": "cn",
+   "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u"
+  },
+  {
+   "enabled": true,
+   "format": "m3u",
+   "homepage": "https://github.com/jn950/live",
+   "id": "jn950-holive",
+   "mirrors": [
+    "https://gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u"
+   ],
+   "name": "jn950 酒店咪咕",
+   "notes": "Strong CCTV/satellite core lines in 2026-12-17 tests.",
+   "priority": 10,
+   "region": "cn",
+   "url": "https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u"
+  },
+  {
+   "enabled": true,
+   "format": "txt",
+   "homepage": "https://github.com/jn950/live",
+   "id": "jn950-pllive",
+   "mirrors": [
+    "https://gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/pllive.txt"
+   ],
+   "name": "jn950 组播",
+   "notes": "Multicast-to-unicast TS lines; highest sampled pass rate 2026-12-17.",
+   "priority": 15,
+   "region": "cn",
+   "url": "https://raw.githubusercontent.com/jn950/live/main/tv/pllive.txt"
+  },
+  {
+   "enabled": true,
+   "format": "txt",
+   "homepage": "https://github.com/Supprise0901/TVBox_live",
+   "id": "supprise",
+   "mirrors": [
+    "https://ghfast.top/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+   ],
+   "name": "Supprise0901 精选",
+   "notes": "Speed-tested on China Unicom lines, updated daily.",
+   "priority": 15,
+   "region": "cn",
+   "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+  },
+  {
+   "enabled": true,
+   "format": "m3u",
+   "homepage": "https://github.com/Lightconer/TVBox-Sources",
+   "id": "lightconer",
+   "mirrors": [],
+   "name": "Lightconer TVBox-Sources",
+   "notes": "Original base source of this repo.",
+   "priority": 20,
+   "region": "cn",
+   "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.m3u"
+  },
+  {
+   "enabled": true,
+   "format": "txt",
+   "homepage": "https://github.com/youhunwl/TVAPP",
+   "id": "zbds",
+   "mirrors": [
+    "https://live.zbds.top/tv/iptv4.m3u"
+   ],
+   "name": "zbds 直播电视 IPv4",
+   "notes": "Auto-scanned; txt edition is the full one.",
+   "priority": 20,
+   "region": "cn",
+   "url": "https://live.zbds.top/tv/iptv4.txt"
+  },
+  {
+   "enabled": true,
+   "format": "txt",
+   "homepage": "https://github.com/youhunwl/TVAPP",
+   "id": "iyouhun",
+   "mirrors": [],
+   "name": "游魂直播源",
+   "notes": "Large list incl. loop/VOD channels; probing filters the tail.",
+   "priority": 25,
+   "region": "cn",
+   "url": "https://www.iyouhun.com/tv/zb"
+  },
+  {
+   "enabled": true,
+   "format": "m3u",
+   "homepage": "https://github.com/Guovin/iptv-api",
+   "id": "guovin-ipv4",
+   "mirrors": [],
+   "name": "Guovin iptv-api IPv4",
+   "notes": "gd output stale since 2026-08-27; kept low-priority, probe drops dead lines.",
+   "priority": 50,
+   "region": "cn",
+   "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+  },
+  {
+   "enabled": true,
+   "format": "m3u",
+   "homepage": "https://github.com/fanmingming/live",
+   "id": "fanmingming-ipv6",
+   "mirrors": [
+    "https://live.fanmingming.cn/tv/m3u/ipv6.m3u"
+   ],
+   "name": "范明明 IPv6",
+   "notes": "Operator IPv6 lines: often unreachable from cloud exits but playable on home TVs.",
+   "priority": 45,
+   "region": "cn",
+   "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+  },
+  {
+   "enabled": true,
+   "format": "m3u",
+   "homepage": "https://github.com/iptv-org/iptv",
+   "id": "iptv-org",
+   "mirrors": [],
+   "name": "iptv-org (global)",
+   "notes": "Overseas main source (enabled 2026-12-17). Carries tvg-country via tvg-id suffix; SD/HD variants merge per channel.",
+   "priority": 20,
+   "region": "overseas",
+   "url": "https://iptv-org.github.io/iptv/index.m3u"
+  },
+  {
+   "enabled": false,
+   "format": "m3u",
+   "homepage": "https://github.com/Free-TV/IPTV",
+   "id": "free-tv",
+   "mirrors": [],
+   "name": "Free-TV IPTV",
+   "notes": "Overseas seed, disabled by default.",
+   "priority": 30,
+   "region": "overseas",
+   "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+  }
+ ]
+}

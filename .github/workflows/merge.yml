@@ -1,10 +1,19 @@
 name: merge-live-sources
 
 on:
-  schedule:
-    # every 2 hours (UTC), offset to avoid the top of the hour
-    - cron: "23 */2 * * *"
+  # Primary scanning runs on aiserver (CN network vantage for probing)
+  # and pushes here; this workflow is a manual fallback only. Its probe
+  # vantage is the GitHub runner (overseas), so results can differ.
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "Probe lines and emit verified playlists"
+        type: boolean
+        default: true
+      probe_cap:
+        description: "Safety cap on total probes (0 = settings default; probing is per-channel early-stop)"
+        type: string
+        default: "0"
 
 permissions:
   contents: write
@@ -21,8 +30,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch upstreams and merge
-        run: python3 merge_sources.py --fetch --out output
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Aggregate sources
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.probe }}" = "false" ]; then
+            python3 merge_sources.py --fetch --out output
+          else
+            CAP="${{ inputs.probe_cap }}"
+            python3 merge_sources.py --fetch --probe --probe-cap "${CAP:-0}" --out output
+          fi
       - name: Commit output
         run: |
           git config user.name "github-actions[bot]"
@@ -31,6 +48,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "no changes"
           else
-            git commit -m "chore: update merged live sources"
+            git commit -m "chore: update aggregated live sources"
             git push
           fi

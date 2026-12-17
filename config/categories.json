@@ -1,0 +1,346 @@
+{
+ "_comment": "Category taxonomy. group_map: exact source-group -> category. group_contains: [needle, category] substring fallbacks, first match wins. Add overseas categories here; titles: title=CN display, title_en=overseas display.",
+ "categories": {
+  "4k": {
+   "order": 110,
+   "title": "4K/8K",
+   "title_en": "4K/8K"
+  },
+  "cctv": {
+   "order": 10,
+   "title": "央视",
+   "title_en": "CCTV"
+  },
+  "documentary": {
+   "order": 70,
+   "title": "纪录",
+   "title_en": "Documentary"
+  },
+  "gala": {
+   "order": 120,
+   "title": "春晚轮播",
+   "title_en": "Gala"
+  },
+  "general": {
+   "order": 130,
+   "title": "综合",
+   "title_en": "General"
+  },
+  "international": {
+   "order": 90,
+   "title": "国际",
+   "title_en": "International"
+  },
+  "kids": {
+   "order": 60,
+   "title": "少儿",
+   "title_en": "Kids"
+  },
+  "local": {
+   "order": 30,
+   "title": "地方",
+   "title_en": "Local"
+  },
+  "migu": {
+   "order": 100,
+   "title": "咪咕",
+   "title_en": "Migu"
+  },
+  "movies": {
+   "order": 50,
+   "title": "影视",
+   "title_en": "Movies"
+  },
+  "music": {
+   "order": 80,
+   "title": "音乐戏曲",
+   "title_en": "Music"
+  },
+  "news": {
+   "order": 35,
+   "title": "新闻",
+   "title_en": "News"
+  },
+  "other": {
+   "order": 999,
+   "title": "其他",
+   "title_en": "Other"
+  },
+  "satellite": {
+   "order": 20,
+   "title": "卫视",
+   "title_en": "Satellite"
+  },
+  "sports": {
+   "order": 40,
+   "title": "体育",
+   "title_en": "Sports"
+  },
+  "entertainment": {
+   "title": "娱乐",
+   "title_en": "Entertainment",
+   "order": 135
+  },
+  "series": {
+   "title": "剧集",
+   "title_en": "Series",
+   "order": 136
+  },
+  "animation": {
+   "title": "动画",
+   "title_en": "Animation",
+   "order": 137
+  },
+  "comedy": {
+   "title": "喜剧",
+   "title_en": "Comedy",
+   "order": 138
+  },
+  "science": {
+   "title": "科学",
+   "title_en": "Science",
+   "order": 139
+  },
+  "lifestyle": {
+   "title": "生活",
+   "title_en": "Lifestyle",
+   "order": 140
+  },
+  "business": {
+   "title": "财经商业",
+   "title_en": "Business",
+   "order": 141
+  },
+  "cooking": {
+   "title": "美食",
+   "title_en": "Cooking",
+   "order": 142
+  },
+  "travel": {
+   "title": "旅行",
+   "title_en": "Travel",
+   "order": 143
+  },
+  "weather": {
+   "title": "天气",
+   "title_en": "Weather",
+   "order": 144
+  },
+  "education": {
+   "title": "教育",
+   "title_en": "Education",
+   "order": 145
+  },
+  "shop": {
+   "title": "购物",
+   "title_en": "Shop",
+   "order": 146
+  },
+  "religion": {
+   "title": "宗教",
+   "title_en": "Religion",
+   "order": 147
+  },
+  "outdoor": {
+   "title": "户外",
+   "title_en": "Outdoor",
+   "order": 148
+  },
+  "relax": {
+   "title": "休闲",
+   "title_en": "Relax",
+   "order": 149
+  },
+  "legislative": {
+   "title": "政务",
+   "title_en": "Legislative",
+   "order": 150
+  },
+  "family": {
+   "title": "家庭",
+   "title_en": "Family",
+   "order": 151
+  }
+ },
+ "group_contains": [
+  [
+   "央视",
+   "cctv"
+  ],
+  [
+   "CCTV",
+   "cctv"
+  ],
+  [
+   "卫视",
+   "satellite"
+  ],
+  [
+   "咪咕",
+   "migu"
+  ],
+  [
+   "春晚",
+   "gala"
+  ],
+  [
+   "4K",
+   "4k"
+  ],
+  [
+   "8K",
+   "4k"
+  ],
+  [
+   "少儿",
+   "kids"
+  ],
+  [
+   "儿童",
+   "kids"
+  ],
+  [
+   "动画",
+   "kids"
+  ],
+  [
+   "纪录",
+   "documentary"
+  ],
+  [
+   "体育",
+   "sports"
+  ],
+  [
+   "赛事",
+   "sports"
+  ],
+  [
+   "足球",
+   "sports"
+  ],
+  [
+   "篮球",
+   "sports"
+  ],
+  [
+   "电影",
+   "movies"
+  ],
+  [
+   "影视",
+   "movies"
+  ],
+  [
+   "剧场",
+   "movies"
+  ],
+  [
+   "电视剧",
+   "movies"
+  ],
+  [
+   "音乐",
+   "music"
+  ],
+  [
+   "戏曲",
+   "music"
+  ],
+  [
+   "新闻",
+   "news"
+  ],
+  [
+   "国际",
+   "international"
+  ],
+  [
+   "港澳",
+   "international"
+  ],
+  [
+   "地方",
+   "local"
+  ],
+  [
+   "本地",
+   "local"
+  ],
+  [
+   "News",
+   "news"
+  ],
+  [
+   "Sport",
+   "sports"
+  ],
+  [
+   "Movie",
+   "movies"
+  ],
+  [
+   "Kids",
+   "kids"
+  ],
+  [
+   "Music",
+   "music"
+  ],
+  [
+   "Documentary",
+   "documentary"
+  ]
+ ],
+ "group_map": {
+  "4K 频道": "4k",
+  "4K8K": "4k",
+  "Documentary": "documentary",
+  "General": "general",
+  "Kids": "kids",
+  "Movies": "movies",
+  "Music": "music",
+  "News": "news",
+  "Sports": "sports",
+  "体育": "sports",
+  "儿童频道": "kids",
+  "卫视": "satellite",
+  "卫视频道": "satellite",
+  "咪咕": "migu",
+  "国际频道": "international",
+  "地方": "local",
+  "地方频道": "local",
+  "央视": "cctv",
+  "央视频道": "cctv",
+  "少儿频道": "kids",
+  "影视轮播": "movies",
+  "戏曲音乐": "music",
+  "数字频道": "other",
+  "新闻": "news",
+  "春晚轮播": "gala",
+  "春晚频道": "gala",
+  "港澳台频道": "international",
+  "电影剧场": "movies",
+  "电影频道": "movies",
+  "纪录频道": "documentary",
+  "解说频道": "sports",
+  "音乐频道": "music",
+  "Entertainment": "entertainment",
+  "Series": "series",
+  "Animation": "animation",
+  "Comedy": "comedy",
+  "Science": "science",
+  "Lifestyle": "lifestyle",
+  "Business": "business",
+  "Cooking": "cooking",
+  "Travel": "travel",
+  "Weather": "weather",
+  "Education": "education",
+  "Shop": "shop",
+  "Religion": "religion",
+  "Outdoor": "outdoor",
+  "Relax": "relax",
+  "Legislative": "legislative",
+  "Family": "family"
+ }
+}

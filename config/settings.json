@@ -1,0 +1,26 @@
+{
+  "branch": "master",
+  "cdn_base": "https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master",
+  "max_lines_per_channel": 10,
+  "probe_workers": 96,
+  "raw_base": "https://raw.githubusercontent.com/alvendarthy/tv-live/master",
+  "regions": {
+    "cn": {
+      "epg": "https://live.fanmingming.cn/e.xml",
+      "epg_template": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo_template": "https://live.fanmingming.cn/tv/{name}.png",
+      "title": "国内"
+    },
+    "overseas": {
+      "epg": "https://iptv-org.github.io/epg/guides.xml",
+      "epg_template": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo_template": "",
+      "title": "海外"
+    }
+  },
+  "repo_slug": "alvendarthy/tv-live",
+  "overseas_group_style": "category",
+  "full_max_lines_per_channel": 30,
+  "probe_target_lines": 3,
+  "probe_max_total": 30000
+}
