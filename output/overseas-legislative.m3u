@@ -47,6 +47,8 @@ http://45.177.114.115/TV_BRASIL_2/index.m3u8
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalParlamentodelCongresodeJalisco" tvg-name="Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fLpkHfZ.png" tvg-country="MX",Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]
 https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="CanaldelCongreso451" tvg-name="Canal del Congreso 45.1" tvg-logo="https://i.imgur.com/xAC6gQO.png" tvg-country="MX",Canal del Congreso 45.1
+https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CapitalCityConnectionMontgomery" tvg-name="Capital City Connection Montgomery (1080p) [Not 24/7]" tvg-logo="https://image.roku.com/developer_channels/prod/a2cb55884ff88035ebbbb32ef9c60a228314d0a2ac4c86722aff5ea1cb9abcd8.png" tvg-country="US",Capital City Connection Montgomery (1080p) [Not 24/7]
 https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="Channel18GAC" tvg-name="Channel 18 GAC" tvg-logo="https://i.imgur.com/au07aLr.png" tvg-country="US",Channel 18 GAC
@@ -95,8 +97,6 @@ https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/play
 https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="DistrictofColumbiaNetwork" tvg-name="District of Columbia Network" tvg-logo="https://i.imgur.com/GGZ8BQ8.png" tvg-country="US",District of Columbia Network
 https://video.oct.dc.gov/out/u/DCN.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="DumaTV" tvg-name="Duma TV" tvg-logo="https://i.imgur.com/JvlO3PU.png" tvg-country="RU",Duma TV
-http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
@@ -159,8 +159,6 @@ https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/p
 https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="LegislativeAssemblyofOntario" tvg-name="Legislative Assembly of Ontario" tvg-logo="https://i.imgur.com/n24MrsX.png" tvg-country="CA",Legislative Assembly of Ontario
 https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="LeominsterTVGovernment" tvg-name="Leominster TV Government" tvg-logo="https://i.imgur.com/aHkRDQw.png" tvg-country="US",Leominster TV Government
-https://livestream.telvue.com/leominster3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="LexTV" tvg-name="Lex TV" tvg-logo="https://i.imgur.com/a36SPo6.png" tvg-country="US",Lex TV
 https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="MBGTV" tvg-name="MBG TV" tvg-logo="https://i.imgur.com/t7GsFJN.jpeg" tvg-country="ID",MBG TV
@@ -255,6 +253,8 @@ http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVCamaraSalvador" tvg-name="TV Camara Salvador (288p) [Not 24/7]" tvg-logo="https://i.imgur.com/VEXEzSx.png" tvg-country="BR",TV Camara Salvador (288p) [Not 24/7]
 https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="TVLegislativa" tvg-name="TV Legislativa (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-country="EC",TV Legislativa (1080p) [Not 24/7]
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVNRSR" tvg-name="TV NRSR (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hsJsu3I.png" tvg-country="SK",TV NRSR (720p) [Not 24/7]
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVfromtheDanishParliament" tvg-name="TV from the Danish Parliament (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/RqQDUzX.png" tvg-country="DK",TV from the Danish Parliament (1080p) [Not 24/7]
