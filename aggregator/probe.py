@@ -37,7 +37,11 @@ def _quote(url: str) -> str:
 
 
 def _fetch_curl(url: str, timeout: int, max_bytes: int = 200_000, range_head: bool = False):
-    cmd = ["curl", "-s", "-L", "--max-time", str(timeout), "-A", UA,
+    # Probing must use the direct domestic vantage: never route through the
+    # local proxy env (http_proxy) inherited from scan_and_push.py. Routing
+    # probes via the CF Worker nodes both burns the Workers daily quota
+    # (~30k requests per scan) and corrupts verdicts with a foreign exit IP.
+    cmd = ["curl", "-s", "-L", "--noproxy", "*", "--max-time", str(timeout), "-A", UA,
            "-w", "\n__HTTP__%{http_code} %{time_total}"]
     if range_head:
         cmd += ["--range", "0-65535"]
@@ -63,8 +67,12 @@ def _fetch_urllib(url: str, timeout: int, max_bytes: int = 200_000, range_head: 
         headers["Range"] = "bytes=0-65535"
     req = urllib.request.Request(_quote(url), headers=headers)
     t0 = time.time()
+    # Direct connection only (see _fetch_curl): ignore env proxies.
+    opener = urllib.request.build_opener(
+        urllib.request.ProxyHandler({}),
+        urllib.request.HTTPSHandler(context=_ctx))
     try:
-        with urllib.request.urlopen(req, timeout=timeout, context=_ctx) as r:
+        with opener.open(req, timeout=timeout) as r:
             return r.status, r.read(max_bytes), int((time.time() - t0) * 1000), ""
     except urllib.error.HTTPError as e:
         return e.code, b"", int((time.time() - t0) * 1000), str(e)
