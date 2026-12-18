@@ -6,9 +6,9 @@ https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="30ATheBeachShow" tvg-name="30A The Beach Show" tvg-logo="https://i.imgur.com/0j5Aget.png" tvg-country="US",30A The Beach Show
 https://30a-tv.com/beachy.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
-https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
 https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
+https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
 http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="BajoTechoTV" tvg-name="Bajo Techo TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/I2wRq88.png" tvg-country="DO",Bajo Techo TV (1080p) [Not 24/7]
@@ -83,14 +83,12 @@ https://moymir.ru/hls/onair.m3u8
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="NSShopPlus" tvg-name="NS Shop+" tvg-logo="https://i.imgur.com/7KmXNci.png" tvg-country="KR",NS Shop+
 https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="OnTV4U" tvg-name="OnTV4U" tvg-logo="https://i.imgur.com/yaCK1Mh.png" tvg-country="US",OnTV4U
-https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
-https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
@@ -109,10 +107,14 @@ https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC3" tvg-name="QVC3" tvg-logo="https://i.imgur.com/edswdOO.png" tvg-country="US",QVC3
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="RedTVShop" tvg-name="Red TV Shop" tvg-logo="https://i.imgur.com/I7yB176.png" tvg-country="BO",Red TV Shop
+https://master.tucableip.com/redtvshop/index.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="ShinsegaeTVShopping" tvg-name="Shinsegae TV Shopping" tvg-logo="https://i.imgur.com/Hq3yjqA.png" tvg-country="KR",Shinsegae TV Shopping
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="ShopChannel" tvg-name="Shop Channel (1080p) [Not 24/7]" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png" tvg-country="JP",Shop Channel (1080p) [Not 24/7]
 https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="ShopLC" tvg-name="Shop LC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/ShopHQ_2019_Logo.png" tvg-country="US",Shop LC
+https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
 #EXTINF:-1 group-title="海外·购物" tvg-id="ShopOnTV" tvg-name="Shop On TV [Geo-blocked]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9c/Shop_On_TV.svg/revision/latest?cb=20260124210444" tvg-country="RO",Shop On TV [Geo-blocked]
 https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="ShoppingLive" tvg-name="Shopping Live" tvg-logo="https://i.imgur.com/EMmGnjV.png" tvg-country="RU",Shopping Live
