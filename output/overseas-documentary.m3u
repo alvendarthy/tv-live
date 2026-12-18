@@ -13,14 +13,12 @@ https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AlJazeeraDocumentary" tvg-name="Al Jazeera Documentary (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/5dNJlLo.png" tvg-country="QA",Al Jazeera Documentary (1080p) [Geo-blocked]
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="AlternaTV" tvg-name="AlternaTV (720p) [Not 24/7]" tvg-logo="https://tv.alterna.ar/alternatv.png" tvg-country="AR",AlternaTV (720p) [Not 24/7]
-https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AmericanHeroesChannel" tvg-name="American Heroes Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" tvg-country="US",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanet" tvg-name="Animal Planet (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="BR",Animal Planet (Brazil)
-http://88.212.7.14/live/animal_hun/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanet" tvg-name="Animal Planet (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="BR",Animal Planet (Brazil)
 http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanet" tvg-name="Animal Planet (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="BR",Animal Planet (Brazil)
+http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanet" tvg-name="Animal Planet (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="BR",Animal Planet (Brazil)
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanet" tvg-name="Animal Planet (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="BR",Animal Planet (Brazil)
@@ -31,6 +29,8 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanetEurope" tvg-name="Animal Planet Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="UK",Animal Planet Europe
 http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="AnimalPlanetLatinAmerica" tvg-name="Animal Planet Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-country="US",Animal Planet Latin America
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ArchivosForenses" tvg-name="Archivos Forenses" tvg-logo="https://i.imgur.com/Pxrl9Ug.png" tvg-country="US",Archivos Forenses
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="AsharqDiscovery" tvg-name="Asharq Discovery" tvg-logo="https://i.imgur.com/Czxi7yk.png" tvg-country="SA",Asharq Discovery
@@ -44,9 +44,9 @@ https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 group-title="海外·纪录" tvg-id="BBCEarth" tvg-name="BBC Earth Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-country="UK",BBC Earth Czechia
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="BBCEarth" tvg-name="BBC Earth Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-country="UK",BBC Earth Czechia
-http://88.212.7.14/live/bbce_hun/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="BBCEarth" tvg-name="BBC Earth Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-country="UK",BBC Earth Czechia
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="BBCEarth" tvg-name="BBC Earth Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-country="UK",BBC Earth Czechia
+http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="BBCEarth" tvg-name="BBC Earth Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-country="UK",BBC Earth Czechia
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="BTBInfo" tvg-name="BTB Info" tvg-logo="https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info" tvg-country="PL",BTB Info
@@ -98,6 +98,8 @@ https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 group-title="海外·纪录" tvg-id="DocuBox" tvg-name="DocuBox" tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-country="NL",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="DocuBox" tvg-name="DocuBox" tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-country="NL",DocuBox
+http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="DocuBox" tvg-name="DocuBox" tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-country="NL",DocuBox
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758
 #EXTINF:-1 group-title="海外·纪录" tvg-id="DocumentaryPlus" tvg-name="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" tvg-country="US",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
@@ -132,9 +134,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u
 #EXTINF:-1 group-title="海外·纪录" tvg-id="HistoriaYVida" tvg-name="Historia Y Vida" tvg-logo="https://i.imgur.com/56ZtCA1.png" tvg-country="ES",Historia Y Vida
 https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="History" tvg-name="History (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR",History (Brazil)
-http://88.212.7.14/live/history_hun/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="History" tvg-name="History (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR",History (Brazil)
 http://88.212.15.50/live/test_history/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="History" tvg-name="History (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR",History (Brazil)
+http://88.212.7.14/live/history_hun/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="History" tvg-name="History (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR",History (Brazil)
 http://213.91.179.28:8000/play/a0c1
 #EXTINF:-1 group-title="海外·纪录" tvg-id="History" tvg-name="History (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR",History (Brazil)
@@ -159,6 +161,10 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="HistoryTV18" tvg-name="History TV18 HD (1080p) [Geo-blocked]" tvg-logo="https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540" tvg-country="IN",History TV18 HD (1080p) [Geo-blocked]
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="HistoryUkraine" tvg-name="History Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png" tvg-country="UA",History Ukraine
+http://dtv.vol.net.ua/History_HD/index.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="History2Ukraine" tvg-name="History2 Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" tvg-country="UA",History2 Ukraine
+http://dtv.vol.net.ua/H2-HD/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="HorizonsWild" tvg-name="Horizons Wild" tvg-logo="https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png" tvg-country="US",Horizons Wild
 http://190.60.41.52:25000/play/a05m/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ID" tvg-name="ID" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003" tvg-country="BG",ID
@@ -172,9 +178,9 @@ https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="IntoCrime" tvg-name="Into Crime" tvg-logo="https://i.imgur.com/43at4M2.png" tvg-country="FR",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscovery" tvg-name="Investigation Discovery (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="BR",Investigation Discovery (Brazil)
-http://88.212.7.14/live/id_hun/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscovery" tvg-name="Investigation Discovery (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="BR",Investigation Discovery (Brazil)
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscovery" tvg-name="Investigation Discovery (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="BR",Investigation Discovery (Brazil)
+http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscovery" tvg-name="Investigation Discovery (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="BR",Investigation Discovery (Brazil)
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
 #EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscovery" tvg-name="Investigation Discovery (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="BR",Investigation Discovery (Brazil)
@@ -184,9 +190,9 @@ https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscoveryEurope" tvg-name="Investigation Discovery Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="US",Investigation Discovery Europe
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscoveryLatinAmerica" tvg-name="Investigation Discovery Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="US",Investigation Discovery Latin America
-http://38.250.174.39:8199/play/a03f/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscoveryLatinAmerica" tvg-name="Investigation Discovery Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="US",Investigation Discovery Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="InvestigationDiscoveryLatinAmerica" tvg-name="Investigation Discovery Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="US",Investigation Discovery Latin America
+http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="Istoriya" tvg-name="Istoriya" tvg-logo="https://i.imgur.com/eEjPail.png" tvg-country="RU",Istoriya
 https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="海外·纪录" tvg-id="Italiana" tvg-name="Italiana" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626" tvg-country="IT",Italiana
@@ -202,13 +208,15 @@ https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/
 #EXTINF:-1 group-title="海外·纪录" tvg-id="LoveThePlanet" tvg-name="Love The Planet" tvg-logo="https://i.imgur.com/RBcD49X.png" tvg-country="ES",Love The Planet
 https://amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="LoveThePlanet" tvg-name="Love The Planet" tvg-logo="https://i.imgur.com/RBcD49X.png" tvg-country="ES",Love The Planet
-https://amg01821-lovetv-amg01821c9-rlaxx-gb-10458.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="LoveThePlanet" tvg-name="Love The Planet" tvg-logo="https://i.imgur.com/RBcD49X.png" tvg-country="ES",Love The Planet
 https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="LoveThePlanet" tvg-name="Love The Planet" tvg-logo="https://i.imgur.com/RBcD49X.png" tvg-country="ES",Love The Planet
+https://amg01821-lovetv-amg01821c9-rlaxx-gb-10458.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="LuckyDog" tvg-name="Lucky Dog" tvg-logo="https://i.imgur.com/1j4gwL3.png" tvg-country="US",Lucky Dog
 https://d3j95sejv6mybj.cloudfront.net/Lucky_Dog.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="M3UWorld4K" tvg-name="M3U World 4K" tvg-logo="https://i.imgur.com/9V6lrgV.png" tvg-country="BD",M3U World 4K
 https://m3uworld4k.paid4k.workers.dev/index.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="MRTVFarmer" tvg-name="MRTV Farmer" tvg-logo="https://i.imgur.com/f4PWvrW.jpg" tvg-country="MM",MRTV Farmer
+https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="MWDDocumentary" tvg-name="MWD Documentary [Geo-blocked]" tvg-logo="https://i.imgur.com/4XV7cjU.png" tvg-country="MM",MWD Documentary [Geo-blocked]
 http://203.81.84.130/hls/mwd_document/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="MagellanTVNow" tvg-name="MagellanTV Now" tvg-logo="https://i.imgur.com/gEraSp5.png" tvg-country="US",MagellanTV Now
@@ -250,9 +258,9 @@ http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWild" tvg-name="National Geographic Wild (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG",National Geographic Wild (Bulgaria)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWild" tvg-name="National Geographic Wild (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG",National Geographic Wild (Bulgaria)
-https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWild" tvg-name="National Geographic Wild (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG",National Geographic Wild (Bulgaria)
 https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWild" tvg-name="National Geographic Wild (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG",National Geographic Wild (Bulgaria)
+https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWild" tvg-name="National Geographic Wild (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG",National Geographic Wild (Bulgaria)
 http://178.76.68.60:7442/50/mpegts
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWild" tvg-name="National Geographic Wild (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG",National Geographic Wild (Bulgaria)
@@ -264,15 +272,15 @@ http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NationalGeographicWildMiddleEast" tvg-name="National Geographic Wild Middle East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="UK",National Geographic Wild Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
-https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
-https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
+https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
 https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
-https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
+https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="NatureTime" tvg-name="NatureTime AU" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA",NatureTime AU
 https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="Nauka" tvg-name="Nauka" tvg-logo="https://i.imgur.com/ZZxzueO.png" tvg-country="RU",Nauka
@@ -286,9 +294,9 @@ https://scihls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PersianaTravel" tvg-name="Persiana Travel" tvg-country="FR",Persiana Travel
 https://ptravelhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAlienInvasion" tvg-name="Pluto TV Alien Invasion (Germany)" tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" tvg-country="DE",Pluto TV Alien Invasion (Germany)
-https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAlienInvasion" tvg-name="Pluto TV Alien Invasion (Germany)" tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" tvg-country="DE",Pluto TV Alien Invasion (Germany)
 https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAlienInvasion" tvg-name="Pluto TV Alien Invasion (Germany)" tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" tvg-country="DE",Pluto TV Alien Invasion (Germany)
+https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAliens" tvg-name="Pluto TV Aliens" tvg-logo="https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png" tvg-country="US",Pluto TV Aliens
 https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAmericanTrueCrime" tvg-name="Pluto TV American True Crime" tvg-logo="https://images.pluto.tv/channels/692ebafce72f03e07e7df985/colorLogoPNG_1768902223754.png" tvg-country="DE",Pluto TV American True Crime
@@ -298,9 +306,9 @@ https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAnimales" tvg-name="Pluto TV Animales" tvg-logo="https://images.pluto.tv/channels/600ae6a78d801e0007117d21/colorLogoPNG.png" tvg-country="DE",Pluto TV Animales
 https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAnimals" tvg-name="Pluto TV Animals" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" tvg-country="DE",Pluto TV Animals
-https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAnimals" tvg-name="Pluto TV Animals" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" tvg-country="DE",Pluto TV Animals
 https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAnimals" tvg-name="Pluto TV Animals" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" tvg-country="DE",Pluto TV Animals
+https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAnimaux" tvg-name="Pluto TV Animaux" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" tvg-country="DE",Pluto TV Animaux
 https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVAventure" tvg-name="Pluto TV Aventure" tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png" tvg-country="DE",Pluto TV Aventure
@@ -312,19 +320,19 @@ https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVDocumentari" tvg-name="Pluto TV Documentari" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoPNG.png" tvg-country="DE",Pluto TV Documentari
 https://jmp2.uk/plu-608aa8a5709d6b0007b132fe.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVDokumentar" tvg-name="Pluto TV Dokumentar" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" tvg-country="SE",Pluto TV Dokumentar
-https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVDokumentar" tvg-name="Pluto TV Dokumentar" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" tvg-country="SE",Pluto TV Dokumentar
 https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVDokumentar" tvg-name="Pluto TV Dokumentar" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" tvg-country="SE",Pluto TV Dokumentar
+https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVExplore" tvg-name="Pluto TV Explore" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png" tvg-country="DE",Pluto TV Explore
 https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVHistoire" tvg-name="Pluto TV Histoire" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" tvg-country="DE",Pluto TV Histoire
 https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVHistoria" tvg-name="Pluto TV Historia (Germany)" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png" tvg-country="DE",Pluto TV Historia (Germany)
-https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
+https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVHistoria" tvg-name="Pluto TV Historia (Germany)" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png" tvg-country="DE",Pluto TV Historia (Germany)
 https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVHistoria" tvg-name="Pluto TV Historia (Germany)" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png" tvg-country="DE",Pluto TV Historia (Germany)
-https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8
+https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVHistory" tvg-name="Pluto TV History" tvg-logo="https://i.imgur.com/XkQD5kM.png" tvg-country="US",Pluto TV History
 https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVInvestigacao" tvg-name="Pluto TV Investigacao" tvg-logo="https://i.imgur.com/JlQq0YJ.png" tvg-country="US",Pluto TV Investigacao
@@ -360,9 +368,9 @@ https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVToughJobs" tvg-name="Pluto TV Tough Jobs" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoPNG.png" tvg-country="DE",Pluto TV Tough Jobs
 https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVTrueCrime" tvg-name="Pluto TV True Crime" tvg-logo="https://images.pluto.tv/channels/62e9289f8d467f0007fbc701/colorLogoPNG.png" tvg-country="US",Pluto TV True Crime
-https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVTrueCrime" tvg-name="Pluto TV True Crime" tvg-logo="https://images.pluto.tv/channels/62e9289f8d467f0007fbc701/colorLogoPNG.png" tvg-country="US",Pluto TV True Crime
 https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVTrueCrime" tvg-name="Pluto TV True Crime" tvg-logo="https://images.pluto.tv/channels/62e9289f8d467f0007fbc701/colorLogoPNG.png" tvg-country="US",Pluto TV True Crime
+https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVTurbo" tvg-name="Pluto TV Turbo" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" tvg-country="US",Pluto TV Turbo
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PlutoTVVarldskrigen" tvg-name="Pluto TV Varldskrigen" tvg-logo="https://images.pluto.tv/channels/677d3ad04bd63600082f7c54/colorLogoPNG_1759445391825.png" tvg-country="SE",Pluto TV Varldskrigen
@@ -377,8 +385,6 @@ http://92.114.85.87:8014/play/a00g/index.m3u8
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="PolsatViasatNature" tvg-name="Polsat Viasat Nature" tvg-logo="https://i.imgur.com/TUcM0oS.png" tvg-country="PL",Polsat Viasat Nature
 http://92.114.85.87:8016/play/a004/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="RLPROTV" tvg-name="RL PRO TV" tvg-logo="https://i.imgur.com/PIBtCEN.jpeg" tvg-country="CD",RL PRO TV
-https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="RTDocumentary" tvg-name="RT Documentary (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/aeu5zIC.png" tvg-country="RU",RT Documentary (1080p) [Geo-blocked]
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="Reelz" tvg-name="Reelz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png" tvg-country="US",Reelz
@@ -424,6 +430,8 @@ https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatExplore" tvg-name="Viasat Explore (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-country="BG",Viasat Explore (Bulgaria)
 http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatExplore" tvg-name="Viasat Explore (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-country="BG",Viasat Explore (Bulgaria)
+http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
+#EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatExplore" tvg-name="Viasat Explore (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-country="BG",Viasat Explore (Bulgaria)
 https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatHistory" tvg-name="Viasat History (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" tvg-country="BG",Viasat History (Bulgaria)
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
@@ -434,9 +442,9 @@ http://193.33.39.108:9007/play/a00p
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatNature" tvg-name="Viasat Nature (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-country="BG",Viasat Nature (Bulgaria)
 http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatNature" tvg-name="Viasat Nature (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-country="BG",Viasat Nature (Bulgaria)
-https://shift03.isp.bg/ViasatNature_HD/index.m3u8
-#EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatNature" tvg-name="Viasat Nature (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-country="BG",Viasat Nature (Bulgaria)
 http://193.33.39.108:9000/play/a05r
+#EXTINF:-1 group-title="海外·纪录" tvg-id="ViasatNature" tvg-name="Viasat Nature (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-country="BG",Viasat Nature (Bulgaria)
+https://shift03.isp.bg/ViasatNature_HD/index.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="WaterBear" tvg-name="WaterBear" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" tvg-country="CH",WaterBear
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
 #EXTINF:-1 group-title="海外·纪录" tvg-id="WildEarth" tvg-name="WildEarth" tvg-logo="https://i.imgur.com/Vhv5gjN.png" tvg-country="ZA",WildEarth
