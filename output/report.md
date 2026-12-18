@@ -1,10 +1,10 @@
 # tv-live 聚合报告
 
-- 生成时间：2026-12-18 12:55 CST（2026-12-18 04:55 UTC）
-- 合并结果：12845 个频道、23252 条线路（其中确认失效 2242 条）
-- live.m3u 实际收录：11654 个频道、15519 条线路（剔除确认失效线路，每频道上限 10 条）
-- full.m3u 实际收录：12831 个频道、23252 条线路（全部线路，不设每频道上限，含确认失效线路）
-- 区域构成：cn 2888 频道；overseas 9957 频道（全部合并在 live.m3u 一份结果里，海外频道以「海外·类别」分组）
+- 生成时间：2026-12-18 15:00 CST（2026-12-18 07:00 UTC）
+- 合并结果：12756 个频道、23126 条线路（其中确认失效 1335 条）
+- live.m3u 实际收录：11830 个频道、15957 条线路（剔除确认失效线路，每频道上限 10 条）
+- full.m3u 实际收录：12742 个频道、23126 条线路（全部线路，不设每频道上限，含确认失效线路）
+- 区域构成：cn 2799 频道；overseas 9957 频道（全部合并在 live.m3u 一份结果里，海外频道以「海外·类别」分组）
 
 ## 上游源
 
@@ -15,15 +15,15 @@
 | jn950-pllive | cn | OK | 1743 | 513 | 1721 |
 | supprise | cn | OK | 885 | 201 | 884 |
 | lightconer | cn | OK | 697 | 236 | 434 |
-| zbds | cn | OK | 447 | 156 | 179 |
+| zbds | cn | OK | 0 | 0 | 0 |
 | iptv-org | overseas | OK | 11553 | 9963 | 11542 |
-| iyouhun | cn | OK | 7617 | 1251 | 6968 |
+| iyouhun | cn | OK | 7617 | 1254 | 7003 |
 | fanmingming-ipv6 | cn | OK | 82 | 71 | 71 |
-| guovin-ipv4 | cn | OK | 473 | 94 | 130 |
+| guovin-ipv4 | cn | OK | 473 | 112 | 148 |
 
 ## 探活
 
-- 探活线路：17403，可播（verified）7179，清单可达 581，失效 2242，未定 7401
+- 探活线路：18244，可播（verified）5596，清单可达 438，失效 1335，未定 10875
 - 探活在 aiserver（国内网络）执行；403/超时线路可能在其他网络可播，保留在 live 中排在可播线路之后，只有确认失效（404/410/非流内容）才从 live 剔除、仅留在 full。探活按频道早停：每频道探到足够可播线路即停。
 
 ## 订阅文件
@@ -36,7 +36,6 @@
 - 体育：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/sports.m3u`
 - 影视：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/movies.m3u`
 - 少儿：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/kids.m3u`
-- 纪录：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/documentary.m3u`
 - 音乐戏曲：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/music.m3u`
 - 国际：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/international.m3u`
 - 咪咕：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/migu.m3u`
