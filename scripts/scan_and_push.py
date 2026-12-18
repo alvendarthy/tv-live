@@ -53,7 +53,7 @@ def tail(text, n=400):
 
 
 def main():
-    summary = {"changed": False, "pushed": False, "commit": "", "channels": 0,
+    summary = {"changed": False, "pushed": False, "commit": "", "pull_warning": "", "channels": 0,
                "lines": 0, "lines_live": 0, "lines_dead": 0,
                "live_emitted_lines": 0, "full_emitted_lines": 0, "probe": {},
                "notify_text": "", "error": ""}
@@ -66,12 +66,19 @@ def main():
         print(json.dumps(summary, ensure_ascii=False))
         return 0
 
-    pull = run(["git", "pull", "--ff-only"], retries=2, timeout=300)
+    pull = run(["git", "pull", "--ff-only"], retries=3, timeout=300)
     if not isinstance(pull, subprocess.CompletedProcess) or pull.returncode != 0:
-        summary["error"] = "git pull failed: " + tail(getattr(pull, "stderr", str(pull)))
-        summary["notify_text"] = f"tv-live 扫描失败（git pull）：{summary['error']}"
-        print(json.dumps(summary, ensure_ascii=False))
-        return 0
+        # HTTPS fetch can fail intermittently (TLS resets via proxy);
+        # fall back to SSH fetch with the deploy key, then to local code.
+        ssh_pull = run(["git", "pull", "--ff-only",
+                        "git@github.com:alvendarthy/tv-live.git", "master"],
+                       retries=1, timeout=300)
+        if isinstance(ssh_pull, subprocess.CompletedProcess) and ssh_pull.returncode == 0:
+            summary["pull_warning"] = "https pull failed, ssh pull ok"
+        else:
+            summary["pull_warning"] = (
+                "pull failed (https+ssh), scanning with local code: "
+                + tail(getattr(pull, "stderr", str(pull)), 200))
 
     agg = run([sys.executable, "merge_sources.py", "--fetch", "--probe",
                "--out", "output"], retries=1, timeout=3600)
