@@ -4,11 +4,11 @@ CCTV-11,https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
 CCTV-11,http://116.77.33.98:44330/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-11,http://74.91.26.218:82/live/cctv11hd.m3u8
 CCTV-11,http://204.12.221.218:8181/3m1080p/cctv11.m3u8
-CCTV-11,http://bztv.tvbus.cc:8081/cdnlive/cctv11.m3u8
 CCTV-11,http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
+CCTV-11,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+CCTV-11,http://bztv.tvbus.cc:8081/cdnlive/cctv11.m3u8
+CCTV-11,http://107.150.60.122/live/cctv11hd.m3u8
 CCTV-11,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11hd
-CCTV-11,http://yjj888.f3322.net:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-11,https://live.chinacert.cftest5.cn/cnmg/live/667987558
 CCTV-15,http://124.90.45.52:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-15,https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8
 CCTV-15,http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -69,7 +69,6 @@ B4U Music,http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 BIZ Music,https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
 BOKTV (720p) [Not 24/7],https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 BOX TV,http://213.91.179.28:8000/play/a0an
-BPX TV Radio,https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
 BRIDGE,http://178.134.1.158:8081/BRIDGE/index.m3u8
 BRIDGE Classic,https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 BRIDGE Dance (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
@@ -78,6 +77,7 @@ BRIDGE Hits,http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 BRIDGE Jazz (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 BRIDGE RNB (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8
 BRIDGE Rap (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed9990affe00013a80b1/720p.m3u8
+BRIDGE Rock,http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 BRIDGE Soul (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
 BRIDGE Symphony (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 BRIDGE Vostok (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
@@ -110,12 +110,12 @@ City Eden Birma Play [Not 24/7],https://cityeden.catcast.tv/content/34364/index.
 City Eden Classic Music [Not 24/7],https://cityeden.catcast.tv/content/47400/index.m3u8
 City Eden Play [Not 24/7],https://cityeden.catcast.tv/content/34100/index.m3u8
 City Eden Sirtaki TV [Not 24/7],https://cityeden.catcast.tv/content/46421/index.m3u8
-City TV (Bulgaria) (576p) [Not 24/7],https://tv.city.bg/play/tshls/citytv/index.m3u8
 City TV (Bulgaria) (576p) [Not 24/7],https://citytv.hu/playlist.m3u8
+City TV (Bulgaria) (576p) [Not 24/7],https://tv.city.bg/play/tshls/citytv/index.m3u8
 Claro Musica TV,http://45.171.64.30:6060/play/a010
 Classica,https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
-Clubbing TV France,https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
 Clubbing TV France,https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+Clubbing TV France,https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
 Clubland TV (576i),http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 Company TV,https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 Concert Channel,http://45.167.1.138:8000/play/a04i
@@ -218,6 +218,7 @@ Isai Aruvi,https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
 Isango TV (480p) [Not 24/7],http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8
 Ishtar TV,https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 Ivoire Channel,https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
+JRTV Jarviradio,https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
 Jalwa TV,http://119.156.228.231:9983/stream/channelid/1893273325?profile=pass&ticket=B3DB50D5930411D593B973B8404789C46D3559B8
 Joe FM (720p) [Not 24/7],https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8
 JooMusic,https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
@@ -268,15 +269,15 @@ MCM Pop,http://176.65.153.78:8201/play/a070/index.m3u8
 MCM Top (France),http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 MCM Top (France),http://46.32.176.50/mcmtop/index.m3u8
 MNM,https://live-radio-cf-vrt.akamaized.net/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/.m3u8
-MTV Biggest Pop,https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 MTV Biggest Pop,https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
-MTV Biggest Pop,https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
 MTV Biggest Pop,https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+MTV Biggest Pop,https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
+MTV Biggest Pop,https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 MTV Classic BR,https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
-MTV Classic BR,https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 MTV Classic BR,https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
-MTV Flow Latino,https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
+MTV Classic BR,https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 MTV Flow Latino,https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+MTV Flow Latino,https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 MTV Spankin' New,https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
 MTV Spankin' New,https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
@@ -289,8 +290,10 @@ Maimon TV Canal 3 (720p) [Not 24/7],https://tele-stream.telecasa.net/live/st3/ma
 Majid Al Mohandis,https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
 Makao TV (1080i),https://live.obslivestream.com/makaomux/index.m3u8
 Marina TV,https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
+Mas FM,https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 Mas23 TV,https://movil.ejeserver.com/live/mas23tv.m3u8
 MasMusica FM,https://movil.ejeserver.com/live/masmusica.m3u8
+Mastiii,https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 Mazzika,http://149.100.11.235:8080/Mazzika/index.m3u8
 Med Muzik,http://54.36.110.140/live3/live3.m3u8
 Megogo Music,https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
@@ -327,7 +330,6 @@ Music Box Sexy,http://88.212.15.50/live/mb_sexy/index.m3u8
 Music Channel SD (576i),http://91.235.165.117:8001/play/a01u/index.m3u8
 Music IL,https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
 Music India,https://fta.ektv.in/live/158/master.m3u8
-Music TV Granada (1080p) [Not 24/7],https://cloudvideo.servers10.com:8081/8032/index.m3u8
 MusicTop,https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 Muz Soyuz,https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 Muz-TV,http://31.148.5.241/kanal_20/index.m3u8
@@ -343,6 +345,7 @@ NEW K-POP,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V
 NH BollyRaga,https://jmp2.uk/stvp-IN460001373
 NOW Rock,https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
 NPC Radio e TV,https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8
+NRG 91 (720p) [Not 24/7],http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 NRJ Hits,https://test.946985.filegear-sg.me/proxy/a23981548880f405
 Navahang TV,https://hls.navahang.live/hls/stream.m3u8
 Nidae AlIslam Radio,https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
@@ -429,6 +432,7 @@ RU.TV,https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u
 Rabeh Saqer,https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
 Radio 21 TV,https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8
 Radio Alegria 98.5 FM,https://video.compuwebecuador.com:3844/stream/play.m3u8
+Radio Bonita 106.7 FM La Mana,https://cloudvideo.servers10.com:8081/8154/index.m3u8
 Radio Bruno TV,http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
 Radio Capital TiVu,https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 Radio Chalaca,https://servilive.com:3414/hybrid/play.m3u8
@@ -463,7 +467,6 @@ Radio Rumba TV,https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
 Radio SWH TV,https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8
 Radio San Cristobal 88.7 FM,https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
 Radio Stad den Haag,https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8
-Radio Suyai TV,https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8
 Radio Tele Hit,https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
 Radio Tropical (480p) [Not 24/7],https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
 Radio Weser TV Bremen,https://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8
@@ -497,6 +500,7 @@ SOY Plancha TV,https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u
 Sabor TV,https://v1.tustreaming.cl/sabortv/index.m3u8
 Salsa Gorda Television,https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
 Salto Brasa Music,https://salto-streams.nl/hls/sotv1.m3u8
+Sana Plus,https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
 Sangeet Bangla,https://cdn.pishow.tv/ott/live/1143/master.m3u8
 Sangeet Bhojpuri,https://fta.ektv.in/live/349/master.m3u8
 Sangeet Marathi,https://cdn.pishow.tv/ott/live/1229/master.m3u8
@@ -568,9 +572,7 @@ TV Peruanisima,https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
 TV Rodina,https://shift03.isp.bg/RodinaTV/index.m3u8
 TVOMIX,https://cloud.tvomix.com/TVOMIX/index.m3u8
 TVS Music Network,https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
-TVUNO,https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 TZiK [Not 24/7],https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
-Tabbar Hits,https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
 Tarab,https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 Tarang Music,https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
 Tarima TV,http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8
@@ -625,11 +627,11 @@ Trace Ngoma,https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8
 Trace Toca,https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
 Trace UK,https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
 Trace Urban,https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-Trace Urban,https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
 Trace Urban,https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+Trace Urban,https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
+Trace Urban,https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
 Trace Urban,https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 Trace Urban,https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
-Trace Urban,https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
 Trace Vanilla Islands,https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
 Traditional TV,http://83.103.149.75:8085/udp/239.30.0.9:4000
 Tropi Q 99.7 FM,https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
@@ -655,7 +657,6 @@ Vantage Classic,https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
 Vantage Dance,https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
 Vantage Music (720p) [Geo-blocked],https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
 Vantage Music (720p) [Geo-blocked],https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
-Vantage Xmas,https://hls.lulzy.eu/vxmas_1080/index.m3u8
 Venus Media,https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 Verba (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 Vevo '70s,https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
@@ -675,18 +676,19 @@ Video Tour Channel,https://59ef525c24caa.streamlock.net/videotour/videotour/play
 Vintage Music,https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 Vision Beats,http://a-edge.bliscdn.com/Visionbeats/index.m3u8
 Vision Television,https://cloudvideo.servers10.com:8081/8016/index.m3u8
+VoiceOver Radio TV,https://cloudvideo.servers10.com:8081/8198/index.m3u8
 Volksmusik TV,https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 Vos y TV (720p) [Not 24/7],https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 WOX TV,https://www.woxtv.net/senal/woxtv.m3u8
 WVCU-LP,https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 Wah Punjabi,https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Wavez FM,https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
 X 102.7 FM,https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8
-XPTV1,https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
 YRF Music,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 YRF Music,https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 YleX,https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8
-Yo! MTV,https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 Yo! MTV,https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
+Yo! MTV,https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 ZB Music,https://server.zillarbarta.com/zbmusic/index.m3u8
 ZICO TV,https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 Zona Music TV,https://acceso.radiosportstv.online:3022/stream/play.m3u8
