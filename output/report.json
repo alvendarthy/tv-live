@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-19 04:43 UTC",
-  "generated_at_beijing": "2026-12-19 12:43 CST",
+  "generated_at_utc": "2026-12-19 06:53 UTC",
+  "generated_at_beijing": "2026-12-19 14:53 CST",
   "probe_enabled": true,
   "probe": {
-    "probed": 17168,
-    "verified": 7884,
-    "manifest_ok": 376,
-    "dead": 1875,
-    "unknown": 7033,
-    "skipped": 6055,
-    "unique_urls": 17005,
+    "probed": 17071,
+    "verified": 7750,
+    "manifest_ok": 387,
+    "dead": 1906,
+    "unknown": 7028,
+    "skipped": 6131,
+    "unique_urls": 16911,
     "target_per_channel": 3
   },
   "sources": [
@@ -19,9 +19,9 @@
       "region": "cn",
       "fetch_ok": true,
       "from_cache": false,
-      "used_url": "https://raw.githubusercontent.com/lhw828/tvbox-sources/main/subscriptions/iptv_own.m3u",
+      "used_url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u",
       "status": 200,
-      "latency_ms": 1473,
+      "latency_ms": 2432,
       "error": "",
       "entries": 1179,
       "channels_contributed": 1119,
@@ -36,7 +36,7 @@
       "from_cache": false,
       "used_url": "https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u",
       "status": 200,
-      "latency_ms": 2974,
+      "latency_ms": 2072,
       "error": "",
       "entries": 413,
       "channels_contributed": 340,
@@ -51,10 +51,10 @@
       "from_cache": false,
       "used_url": "https://raw.githubusercontent.com/jn950/live/main/tv/pllive.txt",
       "status": 200,
-      "latency_ms": 1522,
+      "latency_ms": 2811,
       "error": "",
       "entries": 1743,
-      "channels_contributed": 513,
+      "channels_contributed": 514,
       "lines_contributed": 1721,
       "format": "txt"
     },
@@ -66,7 +66,7 @@
       "from_cache": false,
       "used_url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "status": 200,
-      "latency_ms": 1555,
+      "latency_ms": 2382,
       "error": "",
       "entries": 872,
       "channels_contributed": 199,
@@ -81,7 +81,7 @@
       "from_cache": false,
       "used_url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.m3u",
       "status": 200,
-      "latency_ms": 1603,
+      "latency_ms": 1378,
       "error": "",
       "entries": 691,
       "channels_contributed": 126,
@@ -94,13 +94,13 @@
       "region": "cn",
       "fetch_ok": true,
       "from_cache": false,
-      "used_url": "https://live.zbds.top/tv/iptv4.txt",
+      "used_url": "https://live.zbds.top/tv/iptv4.m3u",
       "status": 200,
-      "latency_ms": 1948,
+      "latency_ms": 4930,
       "error": "",
-      "entries": 435,
-      "channels_contributed": 30,
-      "lines_contributed": 40,
+      "entries": 0,
+      "channels_contributed": 0,
+      "lines_contributed": 0,
       "format": "txt"
     },
     {
@@ -111,7 +111,7 @@
       "from_cache": false,
       "used_url": "https://iptv-org.github.io/iptv/index.m3u",
       "status": 200,
-      "latency_ms": 4765,
+      "latency_ms": 5755,
       "error": "",
       "entries": 11543,
       "channels_contributed": 9965,
@@ -126,11 +126,11 @@
       "from_cache": false,
       "used_url": "https://www.iyouhun.com/tv/zb",
       "status": 200,
-      "latency_ms": 9096,
+      "latency_ms": 14028,
       "error": "",
       "entries": 7613,
-      "channels_contributed": 1254,
-      "lines_contributed": 6980,
+      "channels_contributed": 1257,
+      "lines_contributed": 6999,
       "format": "txt"
     },
     {
@@ -141,7 +141,7 @@
       "from_cache": false,
       "used_url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "status": 200,
-      "latency_ms": 1181,
+      "latency_ms": 2227,
       "error": "",
       "entries": 82,
       "channels_contributed": 71,
@@ -156,7 +156,7 @@
       "from_cache": false,
       "used_url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
       "status": 200,
-      "latency_ms": 1821,
+      "latency_ms": 1550,
       "error": "",
       "entries": 473,
       "channels_contributed": 93,
@@ -166,13 +166,13 @@
   ],
   "totals": {
     "channels": 12845,
-    "lines": 23223,
-    "lines_live": 21348,
-    "lines_dead": 1875,
+    "lines": 23202,
+    "lines_live": 21296,
+    "lines_dead": 1906,
     "by_region": {
       "cn": {
         "channels": 2886,
-        "lines": 10422
+        "lines": 10401
       },
       "overseas": {
         "channels": 9959,
@@ -184,43 +184,43 @@
     {
       "name": "全部频道（探活版）",
       "path": "live.m3u",
-      "lines": 15663,
-      "channels": 11739
+      "lines": 15568,
+      "channels": 11685
     },
     {
       "name": "全部频道（完整版）",
       "path": "full.m3u",
-      "lines": 23223,
+      "lines": 23202,
       "channels": 12831
     },
     {
       "name": "央视",
       "path": "cctv.m3u",
-      "lines": 403,
-      "channels": 83
+      "lines": 399,
+      "channels": 81
     },
     {
       "name": "卫视",
       "path": "satellite.m3u",
-      "lines": 556,
+      "lines": 558,
       "channels": 74
     },
     {
       "name": "地方",
       "path": "local.m3u",
-      "lines": 576,
+      "lines": 567,
       "channels": 199
     },
     {
       "name": "体育",
       "path": "sports.m3u",
-      "lines": 276,
+      "lines": 274,
       "channels": 224
     },
     {
       "name": "影视",
       "path": "movies.m3u",
-      "lines": 564,
+      "lines": 562,
       "channels": 462
     },
     {
@@ -238,7 +238,7 @@
     {
       "name": "国际",
       "path": "international.m3u",
-      "lines": 111,
+      "lines": 108,
       "channels": 43
     },
     {
@@ -250,8 +250,8 @@
     {
       "name": "4K/8K",
       "path": "4k.m3u",
-      "lines": 50,
-      "channels": 20
+      "lines": 51,
+      "channels": 21
     },
     {
       "name": "春晚轮播",
@@ -262,74 +262,74 @@
     {
       "name": "其他",
       "path": "other.m3u",
-      "lines": 2241,
-      "channels": 1302
+      "lines": 2211,
+      "channels": 1290
     },
     {
       "name": "海外·新闻",
       "path": "overseas-news.m3u",
-      "lines": 965,
-      "channels": 874
+      "lines": 955,
+      "channels": 866
     },
     {
       "name": "海外·体育",
       "path": "overseas-sports.m3u",
-      "lines": 516,
-      "channels": 410
+      "lines": 515,
+      "channels": 409
     },
     {
       "name": "海外·影视",
       "path": "overseas-movies.m3u",
-      "lines": 739,
-      "channels": 577
+      "lines": 734,
+      "channels": 576
     },
     {
       "name": "海外·少儿",
       "path": "overseas-kids.m3u",
-      "lines": 343,
-      "channels": 257
+      "lines": 341,
+      "channels": 255
     },
     {
       "name": "海外·纪录",
       "path": "overseas-documentary.m3u",
-      "lines": 231,
-      "channels": 163
+      "lines": 232,
+      "channels": 164
     },
     {
       "name": "海外·音乐戏曲",
       "path": "overseas-music.m3u",
-      "lines": 695,
-      "channels": 648
+      "lines": 691,
+      "channels": 644
     },
     {
       "name": "海外·综合",
       "path": "overseas-general.m3u",
-      "lines": 2456,
-      "channels": 2175
+      "lines": 2447,
+      "channels": 2168
     },
     {
       "name": "海外·娱乐",
       "path": "overseas-entertainment.m3u",
-      "lines": 827,
-      "channels": 703
+      "lines": 826,
+      "channels": 700
     },
     {
       "name": "海外·剧集",
       "path": "overseas-series.m3u",
-      "lines": 358,
-      "channels": 287
+      "lines": 357,
+      "channels": 288
     },
     {
       "name": "海外·动画",
       "path": "overseas-animation.m3u",
-      "lines": 176,
-      "channels": 122
+      "lines": 172,
+      "channels": 118
     },
     {
       "name": "海外·喜剧",
       "path": "overseas-comedy.m3u",
-      "lines": 149,
-      "channels": 110
+      "lines": 146,
+      "channels": 107
     },
     {
       "name": "海外·科学",
@@ -340,26 +340,26 @@
     {
       "name": "海外·生活",
       "path": "overseas-lifestyle.m3u",
-      "lines": 123,
-      "channels": 102
+      "lines": 121,
+      "channels": 99
     },
     {
       "name": "海外·财经商业",
       "path": "overseas-business.m3u",
-      "lines": 85,
-      "channels": 67
+      "lines": 82,
+      "channels": 64
     },
     {
       "name": "海外·美食",
       "path": "overseas-cooking.m3u",
-      "lines": 57,
+      "lines": 56,
       "channels": 52
     },
     {
       "name": "海外·旅行",
       "path": "overseas-travel.m3u",
-      "lines": 46,
-      "channels": 43
+      "lines": 45,
+      "channels": 42
     },
     {
       "name": "海外·天气",
@@ -371,19 +371,19 @@
       "name": "海外·教育",
       "path": "overseas-education.m3u",
       "lines": 215,
-      "channels": 169
+      "channels": 168
     },
     {
       "name": "海外·购物",
       "path": "overseas-shop.m3u",
-      "lines": 71,
-      "channels": 61
+      "lines": 73,
+      "channels": 64
     },
     {
       "name": "海外·户外",
       "path": "overseas-outdoor.m3u",
-      "lines": 65,
-      "channels": 48
+      "lines": 66,
+      "channels": 50
     },
     {
       "name": "海外·休闲",
@@ -394,20 +394,20 @@
     {
       "name": "海外·政务",
       "path": "overseas-legislative.m3u",
-      "lines": 157,
-      "channels": 153
+      "lines": 154,
+      "channels": 151
     },
     {
       "name": "海外·家庭",
       "path": "overseas-family.m3u",
-      "lines": 48,
-      "channels": 37
+      "lines": 49,
+      "channels": 38
     },
     {
       "name": "海外·其他",
       "path": "overseas-other.m3u",
-      "lines": 2228,
-      "channels": 2008
+      "lines": 2225,
+      "channels": 2003
     }
   ]
 }
