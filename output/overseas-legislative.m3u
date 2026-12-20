@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-#EXTINF:-1 group-title="海外·政务" tvg-id="ARTV" tvg-name="ARTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-country="PT",ARTV (720p) [Not 24/7]
-https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="ATL26" tvg-name="ATL 26" tvg-logo="https://i.imgur.com/s4fqNMt.png" tvg-country="US",ATL 26
 https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="ATXN1" tvg-name="ATXN1" tvg-logo="https://i.imgur.com/tSMtDlz.png" tvg-country="US",ATXN1
@@ -39,6 +37,8 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch3/video.m3u8
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="Canal9CongresodelaRepublica" tvg-name="Canal 9 Congreso de la Republica (576i)" tvg-logo="https://i.imgur.com/gvS8mNy.png" tvg-country="GT",Canal 9 Congreso de la Republica (576i)
 http://200.115.96.61:9090/play/a0l2/index.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="CanalCongreso" tvg-name="Canal Congreso" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" tvg-country="CO",Canal Congreso
+http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalGov" tvg-name="Canal Gov" tvg-logo="https://i.imgur.com/rHPY0Yv.png" tvg-country="BR",Canal Gov
 http://45.177.114.115/TV_BRASIL_2/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalParlamento" tvg-name="Canal Parlamento (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-country="ES",Canal Parlamento (360p) [Not 24/7]
@@ -185,6 +185,8 @@ https://reflect-npa.cablecast.tv/live-8/live/live.m3u8
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="NatickGovernmentChannel" tvg-name="Natick Government Channel" tvg-logo="https://i.imgur.com/eA2WSXa.png" tvg-country="US",Natick Government Channel
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="NationalAssemblyTV" tvg-name="National Assembly TV" tvg-logo="https://i.imgur.com/UKdB8vD.png" tvg-country="KR",National Assembly TV
+https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/kr/natv.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="OireachtasTV" tvg-name="Oireachtas TV" tvg-logo="https://i.imgur.com/aC4fsCI.png" tvg-country="IE",Oireachtas TV
 https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="OireachtasTVCommitteeRoom1" tvg-name="Oireachtas TV Committee Room 1" tvg-logo="https://i.imgur.com/JLYqKC0.jpg" tvg-country="IE",Oireachtas TV Committee Room 1
@@ -231,8 +233,12 @@ https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd
 http://80.79.6.221:25461/smash/public/23
 #EXTINF:-1 group-title="海外·政务" tvg-id="PascoTV" tvg-name="Pasco TV" tvg-logo="https://i.imgur.com/CM91sME.png" tvg-country="US",Pasco TV
 https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="PrivescEuTV" tvg-name="Privesc.Eu TV" tvg-logo="https://i.imgur.com/ukBacSn.png" tvg-country="MD",Privesc.Eu TV
+https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="RadaTV" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" tvg-country="UA",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="RockyHillChannel16" tvg-name="Rocky Hill Channel 16" tvg-logo="https://i.imgur.com/2ZDcH2L.png" tvg-country="US",Rocky Hill Channel 16
+https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SFGovTV" tvg-name="SFGovTV" tvg-logo="https://i.imgur.com/uYXuwmV.png" tvg-country="US",SFGovTV
 https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SGTV" tvg-name="SGTV" tvg-logo="https://i.imgur.com/rVyWa2A.png" tvg-country="US",SGTV
