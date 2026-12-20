@@ -3,14 +3,12 @@
 http://200.59.191.177:8000/play/a0lb/index.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="123tv" tvg-name="1-2-3.tv" tvg-logo="https://i.imgur.com/slSUDNX.png" tvg-country="DE",1-2-3.tv
 https://123tv-mx1.flex-cdn.net/index.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="1001Noites" tvg-name="1001 Noites" tvg-logo="https://i.imgur.com/dWA9y2J.png" tvg-country="BR",1001 Noites
-https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="30ATheBeachShow" tvg-name="30A The Beach Show" tvg-logo="https://i.imgur.com/0j5Aget.png" tvg-country="US",30A The Beach Show
 https://30a-tv.com/beachy.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
-https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
 https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
+https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="BSTV" tvg-name="BSTV (Hong Kong)" tvg-logo="https://i.imgur.com/GVYSSgm.png" tvg-country="HK",BSTV (Hong Kong)
 http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="BajoTechoTV" tvg-name="Bajo Techo TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/I2wRq88.png" tvg-country="DO",Bajo Techo TV (1080p) [Not 24/7]
@@ -41,6 +39,8 @@ https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
 https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="HSETrend" tvg-name="HSE Trend" tvg-logo="https://i.imgur.com/qwh2urX.png" tvg-country="DE",HSE Trend
 https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="HSN" tvg-name="HSN" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" tvg-country="US",HSN
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="HSN" tvg-name="HSN" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" tvg-country="US",HSN
 https://986a99ca.wurl.com/v1/hsn_samsung/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="HSN2" tvg-name="HSN2" tvg-logo="https://i.imgur.com/uXBPJHZ.png" tvg-country="US",HSN2
@@ -77,22 +77,18 @@ https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="LotteOneTV" tvg-name="Lotte OneTV" tvg-logo="https://i.imgur.com/bXe7tYE.png" tvg-country="KR",Lotte OneTV
 https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="Magnat" tvg-name="Magnat" tvg-logo="https://i.imgur.com/r485aZL.png" tvg-country="RU",Magnat
-https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="Moymir" tvg-name="Moy mir" tvg-logo="https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png" tvg-country="RU",Moy mir
 https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="NSHomeShopping" tvg-name="NS Home Shopping" tvg-logo="https://i.imgur.com/Q9xsDQo.png" tvg-country="KR",NS Home Shopping
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="NSShopPlus" tvg-name="NS Shop+" tvg-logo="https://i.imgur.com/7KmXNci.png" tvg-country="KR",NS Shop+
 https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="OnTV4U" tvg-name="OnTV4U" tvg-logo="https://i.imgur.com/yaCK1Mh.png" tvg-country="US",OnTV4U
-https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
-https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
 #EXTINF:-1 group-title="海外·购物" tvg-id="QVC" tvg-name="QVC (Germany)" tvg-logo="https://i.imgur.com/EybRtsI.png" tvg-country="DE",QVC (Germany)
