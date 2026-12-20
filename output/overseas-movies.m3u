@@ -8,17 +8,17 @@ http://116.77.33.98:44330/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
-http://74.91.26.218:82/live/cctv6hd.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
 https://0a73-927f-c5b9-8335.kylintv.tv/live/cctv6hd_iphone.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
-http://bztv.tvbus.cc:8081/cdnlive/cctv6.m3u8
+http://74.91.26.218:82/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
-http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
+http://bztv.tvbus.cc:8081/cdnlive/cctv6.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
 http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
 http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN",CCTV-6
+https://live.chinacert.cftest5.cn/cnmg/live/624878396
 #EXTINF:-1 group-title="海外·影视" tvg-id="AndTV" tvg-name="&TV International" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png" tvg-country="IN",&TV International
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="00sReplay" tvg-name="00s Replay" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" tvg-country="US",00s Replay
@@ -44,11 +44,13 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AMCEurope" tvg-name="AMC Europe Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="UK",AMC Europe Bulgary
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AMCEurope" tvg-name="AMC Europe Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="UK",AMC Europe Bulgary
+http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="AMCEurope" tvg-name="AMC Europe Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="UK",AMC Europe Bulgary
 http://212.70.131.37:8000/play/a05k
 #EXTINF:-1 group-title="海外·影视" tvg-id="AMCEurope" tvg-name="AMC Europe Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="UK",AMC Europe Bulgary
 http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="AMCEurope" tvg-name="AMC Europe Bulgary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="UK",AMC Europe Bulgary
-http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="AMCLatinAmerica" tvg-name="AMC Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="US",AMC Latin America
+http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AMCThrillers" tvg-name="AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" tvg-country="US",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ANTENNA2000sMovies" tvg-name="ANTENNA 2000s Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" tvg-country="RU",ANTENNA 2000s Movies
@@ -102,9 +104,9 @@ http://188.115.15.121:8000/play/a02z
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNAsia" tvg-name="AXN Asia Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="SG",AXN Asia Indonesia
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNAsia" tvg-name="AXN Asia Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="SG",AXN Asia Indonesia
-http://125.227.210.55:4050/VideoInput/play.ts
-#EXTINF:-1 group-title="海外·影视" tvg-id="AXNAsia" tvg-name="AXN Asia Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="SG",AXN Asia Indonesia
 http://103.165.207.108:8000/play/a00n/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="AXNAsia" tvg-name="AXN Asia Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="SG",AXN Asia Indonesia
+http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNBlack" tvg-name="AXN Black (Germany)" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="DE",AXN Black (Germany)
 http://88.212.15.50/live/test_black/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNBlack" tvg-name="AXN Black (Germany)" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="DE",AXN Black (Germany)
@@ -116,29 +118,27 @@ http://141.94.193.53/axn_black/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNBlack" tvg-name="AXN Black (Germany)" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="DE",AXN Black (Germany)
 http://85.14.32.26:8800/udp/239.100.10.17:5000
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNBlack" tvg-name="AXN Black (Germany)" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="DE",AXN Black (Germany)
-http://92.114.85.87:8014/play/a00h/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="AXNBlack" tvg-name="AXN Black (Germany)" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="DE",AXN Black (Germany)
 http://92.83.151.161:8808/play/a053/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="AXNCEE" tvg-name="AXN CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES",AXN CEE
+http://88.212.15.50/live/test_axn/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNCEE" tvg-name="AXN CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES",AXN CEE
 http://92.83.151.161:8808/play/a049/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNCEE" tvg-name="AXN CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES",AXN CEE
 http://88.212.15.50/live/axn_hun/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNCEE" tvg-name="AXN CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES",AXN CEE
-http://88.212.15.50/live/test_axn/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="AXNCEE" tvg-name="AXN CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES",AXN CEE
 http://85.11.144.9:4222/AXN
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNCEE" tvg-name="AXN CEE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES",AXN CEE
 https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="AXNCrime" tvg-name="AXN Crime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/AXN_Crime_-_Logo.png/960px-AXN_Crime_-_Logo.png" tvg-country="US",AXN Crime
+#EXTINF:-1 group-title="海外·影视" tvg-id="AXNCrime" tvg-name="AXN Crime" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017" tvg-country="US",AXN Crime
 http://88.212.7.14/live/viasat_film/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="AXNLatinAmerica" tvg-name="AXN Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="US",AXN Latin America
+http://138.121.15.230:9002/AXN/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNLatinAmerica" tvg-name="AXN Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="US",AXN Latin America
 http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNLatinAmerica" tvg-name="AXN Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="US",AXN Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="AXNMovies" tvg-name="AXN Movies" tvg-logo="https://i.imgur.com/tJQckal.png" tvg-country="PT",AXN Movies
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="AXNPoland" tvg-name="AXN Poland" tvg-logo="https://i.imgur.com/i5wOhkf.png" tvg-country="PL",AXN Poland
-http://92.114.85.87:8015/play/a00f/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Action" tvg-name="Action" tvg-logo="https://i.imgur.com/Zv9VsVq.png" tvg-country="FR",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Action24" tvg-name="Action 24 (1080p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png" tvg-country="GR",Action 24 (1080p) [Not 24/7]
@@ -205,14 +205,12 @@ https://jmp2.uk/stvp-IN4000600Q
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="BollywoodClassic" tvg-name="Bollywood Classic Romania" tvg-logo="https://i.imgur.com/ugPo6ca.png" tvg-country="RO",Bollywood Classic Romania
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="BollywoodHD" tvg-name="Bollywood HD Russia" tvg-logo="https://i.imgur.com/scDKOLS.png" tvg-country="RO",Bollywood HD Russia
-https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="BomCine" tvg-name="Bom Cine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-country="ES",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Bonanza" tvg-name="Bonanza" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" tvg-country="US",Bonanza
-https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="Bonanza" tvg-name="Bonanza" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" tvg-country="US",Bonanza
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="Bonanza" tvg-name="Bonanza" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" tvg-country="US",Bonanza
+https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Boreal" tvg-name="Boreal (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/KSquHTG.png" tvg-country="DO",Boreal (720p) [Not 24/7]
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="BoxHits" tvg-name="Box Hits" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-country="VN",Box Hits
@@ -237,6 +235,8 @@ http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CanalPlusActionEurope" tvg-name="Canal+ Action Europe Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" tvg-country="NL",Canal+ Action Europe Czechia
 http://46.149.191.219:9106/play/a01g
+#EXTINF:-1 group-title="海外·影视" tvg-id="CanalPlusBoxOffice" tvg-name="Canal+ Box Office" tvg-logo="https://i.imgur.com/RPZFpcH.png" tvg-country="FR",Canal+ Box Office
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CelestialMovies" tvg-name="Celestial Movies (576i)" tvg-logo="https://i.imgur.com/Mb5ssnu.png" tvg-country="HK",Celestial Movies (576i)
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Charge" tvg-name="Charge!" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/" tvg-country="US",Charge!
@@ -278,15 +278,15 @@ http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineTerror" tvg-name="Cine Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-country="US",Cine Terror
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineTerror" tvg-name="Cine Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-country="US",Cine Terror
-https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="CineTerror" tvg-name="Cine Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-country="US",Cine Terror
 https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="CineTerror" tvg-name="Cine Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-country="US",Cine Terror
+https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineThrillersbyPlutoTV" tvg-name="Cine Thrillers by Pluto TV" tvg-logo="https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png" tvg-country="DE",Cine Thrillers by Pluto TV
 https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineWestern" tvg-name="Cine Western (France)" tvg-logo="https://i.imgur.com/tteOFkL.png" tvg-country="FR",Cine Western (France)
-https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="CineWestern" tvg-name="Cine Western (France)" tvg-logo="https://i.imgur.com/tteOFkL.png" tvg-country="FR",Cine Western (France)
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="CineWestern" tvg-name="Cine Western (France)" tvg-logo="https://i.imgur.com/tteOFkL.png" tvg-country="FR",Cine Western (France)
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineWesternbyPlutoTV" tvg-name="Cine Western by Pluto TV" tvg-logo="https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png" tvg-country="DE",Cine Western by Pluto TV
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CinebyPlutoTV" tvg-name="Cine by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png" tvg-country="DE",Cine by Pluto TV
@@ -295,6 +295,10 @@ https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
 https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CinePlusClassic" tvg-name="Cine+ Classic" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" tvg-country="FR",Cine+ Classic
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+#EXTINF:-1 group-title="海外·影视" tvg-id="CinePlusEmotion" tvg-name="Cine+ Emotion" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" tvg-country="FR",Cine+ Emotion
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="CinePlusFrisson" tvg-name="Cine+ Frisson" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" tvg-country="FR",Cine+ Frisson
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineAr" tvg-name="Cine.Ar" tvg-logo="https://i.imgur.com/Iozv4tT.png" tvg-country="AR",Cine.Ar
 http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Cine34" tvg-name="Cine34 [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png" tvg-country="IT",Cine34 [Geo-blocked]
@@ -303,8 +307,6 @@ https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineLatino" tvg-name="CineLatino" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-country="MX",CineLatino
 http://168.196.127.137:6001/play/a08o/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="CineMaraton" tvg-name="CineMaraton" tvg-logo="https://i.imgur.com/BY8UZa0.png" tvg-country="RO",CineMaraton
-https://live.colatvromania.com/cinemaraton/manifest
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineStar1Bulgaria" tvg-name="CineStar 1 Bulgaria" tvg-logo="https://i.imgur.com/t9vVTLH.png" tvg-country="BG",CineStar 1 Bulgaria
 http://213.91.179.28:8000/play/a05h
 #EXTINF:-1 group-title="海外·影视" tvg-id="CineStarActionBulgaria" tvg-name="CineStar Action Bulgaria" tvg-logo="https://i.imgur.com/bTf7A9J.png" tvg-country="BG",CineStar Action Bulgaria
@@ -422,43 +424,35 @@ http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="海外·影视" tvg-id="EBSCinema" tvg-name="EBS Cinema" tvg-logo="https://i.imgur.com/fewPTFE.png" tvg-country="US",EBS Cinema
 https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ETVCinema" tvg-name="ETV Cinema" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" tvg-country="IN",ETV Cinema
-https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 group-title="海外·影视" tvg-id="ETVCinema" tvg-name="ETV Cinema" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" tvg-country="IN",ETV Cinema
 https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="ETVCinema" tvg-name="ETV Cinema" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" tvg-country="IN",ETV Cinema
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 group-title="海外·影视" tvg-id="EbonyTVbyLionsgate" tvg-name="Ebony TV by Lionsgate (1080p) [Geo-blocked]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" tvg-country="US",Ebony TV by Lionsgate (1080p) [Geo-blocked]
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="EmotionL" tvg-name="Emotion L" tvg-logo="https://i.imgur.com/MP34aaj.png" tvg-country="FR",Emotion L
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="EpicBhojpuri" tvg-name="Epic Bhojpuri" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540" tvg-country="IN",Epic Bhojpuri
-https://fta.ektv.in/live/467/master.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="EpicBhojpuri" tvg-name="Epic Bhojpuri" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540" tvg-country="IN",Epic Bhojpuri
 https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusAction" tvg-name="FILMBOX+ Action" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png" tvg-country="PL",FILMBOX+ Action
-http://92.114.85.87:8008/play/a007/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy
-http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy
+#EXTINF:-1 group-title="海外·影视" tvg-id="EpicBhojpuri" tvg-name="Epic Bhojpuri" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540" tvg-country="IN",Epic Bhojpuri
+https://fta.ektv.in/live/467/master.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy Czechia
 http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy Czechia
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy Czechia" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy Czechia
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusComedy" tvg-name="FILMBOX+ Comedy" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL",FILMBOX+ Comedy
-http://92.114.85.87:8008/play/a009/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion Adria" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion Adria
 http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion Adria" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion Adria
 http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion Adria" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion Adria
 http://213.91.179.28:8000/play/a04r
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion
+#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion Adria" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion Adria
 https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusEmotion" tvg-name="FILMBOX+ Emotion" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL",FILMBOX+ Emotion
-http://92.114.85.87:8008/play/a008/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusFestival" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" tvg-country="PL",FILMBOX+ Festival
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusFestival" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" tvg-country="PL",FILMBOX+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusFestival" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" tvg-country="PL",FILMBOX+ Festival
-http://92.114.85.87:8018/play/a009/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusHits" tvg-name="FILMBOX+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" tvg-country="PL",FILMBOX+ Hits
 http://88.212.7.14/live/fb_premium_hungary/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FILMBOXPlusHits" tvg-name="FILMBOX+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" tvg-country="PL",FILMBOX+ Hits
@@ -493,18 +487,18 @@ http://46.149.191.219:9100/play/a015
 http://88.212.7.14/live/filmbox_hungary/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FeniksplusKino" tvg-name="Feniks plus Kino" tvg-logo="https://i.imgur.com/S9OPMLE.png" tvg-country="RU",Feniks plus Kino
 http://31.148.48.15/Feniks_plus_kino/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="FilmArts" tvg-name="Film & Arts" tvg-logo="https://i.imgur.com/ukdmEKD.png" tvg-country="AR",Film & Arts
+http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FilmCafe" tvg-name="Film Cafe" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-country="HU",Film Cafe
 http://88.212.7.14/live/film_cafe/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FilmCafe" tvg-name="Film Cafe" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-country="HU",Film Cafe
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FilmMania" tvg-name="Film Mania Romania" tvg-logo="https://i.imgur.com/crhsomk.png" tvg-country="HU",Film Mania Romania
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 group-title="海外·影视" tvg-id="FilmNow" tvg-name="Film Now (576i)" tvg-logo="https://i.imgur.com/sSoRvGz.png" tvg-country="RO",Film Now (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FilmPlus" tvg-name="Film+ (Czech Republic)" tvg-logo="https://i.imgur.com/OBYuY3S.png" tvg-country="CZ",Film+ (Czech Republic)
-http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="FilmPlus" tvg-name="Film+ (Czech Republic)" tvg-logo="https://i.imgur.com/OBYuY3S.png" tvg-country="CZ",Film+ (Czech Republic)
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="FilmPlus" tvg-name="Film+ (Czech Republic)" tvg-logo="https://i.imgur.com/OBYuY3S.png" tvg-country="CZ",Film+ (Czech Republic)
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Film4" tvg-name="Film4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958" tvg-country="HU",Film4
 http://88.212.7.14/live/film4_hun/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="FilmRiseForensicFiles" tvg-name="FilmRise Forensic Files (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/8j2npVc.png" tvg-country="US",FilmRise Forensic Files (720p) [Geo-blocked]
@@ -585,12 +579,10 @@ http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBO" tvg-name="HBO (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="BR",HBO (Brazil)
 https://streaming.sattvgo.com.br/HBO/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="HBO" tvg-name="HBO (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="BR",HBO (Brazil)
-http://tvsen7.aynascope.net/hbo/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="HBO2" tvg-name="HBO 2 (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-country="BR",HBO 2 (Brazil)
-http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBO2" tvg-name="HBO 2 (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-country="BR",HBO 2 (Brazil)
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="HBO2" tvg-name="HBO 2 (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-country="BR",HBO 2 (Brazil)
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBO2" tvg-name="HBO 2 (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-country="BR",HBO 2 (Brazil)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBO2" tvg-name="HBO 2 (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-country="BR",HBO 2 (Brazil)
@@ -608,15 +600,15 @@ https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBO3CentralEurope" tvg-name="HBO 3 Central Europe HD (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-country="HU",HBO 3 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO3_HD/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOAsia" tvg-name="HBO Asia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" tvg-country="SG",HBO Asia
-http://antm.dynu.net:14285/rtp/232.84.1.19:8088
-#EXTINF:-1 group-title="海外·影视" tvg-id="HBOAsia" tvg-name="HBO Asia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" tvg-country="SG",HBO Asia
 http://103.148.210.190:8000/play/a0s8/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="HBOAsia" tvg-name="HBO Asia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" tvg-country="SG",HBO Asia
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOAsia" tvg-name="HBO Asia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" tvg-country="SG",HBO Asia
 http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOCentralEurope" tvg-name="HBO Central Europe HD (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="HU",HBO Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO_HD/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="HBOHits" tvg-name="HBO Hits" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png" tvg-country="US",HBO Hits
-http://tvsen7.aynascope.net/hbo2/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="HBOLatinAmerica" tvg-name="HBO Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="US",HBO Latin America
+https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOLatinAmerica" tvg-name="HBO Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="US",HBO Latin America
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOMundi" tvg-name="HBO Mundi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" tvg-country="BR",HBO Mundi
@@ -627,8 +619,6 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
 https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOSignature" tvg-name="HBO Signature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" tvg-country="BR",HBO Signature
 https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="HBOSignatureLatinAmerica" tvg-name="HBO Signature Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" tvg-country="US",HBO Signature Latin America
-https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOXtremeLatinAmerica" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-country="US",HBO Xtreme Latin America
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="HBOPlus" tvg-name="HBO+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-country="BR",HBO+
@@ -764,13 +754,13 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MaxcineKids" tvg-name="Maxcine Kids" tvg-logo="https://gia.tv/streams/pptv/209909.png" tvg-country="US",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Medium" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-country="DE",Medium (Germany)
-https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="Medium" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-country="DE",Medium (Germany)
-https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="Medium" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-country="DE",Medium (Germany)
 https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Medium" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-country="DE",Medium (Germany)
 https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="Medium" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-country="DE",Medium (Germany)
+https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="Medium" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" tvg-country="DE",Medium (Germany)
+https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MegaCineTV" tvg-name="Mega Cine TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" tvg-country="DO",Mega Cine TV
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MegaExtrenoHD" tvg-name="Mega Extreno" tvg-logo="https://cdn.vaughnsoft.net/profile/1792355588/mega_extremo.jpg" tvg-country="US",Mega Extreno
@@ -782,9 +772,9 @@ http://190.60.41.52:25000/play/a052/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MerryChristmasfromViafree" tvg-name="Merry Christmas from Viafree" tvg-logo="https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png" tvg-country="SE",Merry Christmas from Viafree
 https://jmp2.uk/plu-63048147b09fd60007847a08.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MerryChristmasfromViafree" tvg-name="Merry Christmas from Viafree" tvg-logo="https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png" tvg-country="SE",Merry Christmas from Viafree
-https://jmp2.uk/plu-6304854ac6073d0007259fe1.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="MerryChristmasfromViafree" tvg-name="Merry Christmas from Viafree" tvg-logo="https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png" tvg-country="SE",Merry Christmas from Viafree
 https://jmp2.uk/plu-63047bd6b0726b000795341d.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="MerryChristmasfromViafree" tvg-name="Merry Christmas from Viafree" tvg-logo="https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png" tvg-country="SE",Merry Christmas from Viafree
+https://jmp2.uk/plu-6304854ac6073d0007259fe1.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MetaFilmTV" tvg-name="Meta Film TV" tvg-country="IR",Meta Film TV
 https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Mirovoekino" tvg-name="Mirovoe kino" tvg-logo="https://tele2.server-img.lfstrm.tv/images/channel_logos/logo_65c24031d8bec399a7aa2226.png" tvg-country="KZ",Mirovoe kino
@@ -798,9 +788,9 @@ https://shift03.isp.bg/MovieStar/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MovieBox" tvg-name="MovieBox" tvg-logo="https://www.mongolsat.mn/assets/img/channel/909.png" tvg-country="MN",MovieBox
 https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd
 #EXTINF:-1 group-title="海外·影视" tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/h1ejU90.png" tvg-country="US",MovieSphere
-https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/h1ejU90.png" tvg-country="US",MovieSphere
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/h1ejU90.png" tvg-country="US",MovieSphere
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/h1ejU90.png" tvg-country="US",MovieSphere
 https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/h1ejU90.png" tvg-country="US",MovieSphere
@@ -855,16 +845,18 @@ https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NewFlix" tvg-name="NewFlix" tvg-country="IR",NewFlix
 https://newfhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="NextHD" tvg-name="Next" tvg-logo="https://i.imgur.com/c2rF3SS.png" tvg-country="PY",Next
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NileDrama" tvg-name="Nile Drama" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-country="EG",Nile Drama
 http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NollyAfrica" tvg-name="Nolly Africa" tvg-logo="https://i.imgur.com/IxtGpti.png" tvg-country="UK",Nolly Africa
 https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NonStopKungFu" tvg-name="NonStop Kung Fu" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" tvg-country="SE",NonStop Kung Fu
-https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8
+https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NonStopKungFu" tvg-name="NonStop Kung Fu" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" tvg-country="SE",NonStop Kung Fu
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NonStopKungFu" tvg-name="NonStop Kung Fu" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" tvg-country="SE",NonStop Kung Fu
-https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
+https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="NostalgiaTV" tvg-name="Nostalgia TV" tvg-logo="https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png" tvg-country="RO",Nostalgia TV
 https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ONMovies" tvg-name="ON Movies" tvg-logo="https://i.ibb.co/fdbgvtT8/IMG-2523.webp" tvg-country="VN",ON Movies
@@ -916,13 +908,13 @@ https://jmp2.uk/plu-661f8f01801af800083d9d81.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVBangBang" tvg-name="Pluto TV Bang Bang" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" tvg-country="US",Pluto TV Bang Bang
 https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVBudTerence" tvg-name="Pluto TV Bud & Terence (Germany)" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" tvg-country="DE",Pluto TV Bud & Terence (Germany)
-https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVBudTerence" tvg-name="Pluto TV Bud & Terence (Germany)" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" tvg-country="DE",Pluto TV Bud & Terence (Germany)
 https://jmp2.uk/plu-65b916ec3af63d00084c5841.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVBudTerence" tvg-name="Pluto TV Bud & Terence (Germany)" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" tvg-country="DE",Pluto TV Bud & Terence (Germany)
-https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8
+https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVBudTerence" tvg-name="Pluto TV Bud & Terence (Germany)" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" tvg-country="DE",Pluto TV Bud & Terence (Germany)
 https://jmp2.uk/plu-65b917720d9ab4000833f323.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVBudTerence" tvg-name="Pluto TV Bud & Terence (Germany)" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" tvg-country="DE",Pluto TV Bud & Terence (Germany)
+https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCatastrofes" tvg-name="Pluto TV Catastrofes" tvg-logo="https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png" tvg-country="DE",Pluto TV Catastrofes
 https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVChristmastuttolanno" tvg-name="Pluto TV Christmas tutto l'anno" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG_1770018716998.png" tvg-country="DE",Pluto TV Christmas tutto l'anno
@@ -948,9 +940,9 @@ https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCineCrimen" tvg-name="Pluto TV Cine Crimen" tvg-logo="https://images.pluto.tv/channels/624af40c004f8000079b784d/colorLogoPNG.png" tvg-country="US",Pluto TV Cine Crimen
 https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCineDrama" tvg-name="Pluto TV Cine Drama" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" tvg-country="US",Pluto TV Cine Drama
-https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCineDrama" tvg-name="Pluto TV Cine Drama" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" tvg-country="US",Pluto TV Cine Drama
 https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCineDrama" tvg-name="Pluto TV Cine Drama" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" tvg-country="US",Pluto TV Cine Drama
+https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCineEstelar" tvg-name="Pluto TV Cine Estelar" tvg-logo="https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png" tvg-country="US",Pluto TV Cine Estelar
 https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCineFamilia" tvg-name="Pluto TV Cine Familia" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png" tvg-country="US",Pluto TV Cine Familia
@@ -978,15 +970,15 @@ https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCinemaOrientale" tvg-name="Pluto TV Cinema Orientale" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png" tvg-country="DE",Pluto TV Cinema Orientale
 https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCrimeDrama" tvg-name="Pluto TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" tvg-country="US",Pluto TV Crime Drama
-https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCrimeDrama" tvg-name="Pluto TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" tvg-country="US",Pluto TV Crime Drama
 https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCrimeDrama" tvg-name="Pluto TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" tvg-country="US",Pluto TV Crime Drama
+https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCrimeMovies" tvg-name="Pluto TV Crime Movies" tvg-logo="https://i.imgur.com/SJcqknt.png" tvg-country="US",Pluto TV Crime Movies
 https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCultFilms" tvg-name="Pluto TV Cult Films (Germany)" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png" tvg-country="DE",Pluto TV Cult Films (Germany)
-https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCultFilms" tvg-name="Pluto TV Cult Films (Germany)" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png" tvg-country="DE",Pluto TV Cult Films (Germany)
 https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVCultFilms" tvg-name="Pluto TV Cult Films (Germany)" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png" tvg-country="DE",Pluto TV Cult Films (Germany)
+https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVDanskeklassikere" tvg-name="Pluto TV Danske klassikere" tvg-logo="https://images.pluto.tv/channels/67d2b814fe36d6e7b1d2318a/colorLogoPNG.png" tvg-country="SE",Pluto TV Danske klassikere
 https://jmp2.uk/plu-67d2b814fe36d6e7b1d2318a.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVDrama" tvg-name="Pluto TV Drama" tvg-logo="https://i.imgur.com/PvhbHTZ.png" tvg-country="US",Pluto TV Drama
@@ -1002,13 +994,13 @@ https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFiccaoCientifica" tvg-name="Pluto TV Ficcao Cientifica" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png" tvg-country="US",Pluto TV Ficcao Cientifica
 https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFilm" tvg-name="Pluto TV Film (Germany)" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png" tvg-country="DE",Pluto TV Film (Germany)
-https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8
+https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFilm" tvg-name="Pluto TV Film (Germany)" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png" tvg-country="DE",Pluto TV Film (Germany)
-https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8
+https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFilm" tvg-name="Pluto TV Film (Germany)" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png" tvg-country="DE",Pluto TV Film (Germany)
 https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFilm" tvg-name="Pluto TV Film (Germany)" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png" tvg-country="DE",Pluto TV Film (Germany)
-https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8
+https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFilmAzione" tvg-name="Pluto TV Film Azione" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoPNG.png" tvg-country="DE",Pluto TV Film Azione
 https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVFilmCommedia" tvg-name="Pluto TV Film Commedia" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoPNG.png" tvg-country="DE",Pluto TV Film Commedia
@@ -1032,11 +1024,11 @@ https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVHaialarm" tvg-name="Pluto TV Haialarm" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" tvg-country="DE",Pluto TV Haialarm
 https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVHarlequin" tvg-name="Pluto TV Harlequin" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" tvg-country="SE",Pluto TV Harlequin
-https://jmp2.uk/plu-68c01b9a6bdcf3b9a64febcc.m3u8
+https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVHarlequin" tvg-name="Pluto TV Harlequin" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" tvg-country="SE",Pluto TV Harlequin
 https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVHarlequin" tvg-name="Pluto TV Harlequin" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" tvg-country="SE",Pluto TV Harlequin
-https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8
+https://jmp2.uk/plu-68c01b9a6bdcf3b9a64febcc.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVHorror" tvg-name="Pluto TV Horror" tvg-logo="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/colorLogoPNG.png" tvg-country="US",Pluto TV Horror
 https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVHorror" tvg-name="Pluto TV Horror" tvg-logo="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/colorLogoPNG.png" tvg-country="US",Pluto TV Horror
@@ -1046,9 +1038,9 @@ https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVInvasionAlien" tvg-name="Pluto TV Invasion Alien" tvg-logo="https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png" tvg-country="DE",Pluto TV Invasion Alien
 https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVJohnWayne" tvg-name="Pluto TV John Wayne" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" tvg-country="SE",Pluto TV John Wayne
-https://jmp2.uk/plu-655ca99dfbc15b00081f209c.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVJohnWayne" tvg-name="Pluto TV John Wayne" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" tvg-country="SE",Pluto TV John Wayne
 https://jmp2.uk/plu-655caaaac0fc8800086f5d99.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVJohnWayne" tvg-name="Pluto TV John Wayne" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" tvg-country="SE",Pluto TV John Wayne
+https://jmp2.uk/plu-655ca99dfbc15b00081f209c.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVJohnWayne" tvg-name="Pluto TV John Wayne" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" tvg-country="SE",Pluto TV John Wayne
 https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVKultfilm" tvg-name="Pluto TV Kultfilm" tvg-logo="https://images.pluto.tv/channels/63dbe7ed51f5d000083e9499/colorLogoPNG.png" tvg-country="SE",Pluto TV Kultfilm
@@ -1080,17 +1072,17 @@ https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVRomance" tvg-name="Pluto TV Romance" tvg-logo="https://i.imgur.com/GJBxfyf.png" tvg-country="US",Pluto TV Romance
 https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVRomantik" tvg-name="Pluto TV Romantik" tvg-logo="https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png" tvg-country="SE",Pluto TV Romantik
-https://jmp2.uk/plu-63a19da6847a090007f230da.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVRomantik" tvg-name="Pluto TV Romantik" tvg-logo="https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png" tvg-country="SE",Pluto TV Romantik
 https://jmp2.uk/plu-63a1c954d3897300079fcb12.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVRomantik" tvg-name="Pluto TV Romantik" tvg-logo="https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png" tvg-country="SE",Pluto TV Romantik
+https://jmp2.uk/plu-63a19da6847a090007f230da.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVRomantikk" tvg-name="Pluto TV Romantikk" tvg-logo="https://images.pluto.tv/channels/63a19bb5e6914b000721b5c0/colorLogoPNG_1767773376618.png" tvg-country="SE",Pluto TV Romantikk
 https://jmp2.uk/plu-63a19bb5e6914b000721b5c0.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVSciFi" tvg-name="Pluto TV Sci-Fi" tvg-logo="https://images.pluto.tv/channels/66166cb1307fa30008f275e7/colorLogoPNG.png" tvg-country="US",Pluto TV Sci-Fi
 https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVSciFi" tvg-name="Pluto TV Sci-Fi" tvg-logo="https://images.pluto.tv/channels/66166cb1307fa30008f275e7/colorLogoPNG.png" tvg-country="US",Pluto TV Sci-Fi
-https://jmp2.uk/plu-5f2817d3d7573a00080f9175.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVSciFi" tvg-name="Pluto TV Sci-Fi" tvg-logo="https://images.pluto.tv/channels/66166cb1307fa30008f275e7/colorLogoPNG.png" tvg-country="US",Pluto TV Sci-Fi
 https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVSciFi" tvg-name="Pluto TV Sci-Fi" tvg-logo="https://images.pluto.tv/channels/66166cb1307fa30008f275e7/colorLogoPNG.png" tvg-country="US",Pluto TV Sci-Fi
+https://jmp2.uk/plu-5f2817d3d7573a00080f9175.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVSerieSciFi" tvg-name="Pluto TV Serie Sci-Fi" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png" tvg-country="DE",Pluto TV Serie Sci-Fi
 https://jmp2.uk/plu-67ed14aaf7c5d70b9089c3bf.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVSpotlight" tvg-name="Pluto TV Spotlight" tvg-logo="https://i.imgur.com/UmuJkVB.png" tvg-country="US",Pluto TV Spotlight
@@ -1098,9 +1090,9 @@ https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVStaffPicks" tvg-name="Pluto TV Staff Picks" tvg-logo="https://i.imgur.com/JzwO8IO.png" tvg-country="US",Pluto TV Staff Picks
 https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVStarTrek" tvg-name="Pluto TV Star Trek (Germany)" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" tvg-country="DE",Pluto TV Star Trek (Germany)
-https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVStarTrek" tvg-name="Pluto TV Star Trek (Germany)" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" tvg-country="DE",Pluto TV Star Trek (Germany)
 https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVStarTrek" tvg-name="Pluto TV Star Trek (Germany)" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" tvg-country="DE",Pluto TV Star Trek (Germany)
+https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVTerror" tvg-name="Pluto TV Terror" tvg-logo="https://i.imgur.com/eWtoHDM.png" tvg-country="US",Pluto TV Terror
 https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVTerrorTrash" tvg-name="Pluto TV Terror Trash" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" tvg-country="US",Pluto TV Terror Trash
@@ -1112,21 +1104,21 @@ https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVTrendingNow" tvg-name="Pluto TV Trending Now" tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" tvg-country="US",Pluto TV Trending Now
 https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWestern" tvg-name="Pluto TV Western" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" tvg-country="DE",Pluto TV Western
-https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWestern" tvg-name="Pluto TV Western" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" tvg-country="DE",Pluto TV Western
 https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWestern" tvg-name="Pluto TV Western" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" tvg-country="DE",Pluto TV Western
-https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWesterns" tvg-name="Pluto TV Westerns" tvg-logo="https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png" tvg-country="US",Pluto TV Westerns
 https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWesterns" tvg-name="Pluto TV Westerns" tvg-logo="https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png" tvg-country="US",Pluto TV Westerns
 https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWildWest" tvg-name="Pluto TV Wild West" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" tvg-country="SE",Pluto TV Wild West
+https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWildWest" tvg-name="Pluto TV Wild West" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" tvg-country="SE",Pluto TV Wild West
 https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWildWest" tvg-name="Pluto TV Wild West" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" tvg-country="SE",Pluto TV Wild West
 https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVWildWest" tvg-name="Pluto TV Wild West" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" tvg-country="SE",Pluto TV Wild West
-https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PlutoTVZombies" tvg-name="Pluto TV Zombies" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" tvg-country="DE",Pluto TV Zombies
 https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PocketFilms" tvg-name="Pocket Films" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png" tvg-country="IN",Pocket Films
@@ -1135,8 +1127,6 @@ https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca14134
 http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
 #EXTINF:-1 group-title="海外·影视" tvg-id="PopcornCentral" tvg-name="Popcorn Central" tvg-logo="https://i.imgur.com/ULGVjyC.png" tvg-country="MX",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="ProCinema" tvg-name="Pro Cinema" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" tvg-country="RO",Pro Cinema
-https://live.colatvromania.com/procinema/manifest
 #EXTINF:-1 group-title="海外·影视" tvg-id="Prokino" tvg-name="Prokino" tvg-logo="https://i.imgur.com/Vm9nbi8.png" tvg-country="UA",Prokino
 http://dtv.vol.net.ua/ProKino/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="PublicMovies" tvg-name="Public Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_MOVIES/images/LOGO_HD/image.png" tvg-country="IN",Public Movies
@@ -1203,6 +1193,8 @@ https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 https://cdn.pishow.tv/ott/live/337/master.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ShubhCinemaTV" tvg-name="Shubh Cinema TV" tvg-logo="https://i.imgur.com/RQhorAG.png" tvg-country="IN",Shubh Cinema TV
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="SilkWayCinema" tvg-name="Silk Way Cinema (1080p) [Geo-blocked]" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" tvg-country="KZ",Silk Way Cinema (1080p) [Geo-blocked]
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="SkyCinemaAction" tvg-name="Sky Cinema Action" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png" tvg-country="IT",Sky Cinema Action
 http://109.169.87.42:8080/stream/26/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="SkyCinemaCollection" tvg-name="Sky Cinema Collection" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png" tvg-country="IT",Sky Cinema Collection
@@ -1225,6 +1217,8 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="SkyPrimafila16" tvg-name="Sky Primafila 16" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT",Sky Primafila 16
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="SkyPrimafila18" tvg-name="Sky Primafila 18" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT",Sky Primafila 18
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="SkyPrimafila2" tvg-name="Sky Primafila 2" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT",Sky Primafila 2
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="SkyPrimafila4" tvg-name="Sky Primafila 4" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT",Sky Primafila 4
@@ -1290,19 +1284,19 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTamilTelevision" tvg-name="Star Tamil Television" tvg-logo="https://i.imgur.com/fjHcr9z.jpg" tvg-country="LK",Star Tamil Television
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekMovies" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-country="SE",Star Trek Movies
+https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekMovies" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-country="SE",Star Trek Movies
 https://jmp2.uk/plu-6400c228498393000878a9b7.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekMovies" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-country="SE",Star Trek Movies
 https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekMovies" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-country="SE",Star Trek Movies
-https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekDeepSpaceNine" tvg-name="Star Trek: Deep Space Nine" tvg-logo="https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png" tvg-country="US",Star Trek: Deep Space Nine
 https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekTheNextGeneration" tvg-name="Star Trek: The Next Generation" tvg-logo="https://images.pluto.tv/channels/695c32e61ca20bb8ca802eb9/colorLogoPNG_1768440087394.png" tvg-country="US",Star Trek: The Next Generation
 https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekTheOriginalSeries" tvg-name="Star Trek: The Original Series (Germany)" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" tvg-country="DE",Star Trek: The Original Series (Germany)
-https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekTheOriginalSeries" tvg-name="Star Trek: The Original Series (Germany)" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" tvg-country="DE",Star Trek: The Original Series (Germany)
 https://jmp2.uk/plu-693add137e308621c051e733.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekTheOriginalSeries" tvg-name="Star Trek: The Original Series (Germany)" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" tvg-country="DE",Star Trek: The Original Series (Germany)
+https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekTheOriginalSeries" tvg-name="Star Trek: The Original Series (Germany)" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" tvg-country="DE",Star Trek: The Original Series (Germany)
 https://jmp2.uk/plu-693addd62bf6cf7414c4b2fc.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StarTrekVoyager" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" tvg-country="US",Star Trek: Voyager
@@ -1313,10 +1307,6 @@ http://168.228.44.241:9998/play/a0e1/index.m3u8
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="StudioOnePlus" tvg-name="Studio One +" tvg-logo="https://i.imgur.com/yOPB7JB.png" tvg-country="IN",Studio One +
 https://cdn.pishow.tv/ott/live/276/master.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="SundanceTV" tvg-name="Sundance TV (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png" tvg-country="PL",Sundance TV (576i)
-http://92.114.85.87:8003/play/a004/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="SuriyanTV" tvg-name="Suriyan TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png" tvg-country="IN",Suriyan TV
-https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TCM" tvg-name="TCM (Spain)" tvg-logo="https://i.imgur.com/juCNJxd.png" tvg-country="ES",TCM (Spain)
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TCM" tvg-name="TCM (Spain)" tvg-logo="https://i.imgur.com/juCNJxd.png" tvg-country="ES",TCM (Spain)
@@ -1333,12 +1323,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/play
 https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TV1000RussianKinoGlobal" tvg-name="TV1000 Russian Kino Global" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" tvg-country="RU",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 group-title="海外·影视" tvg-id="TV4Film" tvg-name="TV4 Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" tvg-country="SE",TV4 Film
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TVCARiBCinema" tvg-name="TVCARiB Cinema (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fvGlwKo.png" tvg-country="SX",TVCARiB Cinema (720p) [Not 24/7]
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TVSDriveInMovie" tvg-name="TVS Drive In Movie" tvg-logo="https://i.imgur.com/OR9APjb.png" tvg-country="US",TVS Drive In Movie
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Tamasha" tvg-name="Tamasha" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png" tvg-country="IR",Tamasha
-https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TelecineAction" tvg-name="Telecine Action" tvg-logo="https://i.imgur.com/BHYWG0h.png" tvg-country="BR",Telecine Action
 http://46.151.196.223:14326
 #EXTINF:-1 group-title="海外·影视" tvg-id="TelecineCult" tvg-name="Telecine Cult" tvg-logo="https://i.imgur.com/6GuHXnr.png" tvg-country="BR",Telecine Cult
@@ -1352,15 +1344,13 @@ http://45.185.15.154:9080/stream/29/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ThalaaTV" tvg-name="Thalaa TV" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" tvg-country="IN",Thalaa TV
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TheMovieClub" tvg-name="The Movie Club" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" tvg-country="IN",The Movie Club
-https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="TheMovieClub" tvg-name="The Movie Club" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" tvg-country="IN",The Movie Club
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+#EXTINF:-1 group-title="海外·影视" tvg-id="TheTwilightZone" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" tvg-country="SE",The Twilight Zone
+https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TheTwilightZone" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" tvg-country="SE",The Twilight Zone
 https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TheTwilightZone" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" tvg-country="SE",The Twilight Zone
 https://jmp2.uk/plu-6512d3a0bdcb19000799cc82.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="TheTwilightZone" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" tvg-country="SE",The Twilight Zone
-https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="TheWildWildWest" tvg-name="The Wild Wild West" tvg-logo="https://images.pluto.tv/channels/664e640a0120f40008be4582/colorLogoPNG.png" tvg-country="US",The Wild Wild West
 https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="Thrill" tvg-name="Thrill" tvg-logo="https://i.imgur.com/Y282owj.png" tvg-country="HK",Thrill
@@ -1381,6 +1371,10 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
 #EXTINF:-1 group-title="海外·影视" tvg-id="UniversalCinema" tvg-name="Universal Cinema" tvg-logo="https://i.imgur.com/XxfET68.png" tvg-country="US",Universal Cinema
 http://45.167.1.138:8000/play/a06m
+#EXTINF:-1 group-title="海外·影视" tvg-id="VFilmHits" tvg-name="V Film Hits" tvg-logo="https://i.imgur.com/ga6EOsb.png" tvg-country="SE",V Film Hits
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="VFilmPremiere" tvg-name="V Film Premiere" tvg-logo="https://i.imgur.com/QdFKe21.png" tvg-country="SE",V Film Premiere
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="VelvetGoldenCollection" tvg-name="Velvet. Golden Collection" tvg-logo="https://interra-cdn-europe1.b-cdn.net/zolo.png" tvg-country="RU",Velvet. Golden Collection
 https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="VelvetScary" tvg-name="Velvet. Scary" tvg-logo="https://antiabuse-container.b-cdn.net/uzh1.png" tvg-country="RU",Velvet. Scary
@@ -1388,11 +1382,11 @@ https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="VelvetSovetskoeKino" tvg-name="Velvet. Sovetskoe Kino" tvg-logo="https://interra-cdn-europe1.b-cdn.net/soviet.png" tvg-country="RU",Velvet. Sovetskoe Kino
 https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ViafreeMovies" tvg-name="Viafree Movies" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" tvg-country="SE",Viafree Movies
-https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="ViafreeMovies" tvg-name="Viafree Movies" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" tvg-country="SE",Viafree Movies
 https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ViafreeMovies" tvg-name="Viafree Movies" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" tvg-country="SE",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="ViafreeMovies" tvg-name="Viafree Movies" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" tvg-country="SE",Viafree Movies
+https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKino" tvg-name="Viasat Kino (Romania) (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" tvg-country="RO",Viasat Kino (Romania) (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKino" tvg-name="Viasat Kino (Romania) (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" tvg-country="RO",Viasat Kino (Romania) (576i)
@@ -1401,16 +1395,14 @@ http://176.61.157.250/TV1000/index.m3u8
 http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKino" tvg-name="Viasat Kino (Romania) (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" tvg-country="RO",Viasat Kino (Romania) (576i)
 http://85.14.32.26:8800/udp/239.100.10.100:5000
-#EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKinoAction" tvg-name="Viasat Kino Action" tvg-logo="https://i.imgur.com/HwsNIDK.png" tvg-country="UA",Viasat Kino Action
+#EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKinoAction" tvg-name="Viasat Kino Action" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-country="UA",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKinoWorld" tvg-name="Viasat Kino World" tvg-logo="https://i.imgur.com/GPiE2Rb.png" tvg-country="UA",Viasat Kino World
+#EXTINF:-1 group-title="海外·影视" tvg-id="ViasatKinoWorld" tvg-name="Viasat Kino World" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132" tvg-country="UA",Viasat Kino World
 http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 group-title="海外·影视" tvg-id="WarnerChannel" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US",Warner Channel
-http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="WarnerChannel" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US",Warner Channel
-https://cdnbarinas.tvzamora.com/warner/index.m3u8
-#EXTINF:-1 group-title="海外·影视" tvg-id="WarnerChannel" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="WarnerChannel" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US",Warner Channel
+http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="WarnerChannel" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US",Warner Channel
 http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="WarnerChannel" tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US",Warner Channel
@@ -1435,6 +1427,8 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ZeeAction" tvg-name="Zee Action" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540" tvg-country="IN",Zee Action
 http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 group-title="海外·影视" tvg-id="ZeeCinema" tvg-name="Zee Cinema" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" tvg-country="IN",Zee Cinema
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="ZeeSouthFlix" tvg-name="Zee South Flix" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png" tvg-country="IN",Zee South Flix
 https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
 #EXTINF:-1 group-title="海外·影视" tvg-id="bTVAction" tvg-name="bTV Action" tvg-logo="https://i.imgur.com/hGUXHuT.png" tvg-country="BG",bTV Action
