@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
 #EXTINF:-1 group-title="海外·旅行" tvg-id="ArubaTV" tvg-name="Aruba.TV" tvg-logo="https://i.imgur.com/9fWY09U.png" tvg-country="AW",Aruba.TV
 https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
+#EXTINF:-1 group-title="海外·旅行" tvg-id="BamBarBiaTV" tvg-name="BamBarBia.TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/zdRvy87.png" tvg-country="UA",BamBarBia.TV (720p) [Not 24/7]
+http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="BeachTVFloridaAlabama" tvg-name="Beach TV Florida & Alabama" tvg-logo="https://i.imgur.com/weypM9C.png" tvg-country="US",Beach TV Florida & Alabama
 http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="BeachTVKeyWestFloridaKeys" tvg-name="Beach TV Key West & Florida Keys" tvg-logo="https://i.imgur.com/XhDBdff.png" tvg-country="US",Beach TV Key West & Florida Keys
@@ -59,8 +61,6 @@ https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
 http://31.148.48.15/Teleputeshestviya/index.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="Teletur" tvg-name="Teletur (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Ig4gR93.png" tvg-country="DO",Teletur (720p) [Not 24/7]
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="海外·旅行" tvg-id="TravelChannelEMEA" tvg-name="Travel Channel EMEA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="UK",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="TravelMix" tvg-name="Travel Mix" tvg-logo="https://i.imgur.com/4dMeEQO.png" tvg-country="RO",Travel Mix
 https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="TravelMix4K" tvg-name="Travel Mix 4K (576i)" tvg-logo="https://i.imgur.com/Ga0bjZP.png" tvg-country="RO",Travel Mix 4K (576i)
@@ -74,9 +74,9 @@ http://88.212.7.14/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="Travelxp" tvg-name="Travelxp 4K Czechia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" tvg-country="IN",Travelxp 4K Czechia
 http://88.212.7.14/live/travel_xp/index.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="Travelxp" tvg-name="Travelxp 4K Czechia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" tvg-country="IN",Travelxp 4K Czechia
-https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-#EXTINF:-1 group-title="海外·旅行" tvg-id="Travelxp" tvg-name="Travelxp 4K Czechia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" tvg-country="IN",Travelxp 4K Czechia
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+#EXTINF:-1 group-title="海外·旅行" tvg-id="Travelxp" tvg-name="Travelxp 4K Czechia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" tvg-country="IN",Travelxp 4K Czechia
+https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="TurismoRDTV" tvg-name="Turismo RDTV (720p) [Not 24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg" tvg-country="DO",Turismo RDTV (720p) [Not 24/7]
 https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 #EXTINF:-1 group-title="海外·旅行" tvg-id="TurismoTravelTV" tvg-name="Turismo Travel TV" tvg-logo="https://i.imgur.com/4ixl8Px.png" tvg-country="CL",Turismo Travel TV
