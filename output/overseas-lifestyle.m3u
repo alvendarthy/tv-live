@@ -10,9 +10,9 @@ http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
 http://bztv.tvbus.cc:8081/cdnlive/cctv12.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
-http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
 https://epg.pw/stream/aedb71e61961cd2a5a5b9a8a83b8ae489c9408e6b420593aecb92cc36de628fe.m3u8
+#EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
+http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
 http://yjj888.f3322.net:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
@@ -61,8 +61,6 @@ http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u
 https://stream.bizzmedia.biz/bizz_tv/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CBCSofra" tvg-name="CBC Sofra" tvg-logo="https://i.imgur.com/YAdk2WR.png" tvg-country="EG",CBC Sofra
 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
-#EXTINF:-1 group-title="海外·生活" tvg-id="CVRHealth" tvg-name="CVR Health" tvg-logo="https://i.imgur.com/bCyW32I.png" tvg-country="IN",CVR Health
-https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CanalGuapa" tvg-name="Canal Guapa" tvg-logo="https://canalguapa.tv/guapa-isologo.png" tvg-country="PY",Canal Guapa
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CinePride" tvg-name="CinePride" tvg-logo="https://i.imgur.com/Y4Wgq8I.png" tvg-country="US",CinePride
@@ -99,6 +97,8 @@ https://op-group1-swiftservehd-1.dens.tv/h/h225/index.m3u8
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="DiscoveryHomeHealthLatinAmerica" tvg-name="Discovery Home & Health Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-country="MX",Discovery Home & Health Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 group-title="海外·生活" tvg-id="Divinity" tvg-name="Divinity" tvg-logo="https://i.imgur.com/o7fvEr6.png" tvg-country="ES",Divinity
+http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="DomashnieZhivotnye" tvg-name="Domashnie Zhivotnye" tvg-logo="https://tv-stream.ru/uploads/D_Zh_ad21d48199.svg" tvg-country="RU",Domashnie Zhivotnye
 https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="海外·生活" tvg-id="Domashniy" tvg-name="Domashniy" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" tvg-country="RU",Domashniy
@@ -117,8 +117,6 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
 http://31.148.48.15/Fashion_One_HD/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="FashionBox" tvg-name="FashionBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" tvg-country="NL",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-#EXTINF:-1 group-title="海外·生活" tvg-id="FashionTV" tvg-name="FashionTV (Brazil)" tvg-logo="https://i.imgur.com/cZWKyuM.png" tvg-country="BR",FashionTV (Brazil)
-http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="FashionTV" tvg-name="FashionTV (Brazil)" tvg-logo="https://i.imgur.com/cZWKyuM.png" tvg-country="BR",FashionTV (Brazil)
 https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="FashionTVEurope" tvg-name="FashionTV Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" tvg-country="FR",FashionTV Europe
@@ -143,8 +141,6 @@ https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8
 http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="HTVCTravelandLife" tvg-name="HTVC Travel and Life" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" tvg-country="VN",HTVC Travel and Life
 https://freem3u.xyz/api/live/play.m3u8?vid=133
-#EXTINF:-1 group-title="海外·生活" tvg-id="HTVCWomen" tvg-name="HTVC Women" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png" tvg-country="VN",HTVC Women
-https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="HangulatTV" tvg-name="Hangulat TV" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" tvg-country="HU",Hangulat TV
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="HobbyMaker" tvg-name="Hobby Maker" tvg-logo="https://i.imgur.com/VWHp5Tl.png" tvg-country="UK",Hobby Maker
