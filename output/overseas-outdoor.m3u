@@ -14,9 +14,9 @@ https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="AgriculturaTV" tvg-name="Agricultura TV" tvg-logo="https://i.imgur.com/sxrYc3Q.png" tvg-country="CL",Agricultura TV
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="AgroTV" tvg-name="Agro TV (Bulgaria)" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG",Agro TV (Bulgaria)
-https://restr2.bgtv.bg/agro/hls/agro.m3u8
-#EXTINF:-1 group-title="海外·户外" tvg-id="AgroTV" tvg-name="Agro TV (Bulgaria)" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG",Agro TV (Bulgaria)
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
+#EXTINF:-1 group-title="海外·户外" tvg-id="AgroTV" tvg-name="Agro TV (Bulgaria)" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG",Agro TV (Bulgaria)
+https://restr2.bgtv.bg/agro/hls/agro.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="AgroTV" tvg-name="Agro TV (Bulgaria)" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG",Agro TV (Bulgaria)
 https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="AgroTV" tvg-name="Agro TV (Bulgaria)" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG",Agro TV (Bulgaria)
@@ -29,6 +29,8 @@ http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="CacciaePesca" tvg-name="Caccia e Pesca" tvg-logo="https://i.imgur.com/uZr0cXB.png" tvg-country="IT",Caccia e Pesca
 http://102.129.186.182:81/cacciapesca/index.m3u8
+#EXTINF:-1 group-title="海外·户外" tvg-id="CanalRural" tvg-name="Canal Rural" tvg-logo="https://i.imgur.com/w9R9IIX.png" tvg-country="BR",Canal Rural
+http://186.219.52.187/canal_rural/index.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="CanaldoCriador" tvg-name="Canal do Criador" tvg-logo="https://i.imgur.com/k29So6X.png" tvg-country="BR",Canal do Criador
 https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="ChacraTV" tvg-name="Chacra TV" tvg-logo="https://i.imgur.com/gy7AEfO.png" tvg-country="AR",Chacra TV
@@ -47,8 +49,6 @@ http://170.83.16.50/FISH_TV/index.m3u8
 https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="InTrouble" tvg-name="InTrouble" tvg-logo="https://i.imgur.com/a40chFI.png" tvg-country="NL",InTrouble
 https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="海外·户外" tvg-id="ItalianFishingTV" tvg-name="Italian Fishing TV" tvg-logo="https://i.imgur.com/qrn6tUO.png" tvg-country="IT",Italian Fishing TV
-https://fms.premio.link/fishingtv/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="MonsterJam" tvg-name="Monster Jam" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" tvg-country="US",Monster Jam
 https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="MoyaPlaneta" tvg-name="Moya Planeta" tvg-logo="https://i.imgur.com/uIiAdBv.png" tvg-country="RU",Moya Planeta
@@ -61,8 +61,12 @@ http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="OutdoorChannel" tvg-name="Outdoor Channel" tvg-logo="https://i.imgur.com/Kh4MWaY.png" tvg-country="US",Outdoor Channel
 https://freem3u.xyz/api/live/play.m3u8?vid=216
+#EXTINF:-1 group-title="海外·户外" tvg-id="OutdoorChannel" tvg-name="Outdoor Channel" tvg-logo="https://i.imgur.com/Kh4MWaY.png" tvg-country="US",Outdoor Channel
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="OutsideTV" tvg-name="Outside TV" tvg-logo="https://www.cynopsis.com/wp-content/uploads/2018/02/outside-tv.png" tvg-country="US",Outside TV
 https://outsidetv-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="海外·户外" tvg-id="PeerTVAltoAdige" tvg-name="Peer TV Alto Adige" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" tvg-country="IT",Peer TV Alto Adige
+https://iptv.peer.biz/live/peertv-it.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="PeerTVSouthTyrol" tvg-name="Peer TV South Tyrol" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png" tvg-country="IT",Peer TV South Tyrol
 https://iptv.peer.biz/live/peertv-en.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="PeerTVSudtirol" tvg-name="Peer TV Sudtirol" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png" tvg-country="IT",Peer TV Sudtirol
@@ -80,9 +84,9 @@ https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/i
 #EXTINF:-1 group-title="海外·户外" tvg-id="RedBullTV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="AT",Red Bull TV
 https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="RedBullTV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="AT",Red Bull TV
-https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="海外·户外" tvg-id="RedBullTV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="AT",Red Bull TV
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="海外·户外" tvg-id="RedBullTV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="AT",Red Bull TV
+https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="RedBullTV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="AT",Red Bull TV
 https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="RedBullTV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-country="AT",Red Bull TV
@@ -112,9 +116,9 @@ http://186.33.57.100:8000/play/a1t8/index.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="TerraViva" tvg-name="Terra Viva" tvg-logo="https://i.imgur.com/wnYsE3O.png" tvg-country="BR",Terra Viva
 http://45.177.114.115/TERRAVIVA/index.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="TheFishingHuntingChannel" tvg-name="The Fishing & Hunting Channel" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU",The Fishing & Hunting Channel
-http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 group-title="海外·户外" tvg-id="TheFishingHuntingChannel" tvg-name="The Fishing & Hunting Channel" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU",The Fishing & Hunting Channel
 http://88.212.7.14/live/fishing_hun/index.m3u8
+#EXTINF:-1 group-title="海外·户外" tvg-id="TheFishingHuntingChannel" tvg-name="The Fishing & Hunting Channel" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU",The Fishing & Hunting Channel
+http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="UMCTV" tvg-name="UMC TV" tvg-logo="https://i.imgur.com/YQUK4wO.png" tvg-country="CO",UMC TV
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 #EXTINF:-1 group-title="海外·户外" tvg-id="WaypointTV" tvg-name="Waypoint TV" tvg-logo="https://i.imgur.com/9vvlJN9.png" tvg-country="US",Waypoint TV
