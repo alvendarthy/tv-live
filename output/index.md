@@ -2,88 +2,88 @@
 
 把下面任一地址填入 TVBox/影视仓的直播源或配置地址即可。live.m3u 是探活版（剔除确认失效线路、可播线路优先，探活在国内网络执行，每频道上限 10 条），full.m3u 是未过滤完整版（全部线路，不设每频道上限，含确认失效线路）；两者都包含全部频道（国内 + 海外），海外频道以「海外·类别」分组。
 
-- **全部频道（探活版）**（11708 个频道 · 15601 条线路）
+- **全部频道（探活版）**（11743 个频道 · 15681 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/live.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/live.m3u`
-- **全部频道（完整版）**（12970 个频道 · 23167 条线路）
+- **全部频道（完整版）**（12970 个频道 · 23168 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/full.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/full.m3u`
-- **央视**（79 个频道 · 396 条线路）
+- **央视**（80 个频道 · 399 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/cctv.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/cctv.m3u`
-- **卫视**（77 个频道 · 569 条线路）
+- **卫视**（76 个频道 · 567 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/satellite.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/satellite.m3u`
-- **地方**（211 个频道 · 571 条线路）
+- **地方**（211 个频道 · 579 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/local.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/local.m3u`
-- **体育**（126 个频道 · 174 条线路）
+- **体育**（126 个频道 · 175 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/sports.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/sports.m3u`
-- **影视**（466 个频道 · 569 条线路）
+- **影视**（467 个频道 · 566 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/movies.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/movies.m3u`
-- **少儿**（19 个频道 · 28 条线路）
+- **少儿**（19 个频道 · 29 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/kids.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/kids.m3u`
 - **音乐戏曲**（2 个频道 · 2 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/music.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/music.m3u`
-- **国际**（43 个频道 · 111 条线路）
+- **国际**（42 个频道 · 107 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/international.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/international.m3u`
-- **咪咕**（169 个频道 · 196 条线路）
+- **咪咕**（169 个频道 · 197 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/migu.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/migu.m3u`
-- **4K/8K**（23 个频道 · 56 条线路）
+- **4K/8K**（21 个频道 · 51 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/4k.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/4k.m3u`
 - **春晚轮播**（54 个频道 · 54 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/gala.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/gala.m3u`
-- **其他**（1375 个频道 · 2313 条线路）
+- **其他**（1379 个频道 · 2362 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/other.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/other.m3u`
-- **海外·新闻**（866 个频道 · 957 条线路）
+- **海外·新闻**（870 个频道 · 956 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-news.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-news.m3u`
-- **海外·体育**（421 个频道 · 531 条线路）
+- **海外·体育**（424 个频道 · 534 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-sports.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-sports.m3u`
-- **海外·影视**（582 个频道 · 739 条线路）
+- **海外·影视**（584 个频道 · 741 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-movies.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-movies.m3u`
-- **海外·少儿**（264 个频道 · 350 条线路）
+- **海外·少儿**（260 个频道 · 347 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-kids.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-kids.m3u`
-- **海外·纪录**（168 个频道 · 240 条线路）
+- **海外·纪录**（170 个频道 · 241 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-documentary.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-documentary.m3u`
-- **海外·音乐戏曲**（640 个频道 · 685 条线路）
+- **海外·音乐戏曲**（639 个频道 · 685 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-music.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-music.m3u`
-- **海外·综合**（2172 个频道 · 2479 条线路）
+- **海外·综合**（2169 个频道 · 2477 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-general.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-general.m3u`
-- **海外·娱乐**（706 个频道 · 832 条线路）
+- **海外·娱乐**（710 个频道 · 835 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-entertainment.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-entertainment.m3u`
-- **海外·剧集**（291 个频道 · 359 条线路）
+- **海外·剧集**（291 个频道 · 358 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-series.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-series.m3u`
-- **海外·动画**（120 个频道 · 172 条线路）
+- **海外·动画**（118 个频道 · 170 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-animation.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-animation.m3u`
-- **海外·喜剧**（108 个频道 · 147 条线路）
+- **海外·喜剧**（110 个频道 · 149 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-comedy.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-comedy.m3u`
 - **海外·科学**（12 个频道 · 15 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-science.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-science.m3u`
-- **海外·生活**（101 个频道 · 124 条线路）
+- **海外·生活**（101 个频道 · 125 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-lifestyle.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-lifestyle.m3u`
-- **海外·财经商业**（63 个频道 · 81 条线路）
+- **海外·财经商业**（64 个频道 · 82 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-business.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-business.m3u`
 - **海外·美食**（51 个频道 · 56 条线路）
@@ -95,10 +95,10 @@
 - **海外·天气**（13 个频道 · 19 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-weather.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-weather.m3u`
-- **海外·教育**（167 个频道 · 214 条线路）
+- **海外·教育**（169 个频道 · 216 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-education.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-education.m3u`
-- **海外·购物**（66 个频道 · 76 条线路）
+- **海外·购物**（65 个频道 · 74 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-shop.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-shop.m3u`
 - **海外·户外**（51 个频道 · 64 条线路）
@@ -107,13 +107,13 @@
 - **海外·休闲**（9 个频道 · 9 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-relax.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-relax.m3u`
-- **海外·政务**（152 个频道 · 156 条线路）
+- **海外·政务**（154 个频道 · 158 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-legislative.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-legislative.m3u`
-- **海外·家庭**（37 个频道 · 48 条线路）
+- **海外·家庭**（39 个频道 · 50 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-family.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-family.m3u`
-- **海外·其他**（1977 个频道 · 2166 条线路）
+- **海外·其他**（1996 个频道 · 2189 条线路）
   - CDN：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/overseas-other.m3u`
   - Raw：`https://raw.githubusercontent.com/alvendarthy/tv-live/master/output/overseas-other.m3u`
 
