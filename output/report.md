@@ -1,10 +1,10 @@
 # tv-live 聚合报告
 
-- 生成时间：2026-12-23 04:48 CST（2026-12-22 20:48 UTC）
-- 合并结果：12984 个频道、23163 条线路（其中确认失效 1827 条）
-- live.m3u 实际收录：11811 个频道、15737 条线路（剔除确认失效线路，每频道上限 10 条）
-- full.m3u 实际收录：12967 个频道、23163 条线路（全部线路，不设每频道上限，含确认失效线路）
-- 区域构成：cn 3006 频道；overseas 9978 频道（全部合并在 live.m3u 一份结果里，海外频道以「海外·类别」分组）
+- 生成时间：2026-12-23 06:49 CST（2026-12-22 22:49 UTC）
+- 合并结果：12986 个频道、23170 条线路（其中确认失效 1885 条）
+- live.m3u 实际收录：11797 个频道、15704 条线路（剔除确认失效线路，每频道上限 10 条）
+- full.m3u 实际收录：12969 个频道、23170 条线路（全部线路，不设每频道上限，含确认失效线路）
+- 区域构成：cn 3008 频道；overseas 9978 频道（全部合并在 live.m3u 一份结果里，海外频道以「海外·类别」分组）
 
 ## 上游源
 
@@ -13,17 +13,17 @@
 | lhw828 | cn | OK | 1295 | 1235 | 1291 |
 | jn950-holive | cn | OK | 361 | 327 | 360 |
 | jn950-pllive | cn | OK | 1743 | 513 | 1721 |
-| supprise | cn | OK | 783 | 223 | 779 |
+| supprise | cn | OK | 784 | 224 | 780 |
 | lightconer | cn | OK | 581 | 114 | 244 |
-| zbds | cn | CACHE | 430 | 47 | 63 |
+| zbds | cn | OK | 439 | 55 | 71 |
 | iptv-org | overseas | OK | 11597 | 9988 | 11558 |
-| iyouhun | cn | OK | 7544 | 1252 | 6946 |
+| iyouhun | cn | OK | 7544 | 1252 | 6944 |
 | fanmingming-ipv6 | cn | OK | 82 | 71 | 71 |
 | guovin-ipv4 | cn | OK | 473 | 94 | 130 |
 
 ## 探活
 
-- 探活线路：17168，可播（verified）8027，清单可达 504，失效 1827，未定 6810
+- 探活线路：17178，可播（verified）8016，清单可达 495，失效 1885，未定 6782
 - 探活在 aiserver（国内网络）执行；403/超时线路可能在其他网络可播，保留在 live 中排在可播线路之后，只有确认失效（404/410/非流内容）才从 live 剔除、仅留在 full。探活按频道早停：每频道探到足够可播线路即停。
 
 ## 订阅文件
@@ -36,6 +36,7 @@
 - 体育：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/sports.m3u`
 - 影视：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/movies.m3u`
 - 少儿：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/kids.m3u`
+- 纪录：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/documentary.m3u`
 - 音乐戏曲：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/music.m3u`
 - 国际：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/international.m3u`
 - 咪咕：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/migu.m3u`
