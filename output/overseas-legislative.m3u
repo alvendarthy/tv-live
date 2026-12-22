@@ -102,9 +102,9 @@ https://video.oct.dc.gov/out/u/DCN.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="DumaTV" tvg-name="Duma TV" tvg-logo="https://i.imgur.com/JvlO3PU.png" tvg-country="RU",Duma TV
 http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
-https://streams.prd.commavservices.eu/live/ebs/index.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
 https://rpn.bozztv.com/ebstv/ebstv/index.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="EbSPlus" tvg-name="EbS+" tvg-logo="https://i.imgur.com/7V012zQ.png" tvg-country="BE",EbS+
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="FernandinaBeachChannel" tvg-name="Fernandina Beach Channel (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/9UfyekJ.png" tvg-country="US",Fernandina Beach Channel (720p) [Not 24/7]
@@ -213,8 +213,6 @@ https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlis
 http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="OrszaggyulesOGYplenaris" tvg-name="Orszaggyules: OGY plenaris (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-country="HU",Orszaggyules: OGY plenaris (720p) [Not 24/7]
 http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="PBCTVChannel20" tvg-name="PBC TV Channel 20" tvg-logo="https://i.imgur.com/2bGBbOZ.png" tvg-country="US",PBC TV Channel 20
-https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="PCTV26" tvg-name="PCTV 26" tvg-logo="https://i.imgur.com/3tMAQU7.png" tvg-country="US",PCTV 26
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_004/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="PHLgovTV" tvg-name="PHLgovTV" tvg-logo="https://i.imgur.com/BmNc3hu.png" tvg-country="US",PHLgovTV
@@ -237,8 +235,6 @@ https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8
 https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="RadaTV" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" tvg-country="UA",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="RockyHillChannel16" tvg-name="Rocky Hill Channel 16" tvg-logo="https://i.imgur.com/2ZDcH2L.png" tvg-country="US",Rocky Hill Channel 16
-https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SFGovTV" tvg-name="SFGovTV" tvg-logo="https://i.imgur.com/uYXuwmV.png" tvg-country="US",SFGovTV
 https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SGTV" tvg-name="SGTV" tvg-logo="https://i.imgur.com/rVyWa2A.png" tvg-country="US",SGTV
@@ -250,9 +246,9 @@ https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SansadTV1" tvg-name="Sansad TV 1" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png" tvg-country="IN",Sansad TV 1
 https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SansadTV2" tvg-name="Sansad TV 2" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN",Sansad TV 2
-https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="SansadTV2" tvg-name="Sansad TV 2" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN",Sansad TV 2
 https://cdn.pishow.tv/ott/live/39/master.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="SansadTV2" tvg-name="Sansad TV 2" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN",Sansad TV 2
+https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="SenadoTV" tvg-name="Senado TV" tvg-logo="https://i.imgur.com/LzgODUS.png" tvg-country="PY",Senado TV
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 group-title="海外·政务" tvg-id="SenatoTV" tvg-name="Senato TV" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-country="IT",Senato TV
@@ -263,12 +259,8 @@ https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
 https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVCamara" tvg-name="TV Camara (Brazil)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-country="BR",TV Camara (Brazil)
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
-#EXTINF:-1 group-title="海外·政务" tvg-id="TVCamara" tvg-name="TV Camara (Brazil)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-country="BR",TV Camara (Brazil)
-https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVCamaraSalvador" tvg-name="TV Camara Salvador (288p) [Not 24/7]" tvg-logo="https://i.imgur.com/VEXEzSx.png" tvg-country="BR",TV Camara Salvador (288p) [Not 24/7]
 https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="TVLegislativa" tvg-name="TV Legislativa (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-country="EC",TV Legislativa (1080p) [Not 24/7]
-https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVNRSR" tvg-name="TV NRSR (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hsJsu3I.png" tvg-country="SK",TV NRSR (720p) [Not 24/7]
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVfromtheDanishParliament" tvg-name="TV from the Danish Parliament (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/RqQDUzX.png" tvg-country="DK",TV from the Danish Parliament (1080p) [Not 24/7]
