@@ -1,29 +1,29 @@
 # tv-live 聚合报告
 
-- 生成时间：2026-12-23 22:53 CST（2026-12-23 14:53 UTC）
-- 合并结果：12885 个频道、23004 条线路（其中确认失效 1904 条）
-- live.m3u 实际收录：11664 个频道、15530 条线路（剔除确认失效线路，每频道上限 10 条）
-- full.m3u 实际收录：12871 个频道、23004 条线路（全部线路，不设每频道上限，含确认失效线路）
-- 区域构成：cn 3011 频道；overseas 9874 频道（全部合并在 live.m3u 一份结果里，海外频道以「海外·类别」分组）
+- 生成时间：2026-12-24 00:51 CST（2026-12-23 16:51 UTC）
+- 合并结果：12888 个频道、23030 条线路（其中确认失效 1892 条）
+- live.m3u 实际收录：11697 个频道、15564 条线路（剔除确认失效线路，每频道上限 10 条）
+- full.m3u 实际收录：12874 个频道、23030 条线路（全部线路，不设每频道上限，含确认失效线路）
+- 区域构成：cn 3014 频道；overseas 9874 频道（全部合并在 live.m3u 一份结果里，海外频道以「海外·类别」分组）
 
 ## 上游源
 
 | 源 | 区域 | 状态 | 条目 | 贡献频道 | 贡献线路 |
 |---|---|---|---|---|---|
-| lhw828 | cn | OK | 1295 | 1235 | 1291 |
+| lhw828 | cn | OK | 1297 | 1237 | 1294 |
 | jn950-holive | cn | OK | 361 | 327 | 360 |
 | jn950-pllive | cn | OK | 1743 | 513 | 1721 |
-| supprise | cn | OK | 815 | 225 | 808 |
-| lightconer | cn | OK | 533 | 114 | 233 |
-| zbds | cn | CACHE | 0 | 0 | 0 |
+| supprise | cn | OK | 816 | 224 | 810 |
+| lightconer | cn | OK | 533 | 111 | 221 |
+| zbds | cn | OK | 431 | 46 | 61 |
 | iptv-org | overseas | OK | 11451 | 9886 | 11411 |
-| iyouhun | cn | OK | 7569 | 1257 | 6976 |
+| iyouhun | cn | OK | 7569 | 1252 | 6951 |
 | fanmingming-ipv6 | cn | OK | 82 | 71 | 71 |
-| guovin-ipv4 | cn | OK | 473 | 97 | 133 |
+| guovin-ipv4 | cn | OK | 473 | 94 | 130 |
 
 ## 探活
 
-- 探活线路：17032，可播（verified）7736，清单可达 629，失效 1904，未定 6763
+- 探活线路：17077，可播（verified）7904，清单可达 592，失效 1892，未定 6689
 - 探活在 aiserver（国内网络）执行；403/超时线路可能在其他网络可播，保留在 live 中排在可播线路之后，只有确认失效（404/410/非流内容）才从 live 剔除、仅留在 full。探活按频道早停：每频道探到足够可播线路即停。
 
 ## 订阅文件
@@ -36,6 +36,7 @@
 - 体育：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/sports.m3u`
 - 影视：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/movies.m3u`
 - 少儿：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/kids.m3u`
+- 纪录：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/documentary.m3u`
 - 音乐戏曲：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/music.m3u`
 - 国际：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/international.m3u`
 - 咪咕：`https://cdn.jsdelivr.net/gh/alvendarthy/tv-live@master/output/migu.m3u`
