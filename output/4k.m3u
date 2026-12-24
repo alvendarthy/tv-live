@@ -1,10 +1,16 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
+#EXTINF:-1 group-title="4K/8K" tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png",CCTV4K
+http://116.233.67.80:8899/rtp/233.18.204.188:5140
+#EXTINF:-1 group-title="4K/8K" tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png",CCTV4K
+http://116.233.67.80:8899/rtp/233.18.204.204:5140
 #EXTINF:-1 group-title="4K/8K" tvg-id="CCTV-4K超" tvg-name="CCTV-4K超" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4K超.png",CCTV-4K超
 http://121.10.7.16:4000/udp/239.77.0.174:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="CCTV-4K超" tvg-name="CCTV-4K超" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4K超.png",CCTV-4K超
 http://61.145.188.90:60033/udp/239.77.0.174:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="4K修复7M" tvg-name="4K修复7M" tvg-logo="https://live.fanmingming.cn/tv/4K修复7M.png",4K修复7M
 http://[2409:8087:2001:20:2800:0:df6e:eb14]/ott.mobaibox.com/PLTV/3/224/3221228141/index.m3u8
+#EXTINF:-1 group-title="4K/8K" tvg-id="BesTV4K记录" tvg-name="BesTV4K记录" tvg-logo="https://live.fanmingming.cn/tv/BesTV4K记录.png",BesTV4K记录
+http://116.233.67.80:8899/rtp/233.18.204.170:5140
 #EXTINF:-1 group-title="4K/8K" tvg-id="GuizhouTV" tvg-name="GuizhouTV" tvg-logo="https://live.fanmingming.cn/tv/GuizhouTV.png",GuizhouTV
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 group-title="4K/8K" tvg-id="LoveNature4K" tvg-name="LoveNature4K" tvg-logo="https://live.fanmingming.cn/tv/LoveNature4K.png",LoveNature4K
@@ -26,9 +32,9 @@ http://home.wwang.pw:35455/itv/2000000004000000014.m3u8?cdn=hnbblive
 #EXTINF:-1 group-title="4K/8K" tvg-id="华数爱上4K" tvg-name="华数爱上4K" tvg-logo="https://live.fanmingming.cn/tv/华数爱上4K.png",华数爱上4K
 http://123.117.173.7:8118/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="4K/8K" tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://live.fanmingming.cn/tv/南国都市4K.png",南国都市4K
-http://121.10.7.16:4000/udp/239.253.43.99:5146
-#EXTINF:-1 group-title="4K/8K" tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://live.fanmingming.cn/tv/南国都市4K.png",南国都市4K
 http://61.145.188.90:60033/udp/239.253.43.99:5146
+#EXTINF:-1 group-title="4K/8K" tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://live.fanmingming.cn/tv/南国都市4K.png",南国都市4K
+http://121.10.7.16:4000/udp/239.253.43.99:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://live.fanmingming.cn/tv/南国都市4K.png",南国都市4K
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 #EXTINF:-1 group-title="4K/8K" tvg-id="咪咕直播4K-1" tvg-name="咪咕直播4K-1" tvg-logo="https://live.fanmingming.cn/tv/咪咕直播4K-1.png",咪咕直播4K-1
@@ -55,6 +61,8 @@ http://117.8.143.247:8834/rtp/225.1.1.139:5002
 http://173.208.212.130:8181/720p/hxjchd.m3u8
 #EXTINF:-1 group-title="4K/8K" tvg-id="欢笑剧场4k" tvg-name="欢笑剧场4k" tvg-logo="https://live.fanmingming.cn/tv/欢笑剧场4k.png",欢笑剧场4k
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001193/index.m3u8
+#EXTINF:-1 group-title="4K/8K" tvg-id="欢笑剧场4k" tvg-name="欢笑剧场4k" tvg-logo="https://live.fanmingming.cn/tv/欢笑剧场4k.png",欢笑剧场4k
+http://116.233.67.80:8899/rtp/233.18.204.205:5140
 #EXTINF:-1 group-title="4K/8K" tvg-id="欢笑剧场4k" tvg-name="欢笑剧场4k" tvg-logo="https://live.fanmingming.cn/tv/欢笑剧场4k.png",欢笑剧场4k
 http://204.12.221.218:8181/3m1080p/hxjchd.m3u8
 #EXTINF:-1 group-title="4K/8K" tvg-id="欢笑剧场4k" tvg-name="欢笑剧场4k" tvg-logo="https://live.fanmingming.cn/tv/欢笑剧场4k.png",欢笑剧场4k
