@@ -8,9 +8,9 @@ http://116.77.33.98:44330/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
-http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
 http://bztv.tvbus.cc:8081/cdnlive/cctv12.m3u8
+#EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
+http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
 https://epg.pw/stream/aedb71e61961cd2a5a5b9a8a83b8ae489c9408e6b420593aecb92cc36de628fe.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" tvg-country="CN",CCTV-12
@@ -82,9 +82,9 @@ http://141.94.193.53/Cool_HD/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="DMAX" tvg-name="DMAX (Germany) (576p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE",DMAX (Germany) (576p) [Geo-blocked]
 http://102.129.186.182:81/dmax/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="DMAX" tvg-name="DMAX (Germany) (576p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE",DMAX (Germany) (576p) [Geo-blocked]
-http://90.163.85.113:8093/stream/51/index.m3u8
-#EXTINF:-1 group-title="海外·生活" tvg-id="DMAX" tvg-name="DMAX (Germany) (576p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE",DMAX (Germany) (576p) [Geo-blocked]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+#EXTINF:-1 group-title="海外·生活" tvg-id="DMAX" tvg-name="DMAX (Germany) (576p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE",DMAX (Germany) (576p) [Geo-blocked]
+http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="DMAX" tvg-name="DMAX (Germany) (576p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE",DMAX (Germany) (576p) [Geo-blocked]
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="DMAX" tvg-name="DMAX (Germany) (576p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE",DMAX (Germany) (576p) [Geo-blocked]
@@ -137,8 +137,6 @@ https://freem3u.xyz/api/live/play.m3u8?vid=99
 http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="HTVCTravelandLife" tvg-name="HTVC Travel and Life" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" tvg-country="VN",HTVC Travel and Life
 https://freem3u.xyz/api/live/play.m3u8?vid=133
-#EXTINF:-1 group-title="海外·生活" tvg-id="HTVCWomen" tvg-name="HTVC Women" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png" tvg-country="VN",HTVC Women
-https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="HangulatTV" tvg-name="Hangulat TV" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" tvg-country="HU",Hangulat TV
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="HobbyMaker" tvg-name="Hobby Maker" tvg-logo="https://i.imgur.com/VWHp5Tl.png" tvg-country="UK",Hobby Maker
@@ -159,8 +157,6 @@ https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8
 http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="LuxembourgGlobalRadioTV" tvg-name="Luxembourg Global Radio TV" tvg-logo="https://globalradio.lu/wp-content/uploads/2025/03/Mask-Group-1.jpg#10" tvg-country="LU",Luxembourg Global Radio TV
 https://stream.globalradio.lu/lgr/index.m3u8
-#EXTINF:-1 group-title="海外·生活" tvg-id="MediCOOLTV" tvg-name="MediCOOL TV" tvg-logo="https://i.imgur.com/Xe7x1k2.png" tvg-country="RO",MediCOOL TV
-https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="MedikaTV" tvg-name="Medika TV" tvg-logo="https://www.medikatv.ro/wp-content/uploads/2023/08/logo-medikatv.jpg" tvg-country="RO",Medika TV
 https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="MonteCarloDigitalTelevision" tvg-name="Monte Carlo Digital Television" tvg-logo="https://i.imgur.com/99h8F1y.jpeg" tvg-country="FR",Monte Carlo Digital Television
@@ -181,6 +177,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=136
 https://freem3u.xyz/api/live/play.m3u8?vid=184
 #EXTINF:-1 group-title="海外·生活" tvg-id="OWN" tvg-name="OWN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/OWN_2011_logo.svg/960px-OWN_2011_logo.svg.png" tvg-country="US",OWN
 http://23.237.104.106:8080/USA_OWN/index.m3u8
+#EXTINF:-1 group-title="海外·生活" tvg-id="OtkritiymirZdorove" tvg-name="Otkritiy mir. Zdorove" tvg-logo="https://i.imgur.com/7orZOJA.png" tvg-country="RU",Otkritiy mir. Zdorove
+https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="PBSTravel" tvg-name="PBS Travel" tvg-logo="https://i.imgur.com/A6GXhta.png" tvg-country="US",PBS Travel
 https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="PlousTV" tvg-name="Plous TV" tvg-logo="https://i.imgur.com/OSet4en.png" tvg-country="VE",Plous TV
@@ -233,6 +231,8 @@ https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="VoyagesSaveurs" tvg-name="Voyages & Saveurs" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" tvg-country="ES",Voyages & Saveurs
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
+#EXTINF:-1 group-title="海外·生活" tvg-id="Wapp" tvg-name="Wapp" tvg-logo="https://i.imgur.com/Bv1yJ1d.png" tvg-country="CL",Wapp
+https://stream.wapptv.cl/video/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="YachtingTV" tvg-name="Yachting TV" tvg-logo="https://i.imgur.com/YxO60B1.png" tvg-country="CZ",Yachting TV
 https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
 #EXTINF:-1 group-title="海外·生活" tvg-id="ZdorovoeTV" tvg-name="Zdorovoe TV" tvg-logo="https://i.imgur.com/jedtE5l.png" tvg-country="RU",Zdorovoe TV
