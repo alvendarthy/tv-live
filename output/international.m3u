@@ -60,9 +60,9 @@ https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="CGTN阿语" tvg-name="CGTN阿语" tvg-logo="https://live.fanmingming.cn/tv/CGTN阿语.png",CGTN阿语
 https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png",CGTN俄语
-http://121.10.7.16:4000/udp/239.253.43.201:5146
-#EXTINF:-1 group-title="国际" tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png",CGTN俄语
 http://61.145.188.90:60033/udp/239.253.43.201:5146
+#EXTINF:-1 group-title="国际" tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png",CGTN俄语
+http://121.10.7.16:4000/udp/239.253.43.201:5146
 #EXTINF:-1 group-title="国际" tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png",CGTN俄语
 http://8.137.212.122:12345/609006446
 #EXTINF:-1 group-title="国际" tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png",CGTN俄语
@@ -82,11 +82,13 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m
 #EXTINF:-1 group-title="国际" tvg-id="CNA" tvg-name="CNA" tvg-logo="https://live.fanmingming.cn/tv/CNA.png",CNA
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 #EXTINF:-1 group-title="国际" tvg-id="CNA" tvg-name="CNA" tvg-logo="https://live.fanmingming.cn/tv/CNA.png",CNA
-http://ysift55.xyz/live/52TLK6U/TNLMRY9/1052455.ts
+http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/112852.ts
 #EXTINF:-1 group-title="国际" tvg-id="CNA" tvg-name="CNA" tvg-logo="https://live.fanmingming.cn/tv/CNA.png",CNA
 http://primestreams.tv:826/live/TammyMccready/eGj6lFxVyG/119453.ts
 #EXTINF:-1 group-title="国际" tvg-id="CNA" tvg-name="CNA" tvg-logo="https://live.fanmingming.cn/tv/CNA.png",CNA
-http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/112852.ts
+http://ysift55.xyz/live/52TLK6U/TNLMRY9/1052455.ts
+#EXTINF:-1 group-title="国际" tvg-id="CNN" tvg-name="CNN" tvg-logo="https://live.fanmingming.cn/tv/CNN.png",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="CourtTV" tvg-name="CourtTV" tvg-logo="https://live.fanmingming.cn/tv/CourtTV.png",CourtTV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="DWEnglish" tvg-name="DWEnglish" tvg-logo="https://live.fanmingming.cn/tv/DWEnglish.png",DWEnglish
@@ -111,6 +113,8 @@ mitv://generationnexxxt.com:19806/c2da55d84a72418c8f1876c25ec97a1d
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 #EXTINF:-1 group-title="国际" tvg-id="RTDocumentary" tvg-name="RTDocumentary" tvg-logo="https://live.fanmingming.cn/tv/RTDocumentary.png",RTDocumentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="国际" tvg-id="RTNews" tvg-name="RTNews" tvg-logo="https://live.fanmingming.cn/tv/RTNews.png",RTNews
+https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="TRACESportStars" tvg-name="TRACESportStars" tvg-logo="https://live.fanmingming.cn/tv/TRACESportStars.png",TRACESportStars
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="TRTWorld" tvg-name="TRTWorld" tvg-logo="https://live.fanmingming.cn/tv/TRTWorld.png",TRTWorld
@@ -120,17 +124,17 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
 http://beishan008.asuscomm.com:8890/bysid/83.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:72:F3:F0&stream=153399
+#EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
 http://74.91.26.218:82/live/inews.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
 http://iactive-clink.com:8081/live/yifaTV-007.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
 #EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
-http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1B:79:42:10:51&stream=1495601
-#EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
 http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:06:9A:77&stream=153399
 #EXTINF:-1 group-title="国际" tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://live.fanmingming.cn/tv/TVB无线新闻.png",TVB无线新闻
-http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:72:F3:F0&stream=153399
+http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1B:79:42:10:51&stream=1495601
 #EXTINF:-1 group-title="国际" tvg-id="TVB明珠" tvg-name="TVB明珠" tvg-logo="https://live.fanmingming.cn/tv/TVB明珠.png",TVB明珠
 http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="国际" tvg-id="TennisChannelInternational" tvg-name="TennisChannelInternational" tvg-logo="https://live.fanmingming.cn/tv/TennisChannelInternational.png",TennisChannelInternational
@@ -140,15 +144,11 @@ http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=
 #EXTINF:-1 group-title="国际" tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.cn/tv/广西国际.png",广西国际
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.cn/tv/广西国际.png",广西国际
-http://192.151.150.154/live/gxgj.m3u8
-#EXTINF:-1 group-title="国际" tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.cn/tv/广西国际.png",广西国际
 http://198.204.228.26/live/gxgj.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.cn/tv/广西国际.png",广西国际
-http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
+http://107.150.60.122/live/gxgj.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.cn/tv/广西国际.png",广西国际
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
-#EXTINF:-1 group-title="国际" tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.cn/tv/广西国际.png",广西国际
-http://107.150.60.122/live/gxgj.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://live.fanmingming.cn/tv/无线新闻.png",无线新闻
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 group-title="国际" tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://live.fanmingming.cn/tv/无线新闻.png",无线新闻
@@ -174,25 +174,25 @@ https://ct-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="https://live.fanmingming.cn/tv/浙江国际.png",浙江国际
 https://qiniup-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
+http://8.138.7.223/so/tool/live/20261205082325_00027.m3u8
+#EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
 http://175.0.51.26:8899/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
+https://stream1.freetv.fun/hu-nan-guo-ji-7.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
 https://stream1.freetv.fun/hu-nan-guo-ji-4.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
-https://stream1.freetv.fun/hu-nan-guo-ji-1.m3u8
-#EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
-https://stream1.freetv.fun/hu-nan-guo-ji-13.ctv
-#EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
 https://stream1.freetv.fun/hu-nan-guo-ji-2.m3u8
-#EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
-https://stream1.freetv.fun/hu-nan-guo-ji-10.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
 https://stream1.freetv.fun/hu-nan-guo-ji-6.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
-https://stream1.freetv.fun/hu-nan-guo-ji-9.m3u8
+https://stream1.freetv.fun/hu-nan-guo-ji-3.m3u8
+#EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
+https://stream1.freetv.fun/hu-nan-guo-ji-10.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
 https://stream1.freetv.fun/hu-nan-guo-ji-12.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.cn/tv/湖南国际.png",湖南国际
-https://stream1.freetv.fun/hu-nan-guo-ji-3.m3u8
+https://stream1.freetv.fun/hu-nan-guo-ji-9.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="澳门资讯" tvg-name="澳门资讯" tvg-logo="https://live.fanmingming.cn/tv/澳门资讯.png",澳门资讯
 https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="無綫新聞台" tvg-name="無綫新聞台" tvg-logo="https://live.fanmingming.cn/tv/無綫新聞台.png",無綫新聞台
@@ -212,8 +212,8 @@ http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 #EXTINF:-1 group-title="国际" tvg-id="香港佛陀" tvg-name="香港佛陀" tvg-logo="https://live.fanmingming.cn/tv/香港佛陀.png",香港佛陀
 https://sg1.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_w1071093527_b828000.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="香港佛陀" tvg-name="香港佛陀" tvg-logo="https://live.fanmingming.cn/tv/香港佛陀.png",香港佛陀
-http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
-#EXTINF:-1 group-title="国际" tvg-id="香港佛陀" tvg-name="香港佛陀" tvg-logo="https://live.fanmingming.cn/tv/香港佛陀.png",香港佛陀
 https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8
+#EXTINF:-1 group-title="国际" tvg-id="香港佛陀" tvg-name="香港佛陀" tvg-logo="https://live.fanmingming.cn/tv/香港佛陀.png",香港佛陀
+http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
 #EXTINF:-1 group-title="国际" tvg-id="香港国际财经台" tvg-name="香港国际财经台" tvg-logo="https://live.fanmingming.cn/tv/香港国际财经台.png",香港国际财经台
 mitv://generationnexxxt.com:19806/6aa47af091b54d618d1513b1bc23b0b9
