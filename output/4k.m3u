@@ -1,14 +1,14 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
-#EXTINF:-1 group-title="4K/8K" tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png",CCTV4K
-http://116.233.67.80:8899/rtp/233.18.204.188:5140
-#EXTINF:-1 group-title="4K/8K" tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png",CCTV4K
-http://116.233.67.80:8899/rtp/233.18.204.204:5140
 #EXTINF:-1 group-title="4K/8K" tvg-id="CCTV-4K超" tvg-name="CCTV-4K超" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4K超.png",CCTV-4K超
 http://121.10.7.16:4000/udp/239.77.0.174:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="CCTV-4K超" tvg-name="CCTV-4K超" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4K超.png",CCTV-4K超
 http://61.145.188.90:50055/udp/239.77.0.174:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="4K修复7M" tvg-name="4K修复7M" tvg-logo="https://live.fanmingming.cn/tv/4K修复7M.png",4K修复7M
 http://[2409:8087:2001:20:2800:0:df6e:eb14]/ott.mobaibox.com/PLTV/3/224/3221228141/index.m3u8
+#EXTINF:-1 group-title="4K/8K" tvg-id="BesTV4K动画" tvg-name="BesTV4K动画" tvg-logo="https://live.fanmingming.cn/tv/BesTV4K动画.png",BesTV4K动画
+http://116.233.67.80:8899/rtp/233.18.204.171:5140
+#EXTINF:-1 group-title="4K/8K" tvg-id="BesTV4K记录" tvg-name="BesTV4K记录" tvg-logo="https://live.fanmingming.cn/tv/BesTV4K记录.png",BesTV4K记录
+http://116.233.67.80:8899/rtp/233.18.204.170:5140
 #EXTINF:-1 group-title="4K/8K" tvg-id="GuizhouTV" tvg-name="GuizhouTV" tvg-logo="https://live.fanmingming.cn/tv/GuizhouTV.png",GuizhouTV
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 group-title="4K/8K" tvg-id="北京4K" tvg-name="北京4K" tvg-logo="https://live.fanmingming.cn/tv/北京4K.png",北京4K
@@ -46,11 +46,11 @@ http://[2409:8087:1a01:df::4001]/PLTV/88888888/224/3221225655/index.m3u8
 #EXTINF:-1 group-title="4K/8K" tvg-id="咪咕直播4K-2" tvg-name="咪咕直播4K-2" tvg-logo="https://live.fanmingming.cn/tv/咪咕直播4K-2.png",咪咕直播4K-2
 http://[2409:8087:1a01:df::4005]/PLTV/88888888/224/3221225651/index.m3u8
 #EXTINF:-1 group-title="4K/8K" tvg-id="广东4K超" tvg-name="广东4K超" tvg-logo="https://live.fanmingming.cn/tv/广东4K超.png",广东4K超
-http://121.10.7.16:4000/udp/239.77.0.244:5146
-#EXTINF:-1 group-title="4K/8K" tvg-id="广东4K超" tvg-name="广东4K超" tvg-logo="https://live.fanmingming.cn/tv/广东4K超.png",广东4K超
 http://121.10.7.16:4000/udp/239.77.0.245:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="广东4K超" tvg-name="广东4K超" tvg-logo="https://live.fanmingming.cn/tv/广东4K超.png",广东4K超
 http://121.10.7.16:4000/udp/239.77.1.237:5146
+#EXTINF:-1 group-title="4K/8K" tvg-id="广东4K超" tvg-name="广东4K超" tvg-logo="https://live.fanmingming.cn/tv/广东4K超.png",广东4K超
+http://121.10.7.16:4000/udp/239.77.0.244:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="广东4K超" tvg-name="广东4K超" tvg-logo="https://live.fanmingming.cn/tv/广东4K超.png",广东4K超
 http://61.145.188.90:50055/udp/239.77.0.244:5146
 #EXTINF:-1 group-title="4K/8K" tvg-id="广东4K超" tvg-name="广东4K超" tvg-logo="https://live.fanmingming.cn/tv/广东4K超.png",广东4K超
