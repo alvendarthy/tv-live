@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
-https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
 https://event.pull.hebtv.com/jishi/cp2.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
 http://116.77.33.98:44330/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
@@ -12,9 +12,9 @@ http://204.12.221.218:8181/3m1080p/cctv14.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
 http://bztv.tvbus.cc:8081/cdnlive/cctv14.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
-http://198.204.228.26/live/cctv14hd.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
 http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
+http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
 https://live.chinacert.cftest5.cn/cnmg/live/624878440
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN",CCTV-14
@@ -70,15 +70,17 @@ http://168.196.127.137:6001/play/a06j/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
 http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
-http://38.44.109.41:8003/play/a0eh
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
+http://38.44.109.41:8003/play/a0eh
+#EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="BabyTV" tvg-name="BabyTV" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK",BabyTV
 http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="Balapan" tvg-name="Balapan" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" tvg-country="KZ",Balapan
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BalapanInternational" tvg-name="Balapan International" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png" tvg-country="KZ",Balapan International
 https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Balastan" tvg-name="Balastan" tvg-logo="https://i.imgur.com/D5ylCiX.png" tvg-country="KG",Balastan
@@ -106,9 +108,9 @@ https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Bobleponge" tvg-name="Bob l'eponge" tvg-logo="https://images.pluto.tv/channels/66588931a3865300085ca800/colorLogoPNG.png" tvg-country="US",Bob l'eponge
 https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Boing" tvg-name="Boing (Italy)" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-country="IT",Boing (Italy)
-https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="Boing" tvg-name="Boing (Italy)" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-country="IT",Boing (Italy)
 http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="Boing" tvg-name="Boing (Italy)" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-country="IT",Boing (Italy)
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BoingPlus" tvg-name="Boing Plus" tvg-logo="https://i.imgur.com/STbfHwE.png" tvg-country="IT",Boing Plus
 http://95.141.36.9:8080/stream/181/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Boom" tvg-name="Boom" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png" tvg-country="TH",Boom
@@ -117,6 +119,8 @@ https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Boomerang" tvg-name="Boomerang (France)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="FR",Boomerang (France)
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="Boomerang" tvg-name="Boomerang (France)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="FR",Boomerang (France)
+http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="BratTV" tvg-name="Brat TV" tvg-logo="https://i.imgur.com/Kkcp9Bk.png" tvg-country="US",Brat TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CBBC" tvg-name="CBBC (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/tk8G4CU.png" tvg-country="UK",CBBC (720p) [Geo-blocked]
@@ -146,11 +150,11 @@ http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CartoonitoCEE" tvg-name="Cartoonito CEE Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK",Cartoonito CEE Bulgary
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CartoonitoCEE" tvg-name="Cartoonito CEE Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK",Cartoonito CEE Bulgary
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="CartoonitoCEE" tvg-name="Cartoonito CEE Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK",Cartoonito CEE Bulgary
 http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CartoonitoCEE" tvg-name="Cartoonito CEE Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK",Cartoonito CEE Bulgary
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="CartoonitoCEE" tvg-name="Cartoonito CEE Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK",Cartoonito CEE Bulgary
-http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="CartoonitoWesternEurope" tvg-name="Cartoonito Western Europe Norway" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK",Cartoonito Western Europe Norway
 http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Chikitoonz" tvg-name="Chikitoonz" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" tvg-country="PE",Chikitoonz
@@ -178,19 +182,21 @@ https://s.emisoras.tv:8081/diostevekids/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DiscoveryKidsLatinAmerica" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US",Discovery Kids Latin America
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DiscoveryKidsLatinAmerica" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US",Discovery Kids Latin America
-https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="DiscoveryKidsLatinAmerica" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US",Discovery Kids Latin America
 http://181.224.200.5:2277/play/a00o/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="DiscoveryKidsLatinAmerica" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US",Discovery Kids Latin America
+https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DiscoveryKidsLatinAmerica" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US",Discovery Kids Latin America
 http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
 http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
 http://87.120.179.187:8000/play/a010
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
-https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
 http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
+#EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
+https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
@@ -201,8 +207,6 @@ http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 http://88.212.7.14/live/disney_channel_hun/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannel" tvg-name="Disney Channel (Belgium)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="BE",Disney Channel (Belgium)
-http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannelEMEA" tvg-name="Disney Channel EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="UK",Disney Channel EMEA
 http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyChannelScandinavia" tvg-name="Disney Channel Scandinavia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="UK",Disney Channel Scandinavia
@@ -216,17 +220,15 @@ http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyJunior" tvg-name="Disney Junior (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="BG",Disney Junior (Bulgaria)
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyJunior" tvg-name="Disney Junior (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="BG",Disney Junior (Bulgaria)
-http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyJunior" tvg-name="Disney Junior (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="BG",Disney Junior (Bulgaria)
-http://111.88.7.92:8000/play/a00o/index.m3u8
+http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyJunior" tvg-name="Disney Junior (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="BG",Disney Junior (Bulgaria)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyJunior" tvg-name="Disney Junior (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="BG",Disney Junior (Bulgaria)
-http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+http://111.88.7.92:8000/play/a00o/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyTV" tvg-name="Disney TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217" tvg-country="DE",Disney TV
 https://wer.hopslan.com/disneyX/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyXD" tvg-name="Disney XD (Poland)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="PL",Disney XD (Poland)
-http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DisneyXD" tvg-name="Disney XD (Poland)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="PL",Disney XD (Poland)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DoraTV" tvg-name="Dora TV" tvg-logo="https://i.imgur.com/zJuSbmU.png" tvg-country="US",Dora TV
@@ -234,9 +236,9 @@ https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DrakeJosh" tvg-name="Drake & Josh" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" tvg-country="DE",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DuckTV" tvg-name="Duck TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" tvg-country="RO",Duck TV
-http://91.235.165.117:8002/play/a014/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="DuckTV" tvg-name="Duck TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" tvg-country="RO",Duck TV
 https://dash3.antik.sk/live/duck_tv/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="DuckTV" tvg-name="Duck TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" tvg-country="RO",Duck TV
+http://91.235.165.117:8002/play/a014/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="DuckTV" tvg-name="Duck TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" tvg-country="RO",Duck TV
 https://jmp2.uk/stvp-ESBC4700001GR
 #EXTINF:-1 group-title="海外·少儿" tvg-id="EBSKids" tvg-name="EBS Kids (400p) [Not 24/7]" tvg-logo="https://i.imgur.com/62oo8Bx.png" tvg-country="KR",EBS Kids (400p) [Not 24/7]
@@ -263,8 +265,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u
 http://186.148.196.100:8000/play/a00d
 #EXTINF:-1 group-title="海外·少儿" tvg-id="GarfieldandFriends" tvg-name="Garfield and Friends" tvg-logo="https://i.imgur.com/evzfe9C.png" tvg-country="US",Garfield and Friends
 https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="GiggleMug" tvg-name="Giggle Mug" tvg-logo="https://i.imgur.com/NbNHJXo.png" tvg-country="US",Giggle Mug
-https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Gloob" tvg-name="Gloob" tvg-logo="https://i.imgur.com/N1BUULh.png" tvg-country="BR",Gloob
 http://45.235.0.78/Gloob/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="GreenGoldTV" tvg-name="Green Gold TV" tvg-logo="https://i.ibb.co/TDPsPVkT/Greengoldtv.png" tvg-country="IN",Green Gold TV
@@ -329,6 +329,8 @@ https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="LucasFriends" tvg-name="Lucas & Friends" tvg-logo="https://i.postimg.cc/cLft65S5/Dmin-CTnq-400x400.jpg" tvg-country="US",Lucas & Friends
 https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="MBC3" tvg-name="MBC 3" tvg-logo="https://i.imgur.com/PVt8OPN.png" tvg-country="AE",MBC 3
+http://185.9.2.18/chid_376/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="MBC3USA" tvg-name="MBC 3 USA (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/PVt8OPN.png" tvg-country="US",MBC 3 USA (1080p) [Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Mama" tvg-name="Mama" tvg-logo="https://i.imgur.com/kmMIjjf.png" tvg-country="RU",Mama
@@ -372,11 +374,11 @@ https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJrClub" tvg-name="Nick Jr Club [Geo-blocked]" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png" tvg-country="AU",Nick Jr Club [Geo-blocked]
 https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJr" tvg-name="Nick Jr. (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="BG",Nick Jr. (Bulgaria)
-http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="NickJr" tvg-name="Nick Jr. (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="BG",Nick Jr. (Bulgaria)
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJr" tvg-name="Nick Jr. (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="BG",Nick Jr. (Bulgaria)
 http://88.212.7.14/live/nick_junior_hun/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="NickJr" tvg-name="Nick Jr. (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="BG",Nick Jr. (Bulgaria)
+http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJr" tvg-name="Nick Jr. (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="BG",Nick Jr. (Bulgaria)
 http://94.130.48.67:8042/stream/111/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJr" tvg-name="Nick Jr. (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="BG",Nick Jr. (Bulgaria)
@@ -394,9 +396,9 @@ http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJrLatinAmerica" tvg-name="Nick Jr. Latin America" tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-country="US",Nick Jr. Latin America
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJrPlutoTV" tvg-name="Nick Jr. Pluto TV" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" tvg-country="US",Nick Jr. Pluto TV
-https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="NickJrPlutoTV" tvg-name="Nick Jr. Pluto TV" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" tvg-country="US",Nick Jr. Pluto TV
 https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="NickJrPlutoTV" tvg-name="Nick Jr. Pluto TV" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" tvg-country="US",Nick Jr. Pluto TV
+https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickJrToo" tvg-name="Nick Jr. Too" tvg-logo="https://i.imgur.com/Fa9Nqt9.png" tvg-country="UK",Nick Jr. Too
 http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickSchweiz" tvg-name="Nick Schweiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NickSchweiz.png/960px-NickSchweiz.png" tvg-country="CH",Nick Schweiz
@@ -422,9 +424,9 @@ http://91.235.165.117:8001/play/a061/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
-http://87.120.179.187:8000/play/a00x
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
 https://i.mjh.nz/.r/10shake-nsw.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
@@ -438,7 +440,7 @@ http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Nickelodeon" tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AU",Nickelodeon (Australia) [Geo-blocked]
-http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
+http://87.120.179.187:8000/play/a00x
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickelodeonArabia" tvg-name="Nickelodeon Arabia (1080i)" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AE",Nickelodeon Arabia (1080i)
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="NickelodeonAsia" tvg-name="Nickelodeon Asia HD (1080i)" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="SG",Nickelodeon Asia HD (1080i)
@@ -506,19 +508,19 @@ https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVJunior" tvg-name="Pluto TV Junior" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" tvg-country="US",Pluto TV Junior
 https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVJuniorklubben" tvg-name="Pluto TV Juniorklubben" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" tvg-country="SE",Pluto TV Juniorklubben
-https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVJuniorklubben" tvg-name="Pluto TV Juniorklubben" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" tvg-country="SE",Pluto TV Juniorklubben
 https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVJuniorklubben" tvg-name="Pluto TV Juniorklubben" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" tvg-country="SE",Pluto TV Juniorklubben
 https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVJuniorklubben" tvg-name="Pluto TV Juniorklubben" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" tvg-country="SE",Pluto TV Juniorklubben
+https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKids" tvg-name="Pluto TV Kids" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" tvg-country="US",Pluto TV Kids
 https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKids" tvg-name="Pluto TV Kids" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" tvg-country="US",Pluto TV Kids
 https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKidsClassics" tvg-name="Pluto TV Kids Classics" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" tvg-country="DE",Pluto TV Kids Classics
-https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKidsClassics" tvg-name="Pluto TV Kids Classics" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" tvg-country="DE",Pluto TV Kids Classics
 https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKidsClassics" tvg-name="Pluto TV Kids Classics" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" tvg-country="DE",Pluto TV Kids Classics
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKidsClub" tvg-name="Pluto TV Kids Club" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" tvg-country="US",Pluto TV Kids Club
 https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVKlassisketegnefilm" tvg-name="Pluto TV Klassiske tegnefilm" tvg-logo="https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png" tvg-country="SE",Pluto TV Klassiske tegnefilm
@@ -534,23 +536,23 @@ https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTecknat" tvg-name="Pluto TV Tecknat" tvg-logo="https://images.pluto.tv/channels/61c0b6f028e94c000782684a/colorLogoPNG_1749627909756.png" tvg-country="SE",Pluto TV Tecknat
 https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTeen" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="DE",Pluto TV Teen
-https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTeen" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="DE",Pluto TV Teen
 https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTeen" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="DE",Pluto TV Teen
+https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTeen" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="DE",Pluto TV Teen
 https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTegnefilm" tvg-name="Pluto TV Tegnefilm" tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png" tvg-country="SE",Pluto TV Tegnefilm
-https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTegnefilm" tvg-name="Pluto TV Tegnefilm" tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png" tvg-country="SE",Pluto TV Tegnefilm
 https://jmp2.uk/plu-61c1e914bf8c520007a93ff1.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVTegnefilm" tvg-name="Pluto TV Tegnefilm" tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png" tvg-country="SE",Pluto TV Tegnefilm
+https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVToons" tvg-name="Pluto TV Toons FR" tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png" tvg-country="DE",Pluto TV Toons FR
 https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVUngdomsserier" tvg-name="Pluto TV Ungdomsserier" tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" tvg-country="SE",Pluto TV Ungdomsserier
-https://jmp2.uk/plu-67f3fc1707d2ba4121bd34a8.m3u8
+https://jmp2.uk/plu-67f3fb7d07d2ba4121bd0c8b.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVUngdomsserier" tvg-name="Pluto TV Ungdomsserier" tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" tvg-country="SE",Pluto TV Ungdomsserier
 https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PlutoTVUngdomsserier" tvg-name="Pluto TV Ungdomsserier" tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" tvg-country="SE",Pluto TV Ungdomsserier
-https://jmp2.uk/plu-67f3fb7d07d2ba4121bd0c8b.m3u8
+https://jmp2.uk/plu-67f3fc1707d2ba4121bd34a8.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PolsatJimJam" tvg-name="Polsat JimJam" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-country="PL",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="PooyaTV" tvg-name="Pooya TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-country="IR",Pooya TV
@@ -579,8 +581,6 @@ http://31.148.48.15/Rizhiy/index.m3u8
 https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="STSkids" tvg-name="STS kids" tvg-logo="https://i.imgur.com/o9kLpAL.png" tvg-country="RU",STS kids
 http://31.148.48.15/STS_Kids_HD/index.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="Sat7Kids" tvg-name="Sat 7 Kids" tvg-logo="https://i.imgur.com/M0ik0i2.png" tvg-country="CY",Sat 7 Kids
-https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="ShandongTVChildrensChannel" tvg-name="Shandong TV Children's Channel (406p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ph7YKNa.png" tvg-country="CN",Shandong TV Children's Channel (406p) [Geo-blocked]
 http://livealone302.iqilu.com/iqilu/sepd.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="SkwadPlay" tvg-name="Skwad Play" tvg-logo="https://i.imgur.com/cP56PrG.png" tvg-country="US",Skwad Play
@@ -616,21 +616,25 @@ http://31.148.48.15/Malish_TV/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="SvampBobFyrkant" tvg-name="SvampBob Fyrkant" tvg-logo="https://images.pluto.tv/channels/61c0ba0816e2fd00086cb6b1/colorLogoPNG.png" tvg-country="SE",SvampBob Fyrkant
 https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="SvampeBobFirkant" tvg-name="SvampeBob Firkant" tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" tvg-country="SE",SvampeBob Firkant
-https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8
-#EXTINF:-1 group-title="海外·少儿" tvg-id="SvampeBobFirkant" tvg-name="SvampeBob Firkant" tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" tvg-country="SE",SvampeBob Firkant
 https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="SvampeBobFirkant" tvg-name="SvampeBob Firkant" tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" tvg-country="SE",SvampeBob Firkant
+https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TGJunior" tvg-name="TG Junior" tvg-logo="https://i.imgur.com/aqane40.png" tvg-country="US",TG Junior
 https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TNTKidsTV" tvg-name="TNT Kids TV" tvg-logo="https://i.imgur.com/irTDbpn.png" tvg-country="BA",TNT Kids TV
 https://restreamer1.tnt.ba/hls/tntkids.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TRTCocuk" tvg-name="TRT Cocuk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" tvg-country="TR",TRT Cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="TRTDiyanetCocuk" tvg-name="TRT Diyanet Cocuk" tvg-logo="https://i.imgur.com/8PmXz9t.png" tvg-country="TR",TRT Diyanet Cocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TVArberia3Femije" tvg-name="TV Arberia 3 Femije" tvg-logo="https://i.imgur.com/zLRzyVS.png" tvg-country="XK",TV Arberia 3 Femije
 https://ssh101.bozztv.com/ssh101/rtvarberia3/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TVBahoriston" tvg-name="TV Bahoriston" tvg-logo="https://i.imgur.com/Dacai5z.png" tvg-country="TJ",TV Bahoriston
 https://live.teleradiocom.tj/3/3m.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TV2Kids" tvg-name="TV2 Kids" tvg-logo="https://i.imgur.com/Zltlezm.png" tvg-country="HU",TV2 Kids
 http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="TVCARiBKidsTeens" tvg-name="TVCARiB Kids & Teens (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fvGlwKo.png" tvg-country="SX",TVCARiB Kids & Teens (720p) [Not 24/7]
+https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TVGCativos" tvg-name="TVG Cativos" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-country="ES",TVG Cativos
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TVGInfantil" tvg-name="TVG Infantil" tvg-logo="https://i.imgur.com/brsE5Ow.png" tvg-country="ES",TVG Infantil
@@ -673,6 +677,8 @@ https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TraLaLaTV" tvg-name="TraLaLa TV" tvg-logo="https://i.imgur.com/xJBMnjy.png" tvg-country="RO",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
+#EXTINF:-1 group-title="海外·少儿" tvg-id="TringTring" tvg-name="Tring Tring" tvg-logo="https://i.imgur.com/VrXyMt5.png" tvg-country="AL",Tring Tring
+http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="TurmadaMonica" tvg-name="Turma da Monica" tvg-logo="https://i.imgur.com/nrvPPrW.png" tvg-country="US",Turma da Monica
 https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
 #EXTINF:-1 group-title="海外·少儿" tvg-id="Unikum" tvg-name="Unikum" tvg-logo="https://i.imgur.com/kSJZjDL.png" tvg-country="RU",Unikum
