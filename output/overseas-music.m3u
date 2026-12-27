@@ -14,9 +14,9 @@ http://bztv.tvbus.cc:8081/cdnlive/cctv11.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" tvg-country="CN",CCTV-11
 http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" tvg-country="CN",CCTV-11
-http://107.150.60.122/live/cctv11hd.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" tvg-country="CN",CCTV-11
 http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" tvg-country="CN",CCTV-11
+http://107.150.60.122/live/cctv11hd.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" tvg-country="CN",CCTV-11
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11hd
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
@@ -28,17 +28,17 @@ http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
+https://stream1.freetv.fun/9350a599d0593a4eb692e9a5c26a4b0777dc9758db460b4e02a9ffa970765999.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
 http://bztv.tvbus.cc:8081/cdnlive/cctv15.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
+http://198.204.228.26/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
 http://192.151.150.154/live/cctv15hd.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
 http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
-http://198.204.228.26/live/cctv15hd.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
 https://live.chinacert.cftest5.cn/cnmg/live/673168223
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" tvg-country="CN",CCTV-15
-https://stream1.freetv.fun/3cd5992c0bc678290fbfb3ea5c9e3ae07fde910fecbb9119dec4ef12ecd4a717.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="13Festival" tvg-name="13 Festival" tvg-logo="https://i.imgur.com/Ymk6j5o.png" tvg-country="CL",13 Festival
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="15PlusMusic" tvg-name="15+ Music" tvg-logo="https://i.imgur.com/kj21hwd.png" tvg-country="RU",15+ Music
@@ -123,8 +123,6 @@ http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 https://atomic.streamnet.ro/academia.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="AtomicTV" tvg-name="Atomic TV" tvg-logo="https://i.imgur.com/O4uI0Uy.png" tvg-country="RO",Atomic TV
 https://atomic.streamnet.ro/atomictv.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Audiokiss" tvg-name="Audiokiss" tvg-logo="https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png" tvg-country="BO",Audiokiss
-https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="AvangTV" tvg-name="Avang TV" tvg-logo="https://i.imgur.com/3I1n7fO.png" tvg-country="US",Avang TV
 https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="AzaharesRadiovisualMultimedia" tvg-name="Azahares Radiovisual Multimedia" tvg-logo="https://i.imgur.com/g1BFoSs.png" tvg-country="AR",Azahares Radiovisual Multimedia
@@ -205,6 +203,8 @@ https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CMTEqualPlay" tvg-name="CMT Equal Play" tvg-logo="https://i.imgur.com/9ysjkkL.png" tvg-country="US",CMT Equal Play
 https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CadenaEliteGranada" tvg-name="Cadena Elite Granada (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/3yeGDTP.png" tvg-country="ES",Cadena Elite Granada (720p) [Not 24/7]
+https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="CaliforniaMusicChannel" tvg-name="California Music Channel" tvg-logo="https://i.imgur.com/FyNot5W.png" tvg-country="US",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Canal3KMKTV" tvg-name="Canal 3 KMK TV" tvg-logo="https://i.imgur.com/sgRDRBK.jpg" tvg-country="CR",Canal 3 KMK TV
@@ -285,8 +285,6 @@ https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="DeluxeLounge" tvg-name="Deluxe Lounge" tvg-logo="https://i.imgur.com/pgCA35z.png" tvg-country="DE",Deluxe Lounge
 https://jmp2.uk/stvp-CHAJ0500413A
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="DeluxeMusic" tvg-name="Deluxe Music" tvg-logo="https://i.imgur.com/HimuPPb.png" tvg-country="DE",Deluxe Music
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="DeluxeRap" tvg-name="Deluxe Rap" tvg-logo="https://i.imgur.com/s3h67hx.png" tvg-country="DE",Deluxe Rap
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="DhoolTV" tvg-name="Dhool TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DhoolTV.png" tvg-country="IN",Dhool TV
@@ -335,8 +333,6 @@ http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 http://31.148.48.15/Europa_Plus_HD/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="FMITALIA" tvg-name="FM ITALIA" tvg-logo="https://i.imgur.com/54CO2u9.png" tvg-country="IT",FM ITALIA
 https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="FMPlusTV" tvg-name="FM Plus TV" tvg-logo="https://i.imgur.com/1UokOyN.png" tvg-country="CL",FM Plus TV
-https://v2.tustreaming.cl/fmplus/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="FONMusic" tvg-name="FON Music" tvg-logo="https://i.imgur.com/tXABQDE.png" tvg-country="RU",FON Music
 http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="FUSIONTV" tvg-name="FUSION TV" tvg-logo="https://i.imgur.com/WMrYEgH.png" tvg-country="MQ",FUSION TV
@@ -383,16 +379,18 @@ https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HtMusicChannel" tvg-name="H!t Music Channel (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912" tvg-country="RO",H!t Music Channel (576i)
 http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HMIPROMZNEWS" tvg-name="HMI PROMZ NEWS" tvg-logo="https://i.imgur.com/gwPaw3v.png" tvg-country="US",HMI PROMZ NEWS
+https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HTV" tvg-name="HTV" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-country="US",HTV
+http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HappyRadioTV" tvg-name="Happy Radio TV" tvg-logo="https://i.imgur.com/PAw36qJ.png" tvg-country="UA",Happy Radio TV
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HareKrsnaMusic" tvg-name="Hare Krsna Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png" tvg-country="IN",Hare Krsna Music
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HarmonyGospelMusicTV" tvg-name="Harmony Gospel Music TV" tvg-logo="https://i.imgur.com/iDiGBE3.png" tvg-country="US",Harmony Gospel Music TV
 https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HeartRadioAruba" tvg-name="Heart Radio Aruba" tvg-logo="https://i.imgur.com/MKZCskA.png" tvg-country="AW",Heart Radio Aruba
-https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HindiHits" tvg-name="Hindi Hits" tvg-logo="https://i.ibb.co/SwWjbPSv/hindi-hits-hd.png" tvg-country="IN",Hindi Hits
-http://146.59.253.52:8080/hindihitshd/index.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HighVisionTV" tvg-name="High Vision TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/zhCgoru.png" tvg-country="US",High Vision TV (1080p) [Not 24/7]
+https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HitFM" tvg-name="Hit FM" tvg-logo="https://i.imgur.com/QwqM5j6.png" tvg-country="MD",Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="HitMixMusic" tvg-name="Hit Mix Music" tvg-logo="https://i.imgur.com/Gbaxq6P.png" tvg-country="BG",Hit Mix Music
@@ -403,8 +401,6 @@ http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8
 https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="IDJTV" tvg-name="IDJTV" tvg-logo="https://i.imgur.com/btvyrzr.png" tvg-country="RS",IDJTV
 https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="INTVAustralia" tvg-name="INTV Australia" tvg-logo="https://i.imgur.com/1nJl0Pv.png" tvg-country="AU",INTV Australia
-http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="IQChannel" tvg-name="IQ Channel" tvg-logo="https://i.imgur.com/hwuaomt.png" tvg-country="CR",IQ Channel
 https://rtmp.info/iqtv/envivo/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="IdentiteTeleCaraibes" tvg-name="Identite Tele Caraibes" tvg-logo="https://i.imgur.com/Atsf6Cd.png" tvg-country="MQ",Identite Tele Caraibes
@@ -429,6 +425,8 @@ http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="IvoireChannel" tvg-name="Ivoire Channel" tvg-logo="https://i.imgur.com/gKbNqQv.png" tvg-country="CI",Ivoire Channel
 https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="JRTVJarviradio" tvg-name="JRTV Jarviradio" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" tvg-country="FI",JRTV Jarviradio
+https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="JalwaTV" tvg-name="Jalwa TV" tvg-logo="https://i.imgur.com/HWb5Iat.png" tvg-country="PK",Jalwa TV
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="JeddahRadio" tvg-name="Jeddah Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png" tvg-country="SA",Jeddah Radio
@@ -477,12 +475,14 @@ https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 https://6019dcac4147f.streamlock.net:9443/la98/Invosa/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaClave" tvg-name="La Clave" tvg-logo="https://cdn.m3u.cl/logo/1270_La_Clave.png" tvg-country="CL",La Clave
 https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaElegidaTelevision" tvg-name="La Elegida Television" tvg-logo="https://i.imgur.com/zdrbjDc.png" tvg-country="UY",La Elegida Television
+https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaFabulosaTV" tvg-name="La Fabulosa TV" tvg-logo="https://i.imgur.com/GjME5H0.png" tvg-country="PE",La Fabulosa TV
+https://eu1.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaGranjaTV" tvg-name="La Granja TV" tvg-logo="https://i.imgur.com/90luGab.png" tvg-country="CL",La Granja TV
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaMoradaRadioTV" tvg-name="La Morada Radio TV" tvg-logo="https://i.imgur.com/E3wDEX5.png" tvg-country="CO",La Morada Radio TV
 https://movil.ejeserver.com/live/lamoradatv.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaPerlaRadioTV" tvg-name="La Perla Radio TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/8wDMgmB.jpg" tvg-country="EC",La Perla Radio TV (720p) [Not 24/7]
-https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaTop1029" tvg-name="La Top 102.9" tvg-logo="https://i.imgur.com/ZqwLPag.jpg" tvg-country="HN",La Top 102.9
 https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LaTop1077" tvg-name="La Top 107.7" tvg-logo="https://i.imgur.com/vgHhh1W.jpg" tvg-country="HN",La Top 107.7
@@ -501,8 +501,6 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LittoralFMTV" tvg-name="Littoral FM TV" tvg-logo="https://i.imgur.com/DCZKAQ1.png" tvg-country="FR",Littoral FM TV
 https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Live99FM" tvg-name="Live99FM" tvg-logo="https://i.imgur.com/U43UrQT.png" tvg-country="BQ",Live99FM
-https://media.streambrothers.com:1936/8014/8014/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LoboTV" tvg-name="Lobo TV" tvg-logo="https://i.imgur.com/3fA50RJ.png" tvg-country="MX",Lobo TV
 https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="LookThoongTV" tvg-name="Look Thoong TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/eT7iE34.png" tvg-country="LA",Look Thoong TV (720p) [Not 24/7]
@@ -526,17 +524,17 @@ http://46.32.176.50/mcmtop/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MNM" tvg-name="MNM" tvg-logo="https://i.imgur.com/L4cD18H.png" tvg-country="BE",MNM
 https://live-radio-cf-vrt.akamaized.net/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVBiggestPop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-country="US",MTV Biggest Pop
-https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVBiggestPop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-country="US",MTV Biggest Pop
-https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVBiggestPop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-country="US",MTV Biggest Pop
 https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVBiggestPop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-country="US",MTV Biggest Pop
-https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVClassic" tvg-name="MTV Classic BR" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US",MTV Classic BR
-https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
+https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVBiggestPop" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-country="US",MTV Biggest Pop
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVClassic" tvg-name="MTV Classic BR" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US",MTV Classic BR
 https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVClassic" tvg-name="MTV Classic BR" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US",MTV Classic BR
+https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVClassic" tvg-name="MTV Classic BR" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US",MTV Classic BR
 https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVFlowLatino" tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" tvg-country="US",MTV Flow Latino
@@ -546,9 +544,9 @@ https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVLive" tvg-name="MTV Live" tvg-logo="https://i.imgur.com/3UByLqb.png" tvg-country="US",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVSpankinNew" tvg-name="MTV Spankin' New" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" tvg-country="US",MTV Spankin' New
-https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVSpankinNew" tvg-name="MTV Spankin' New" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" tvg-country="US",MTV Spankin' New
 https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MTVSpankinNew" tvg-name="MTV Spankin' New" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" tvg-country="US",MTV Spankin' New
+https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MadTV" tvg-name="Mad TV" tvg-logo="https://i.imgur.com/W3sGgWd.png" tvg-country="GR",Mad TV
 http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MadrasFMTV" tvg-name="Madras FM TV" tvg-logo="https://i.imgur.com/spGg1CZ.png" tvg-country="GP",Madras FM TV
@@ -556,9 +554,9 @@ https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MagentaMusik360" tvg-name="MagentaMusik 360" tvg-logo="https://i.imgur.com/R74gG7U.png" tvg-country="DE",MagentaMusik 360
 https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MagicTV" tvg-name="Magic TV (Bulgaria)" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-country="BG",Magic TV (Bulgaria)
-https://bss1.neterra.tv/magictv/magictv.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MagicTV" tvg-name="Magic TV (Bulgaria)" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-country="BG",Magic TV (Bulgaria)
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MagicTV" tvg-name="Magic TV (Bulgaria)" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-country="BG",Magic TV (Bulgaria)
+https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Maidan" tvg-name="Maidan" tvg-logo="https://i.imgur.com/C8CCjZK.png" tvg-country="RU",Maidan
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MaimonTVCanal3" tvg-name="Maimon TV Canal 3 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/twldaaC.png" tvg-country="DO",Maimon TV Canal 3 (720p) [Not 24/7]
@@ -595,8 +593,6 @@ http://190.60.41.52:25000/play/a051/index.m3u8
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MetaleitorTV" tvg-name="Metaleitor TV" tvg-logo="https://new.opencaster.com/uploads/logos/logo_14_1752798826.png" tvg-country="US",Metaleitor TV
 https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MetropoliMediosTV" tvg-name="Metropoli Medios TV" tvg-logo="https://i.imgur.com/yID5T2S.jpg" tvg-country="EC",Metropoli Medios TV
-https://eu1.servers10.com:8081/8214/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="MetropolitanadelCuzco" tvg-name="Metropolitana del Cuzco" tvg-logo="https://i.imgur.com/0B04qgM.png" tvg-country="PE",Metropolitana del Cuzco
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Mezzo" tvg-name="Mezzo" tvg-logo="https://i.imgur.com/auNdGeW.png" tvg-country="FR",Mezzo
@@ -767,8 +763,6 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="PatagoniaRadioTV" tvg-name="Patagonia Radio TV" tvg-logo="https://i.imgur.com/oFuWBZO.png" tvg-country="CL",Patagonia Radio TV
 https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Pauta" tvg-name="Pauta" tvg-logo="https://i.imgur.com/UAKLJAt.png" tvg-country="CL",Pauta
-https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="PeppersTV" tvg-name="Peppers TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png" tvg-country="IN",Peppers TV
 https://cdn.pishow.tv/ott/live/1383/master.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Pequeradio" tvg-name="Pequeradio" tvg-logo="https://i.imgur.com/BNqZwxS.png" tvg-country="ES",Pequeradio
@@ -805,6 +799,8 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 https://183.bozztv.com/ssh101/ssh101/pratteltvperu/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="PublicMusic" tvg-name="Public Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_MUSIC/images/LOGO_HD/image.png" tvg-country="IN",Public Music
 https://fta.ektv.in/live/240/master.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="PunjabiHits" tvg-name="Punjabi Hits" tvg-logo="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540" tvg-country="IN",Punjabi Hits
+https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="PunjabiMusicHD" tvg-name="Punjabi Music" tvg-logo="https://papaji.freetvindia.com/media/Punjabi_Music_HD.png" tvg-country="IN",Punjabi Music
 https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="QMusic" tvg-name="Q-Music" tvg-logo="https://i.imgur.com/VX5e9Xt.png" tvg-country="BE",Q-Music
@@ -841,6 +837,8 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/p
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="RTL1025Traffic" tvg-name="RTL 102.5 Traffic" tvg-logo="https://i.imgur.com/EBftMcB.png" tvg-country="IT",RTL 102.5 Traffic
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="RTVVida" tvg-name="RTV Vida" tvg-logo="https://i.imgur.com/EqUfEAh.png" tvg-country="ES",RTV Vida
+https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="RUTV" tvg-name="RU.TV" tvg-logo="https://i.imgur.com/Z7HUU7V.png" tvg-country="RU",RU.TV
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="RabehSaqer" tvg-name="Rabeh Saqer" tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png" tvg-country="SA",Rabeh Saqer
@@ -989,6 +987,8 @@ https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
 https://v1.tustreaming.cl/sabortv/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SalsaGordaTelevision" tvg-name="Salsa Gorda Television" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" tvg-country="CO",Salsa Gorda Television
 https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SalsaLatinaFM" tvg-name="Salsa Latina FM" tvg-logo="https://i.imgur.com/uDJPCju.png" tvg-country="CO",Salsa Latina FM
+https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SaltoBrasaMusic" tvg-name="Salto Brasa Music" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" tvg-country="NL",Salto Brasa Music
 https://salto-streams.nl/hls/sotv1.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SanaPlus" tvg-name="Sana Plus" tvg-logo="https://i.imgur.com/N6tKUZv.png" tvg-country="IN",Sana Plus
@@ -999,6 +999,8 @@ https://cdn.pishow.tv/ott/live/1143/master.m3u8
 https://fta.ektv.in/live/349/master.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SangeetMarathi" tvg-name="Sangeet Marathi" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_MARATHI/images/LOGO_HD/image.png" tvg-country="IN",Sangeet Marathi
 https://cdn.pishow.tv/ott/live/1229/master.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SanjuaneraTV" tvg-name="SanjuaneraTV" tvg-logo="https://i.imgur.com/QB3tz0d.png" tvg-country="PE",SanjuaneraTV
+https://live.obslivestream.com/sanjuanera/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="ScorchTV" tvg-name="Scorch TV" tvg-logo="https://i.imgur.com/CNszwj1.png" tvg-country="TT",Scorch TV
 https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="SensacionCosta" tvg-name="Sensacion Costa" tvg-logo="https://i.imgur.com/oYQoWAB.png" tvg-country="CL",Sensacion Costa
@@ -1123,20 +1125,14 @@ https://ssh101.bozztv.com/ssh101/rtvarberia4/playlist.m3u8
 https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVBozsikeHamburgHD" tvg-name="TV Bozsike Hamburg" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png" tvg-country="DE",TV Bozsike Hamburg
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVCidade" tvg-name="TV Cidade" tvg-logo="https://i.imgur.com/gmSu21X.jpg" tvg-country="CV",TV Cidade
-https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVDugaPlus" tvg-name="TV Duga+ (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/qZV3JW5.png" tvg-country="RS",TV Duga+ (720p) [Not 24/7]
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVPeruanisima" tvg-name="TV Peruanisima" tvg-logo="https://i.imgur.com/m50qAVY.png" tvg-country="PE",TV Peruanisima
-https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVRodina" tvg-name="TV Rodina" tvg-country="BG",TV Rodina
 https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVOMIX" tvg-name="TVOMIX" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png" tvg-country="ES",TVOMIX
 https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVSMusicNetwork" tvg-name="TVS Music Network" tvg-country="US",TVS Music Network
 https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TVUNO" tvg-name="TVUNO" tvg-logo="https://i.imgur.com/dht94P4.png" tvg-country="PE",TVUNO
-https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TZiK" tvg-name="TZiK [Not 24/7]" tvg-logo="https://i.imgur.com/TAagRkn.png" tvg-country="FR",TZiK [Not 24/7]
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TabbarHits" tvg-name="Tabbar Hits" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TABBAR_HITS/images/LOGO_HD/image.png" tvg-country="IN",Tabbar Hits
@@ -1218,11 +1214,11 @@ https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceChristmas" tvg-name="Trace Christmas" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png" tvg-country="FR",Trace Christmas
 https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceGospel" tvg-name="Trace Gospel" tvg-logo="https://i.imgur.com/X0UmU3K.png" tvg-country="FR",Trace Gospel
-https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
+https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceGospel" tvg-name="Trace Gospel" tvg-logo="https://i.imgur.com/X0UmU3K.png" tvg-country="FR",Trace Gospel
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceGospel" tvg-name="Trace Gospel" tvg-logo="https://i.imgur.com/X0UmU3K.png" tvg-country="FR",Trace Gospel
-https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
+https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceIvoire" tvg-name="Trace Ivoire" tvg-logo="https://i.imgur.com/W2l3rVx.png" tvg-country="FR",Trace Ivoire
 https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceJama" tvg-name="Trace Jama" tvg-logo="https://i.imgur.com/pthX34m.png" tvg-country="FR",Trace Jama
@@ -1248,15 +1244,15 @@ https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
-https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
-https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
 https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
+https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
 https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceUrban" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR",Trace Urban
-https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
+https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraceVanillaIslands" tvg-name="Trace Vanilla Islands" tvg-logo="https://i.imgur.com/ngF58fe.png" tvg-country="FR",Trace Vanilla Islands
 https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TraditionalTV" tvg-name="Traditional TV" tvg-logo="https://i.ibb.co/G5bNH48/Traditional-TV-HD.png" tvg-country="RO",Traditional TV
@@ -1275,8 +1271,6 @@ https://stream.d6-pro.com/Tunes6music/live/video.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="TurkmenOwazy" tvg-name="Turkmen Owazy (406p) [Not 24/7]" tvg-logo="https://i.imgur.com/Ap7l2jC.png" tvg-country="TM",Turkmen Owazy (406p) [Not 24/7]
 https://alpha.tv.online.tm/hls/ch005.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="UltimateTV" tvg-name="Ultimate TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/utvtamil.png" tvg-country="IN",Ultimate TV
-https://stream.ottlive.co.in/utvtamil/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="UrbanoTV" tvg-name="Urbano TV" tvg-logo="https://i.imgur.com/KVVU9PI.png" tvg-country="CR",Urbano TV
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VClassicTV" tvg-name="V Classic TV" tvg-logo="https://i.imgur.com/WIACJSy.png" tvg-country="CL",V Classic TV
@@ -1297,16 +1291,12 @@ http://45.163.139.42:8000/play/a03d/index.m3u8
 https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VallenatoInternacional" tvg-name="Vallenato Internacional (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/rVKroNW.png" tvg-country="US",Vallenato Internacional (720p) [Not 24/7]
 https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VantageBase" tvg-name="Vantage Base" tvg-logo="https://vantagetv.eu/vantage_base.png" tvg-country="EE",Vantage Base
-https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VantageClassic" tvg-name="Vantage Classic" tvg-logo="https://vantagetv.ee/vantage_classic.png" tvg-country="EE",Vantage Classic
 https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VantageDance" tvg-name="Vantage Dance" tvg-logo="https://vantagetv.ee/vantage_dance.png" tvg-country="EE",Vantage Dance
 https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VantageMusic" tvg-name="Vantage Music (1080p) [Geo-blocked]" tvg-logo="https://vantagetv.ee/vantage_music.png" tvg-country="EE",Vantage Music (1080p) [Geo-blocked]
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VantageRock" tvg-name="Vantage Rock (720p) [Geo-blocked]" tvg-logo="https://vantagetv.ee/vantage_rock.png" tvg-country="EE",Vantage Rock (720p) [Geo-blocked]
-https://hls.lulzy.eu/vrock_1080/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="VenusMedia" tvg-name="Venus Media" tvg-logo="https://i.imgur.com/XwmUbfp.png" tvg-country="PY",Venus Media
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="Verba" tvg-name="Verba (720p) [Geo-blocked]" tvg-logo="https://bridgemusic.ru/s/img/channels/verba-white.svg" tvg-country="RU",Verba (720p) [Geo-blocked]
@@ -1357,8 +1347,6 @@ https://www.woxtv.net/senal/woxtv.m3u8
 https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="WahPunjabi" tvg-name="Wah Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Wah_Punjabi.png" tvg-country="IN",Wah Punjabi
 https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="WavezFM" tvg-name="Wavez FM" tvg-logo="https://i.imgur.com/uyROZSS.png" tvg-country="AW",Wavez FM
-https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="X1027FM" tvg-name="X 102.7 FM" tvg-logo="https://i.imgur.com/28b810Y.png" tvg-country="AW",X 102.7 FM
 https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="XPTV1" tvg-name="XPTV1" tvg-logo="https://i.imgur.com/Ty7GkoN.png" tvg-country="ES",XPTV1
@@ -1373,6 +1361,8 @@ https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="YoMTV" tvg-name="Yo! MTV" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" tvg-country="US",Yo! MTV
 https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
+#EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="ZBMusic" tvg-name="ZB Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png" tvg-country="IN",ZB Music
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="ZICOTV" tvg-name="ZICO TV" tvg-logo="https://i.imgur.com/8wbTnNW.png" tvg-country="RS",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 group-title="海外·音乐戏曲" tvg-id="ZonaMusicTV" tvg-name="Zona Music TV" tvg-logo="https://i.imgur.com/TJ5l9iI.png" tvg-country="CR",Zona Music TV
