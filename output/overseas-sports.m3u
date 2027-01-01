@@ -2,7 +2,7 @@
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://i.imgur.com/ZzV6JQp.png" tvg-country="CN",CCTV-16
 https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://i.imgur.com/ZzV6JQp.png" tvg-country="CN",CCTV-16
-http://116.77.33.98:44330/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
+http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://i.imgur.com/ZzV6JQp.png" tvg-country="CN",CCTV-16
 http://173.208.212.130:8181/1080p/cctv16.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://i.imgur.com/ZzV6JQp.png" tvg-country="CN",CCTV-16
@@ -22,9 +22,9 @@ https://stream1.freetv.fun/cdd93308f8ffbb06fab05e75d7c91d7ec6d9c68d865738572b52b
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV5Plus" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" tvg-country="CN",CCTV-5+
 http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV5Plus" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" tvg-country="CN",CCTV-5+
-https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
+http://183.129.255.66:8480/hls/6/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV5Plus" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" tvg-country="CN",CCTV-5+
-http://116.77.33.98:44330/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
+https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV5Plus" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" tvg-country="CN",CCTV-5+
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 #EXTINF:-1 group-title="海外·体育" tvg-id="CCTV5Plus" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" tvg-country="CN",CCTV-5+
@@ -57,8 +57,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ASpor" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" tvg-country="TR",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="ASports" tvg-name="A Sports" tvg-logo="https://i.imgur.com/EVJuFRs.png" tvg-country="PK",A Sports
-https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ACCDigitalNetwork" tvg-name="ACC Digital Network" tvg-logo="https://i.imgur.com/V6Kaqha.png" tvg-country="US",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ACCNetwork" tvg-name="ACC Network" tvg-logo="https://i.imgur.com/TpCkbkT.png" tvg-country="US",ACC Network
@@ -71,6 +69,8 @@ https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ATGLive" tvg-name="ATG Live" tvg-logo="https://i.imgur.com/bPWFXkL.png" tvg-country="SE",ATG Live
 https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="AlIraqiaSport" tvg-name="Al Iraqia Sport" tvg-logo="https://i.imgur.com/DrrlxTO.png" tvg-country="IQ",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="AlfaSport" tvg-name="Alfa Sport (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/vhMPYIW.png" tvg-country="CY",Alfa Sport (1080p) [Not 24/7]
 https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
 #EXTINF:-1 group-title="海外·体育" tvg-id="AmericanNinjaWarrior" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" tvg-country="US",American Ninja Warrior
@@ -179,6 +179,8 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 http://38.187.7.252:8000/play/a03d/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="DSportsUruguayPremium" tvg-name="DSports Uruguay Premium" tvg-logo="https://i.imgur.com/d2ZVpVo.png" tvg-country="UY",DSports Uruguay Premium
 http://186.33.57.100:8000/play/a2o3/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="DTPlay" tvg-name="DT Play" tvg-logo="https://i.imgur.com/2nVIjho.png" tvg-country="BO",DT Play
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="DiemaSport" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG",Diema Sport
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport1" tvg-name="Digi Sport 1 (576i)" tvg-logo="https://i.imgur.com/5zMxDYq.png" tvg-country="RO",Digi Sport 1 (576i)
@@ -186,17 +188,19 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075
 #EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport1" tvg-name="Digi Sport 1 (576i)" tvg-logo="https://i.imgur.com/5zMxDYq.png" tvg-country="RO",Digi Sport 1 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
 #EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport2" tvg-name="Digi Sport 2 (576i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" tvg-country="RO",Digi Sport 2 (576i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
-#EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport2" tvg-name="Digi Sport 2 (576i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" tvg-country="RO",Digi Sport 2 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
-#EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport3" tvg-name="Digi Sport 3 (576i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" tvg-country="RO",Digi Sport 3 (576i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
+#EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport2" tvg-name="Digi Sport 2 (576i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" tvg-country="RO",Digi Sport 2 (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
 #EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport3" tvg-name="Digi Sport 3 (576i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" tvg-country="RO",Digi Sport 3 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+#EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport3" tvg-name="Digi Sport 3 (576i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" tvg-country="RO",Digi Sport 3 (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
 #EXTINF:-1 group-title="海外·体育" tvg-id="DigiSport4" tvg-name="Digi Sport 4 (1080i)" tvg-logo="https://i.imgur.com/Knj9I6f.png" tvg-country="RO",Digi Sport 4 (1080i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
 #EXTINF:-1 group-title="海外·体育" tvg-id="DraftKingsNetwork" tvg-name="DraftKings Network" tvg-logo="https://i.imgur.com/SFYhgrt.png" tvg-country="US",DraftKings Network
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="EDGEsport" tvg-name="EDGEsport" tvg-logo="https://i.imgur.com/bgQ6kz7.png" tvg-country="UK",EDGEsport
+https://tinyurl.com/EDGSASIA
 #EXTINF:-1 group-title="海外·体育" tvg-id="EQUtv" tvg-name="EQUtv" tvg-logo="https://i.imgur.com/qGwFGQ4.png" tvg-country="IT",EQUtv
 https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPN" tvg-name="ESPN (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="BR",ESPN (Brazil)
@@ -206,9 +210,9 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPN" tvg-name="ESPN (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="BR",ESPN (Brazil)
 http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://i.imgur.com/00tsvjE.png" tvg-country="US",ESPN 2
-http://23.237.104.27:8080/USA_ESPN2/index.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://i.imgur.com/00tsvjE.png" tvg-country="US",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://i.imgur.com/00tsvjE.png" tvg-country="US",ESPN 2
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPN2LatinAmerica" tvg-name="ESPN 2 Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" tvg-country="US",ESPN 2 Latin America Argentina
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPN2LatinAmerica" tvg-name="ESPN 2 Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" tvg-country="US",ESPN 2 Latin America Argentina
@@ -234,9 +238,9 @@ http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPNLatinAmerica" tvg-name="ESPN Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="US",ESPN Latin America Argentina
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPNLatinAmerica" tvg-name="ESPN Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="US",ESPN Latin America Argentina
-https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="ESPNLatinAmerica" tvg-name="ESPN Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="US",ESPN Latin America Argentina
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="ESPNLatinAmerica" tvg-name="ESPN Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="US",ESPN Latin America Argentina
+https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPNPremium" tvg-name="ESPN Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" tvg-country="AR",ESPN Premium
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="ESPN8TheOcho" tvg-name="ESPN8: The Ocho" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" tvg-country="US",ESPN8: The Ocho
@@ -254,41 +258,41 @@ https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+http://90.183.52.46:4000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
 http://213.91.179.28:8000/play/a05y
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
-https://s7.iptv-24.net/1439/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+https://s7.iptv-24.net/1439/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
 http://185.228.163.146:8000/play/a03z/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
 http://88.212.7.14/live/esp1_hun/index.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR",Eurosport 1
-http://89.44.231.73:7000/eurosport
+#EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
+http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
 http://213.91.179.28:8000/play/a04b
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
 https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+https://s7.iptv-24.net/1452/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
-https://s7.iptv-24.net/1452/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
 http://185.228.163.146:8000/play/a048/index.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
-http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-country="FR",Eurosport 2
 http://89.44.231.73:7000/eurosport2
 #EXTINF:-1 group-title="海外·体育" tvg-id="Eurosport4KCzechia" tvg-name="Eurosport 4K Czechia" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" tvg-country="CZ",Eurosport 4K Czechia
@@ -304,49 +308,51 @@ https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
-https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
-https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
-https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
-https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
-https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
+https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlus" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK",FIFA+
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FIFAPlusWomen" tvg-name="FIFA+ Women" tvg-logo="https://i.imgur.com/xy9ZxVO.png" tvg-country="UK",FIFA+ Women
 https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FONTV" tvg-name="FON TV" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" tvg-country="RU",FON TV
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8
+https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
-https://live.field59.com/kbsi/kbsi1/playlist.m3u8
+https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
 https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
+https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
+https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
 https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FOXCentral" tvg-name="FOX Central" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX Central
-http://186.33.57.100:8000/play/a2on/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
+https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FOX" tvg-name="FOX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX
+https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOXCentral" tvg-name="FOX Central" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX Central
 http://45.130.161.15:8000/play/a039/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOXCentral" tvg-name="FOX Central" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX Central
+http://186.33.57.100:8000/play/a2oo/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FOXCentral" tvg-name="FOX Central" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX Central
 http://186.33.57.100:8000/play/a2r5/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FOXCentral" tvg-name="FOX Central" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX",FOX Central
-http://186.33.57.100:8000/play/a2oo/index.m3u8
+http://186.33.57.100:8000/play/a2on/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FTFSports" tvg-name="FTF Sports" tvg-logo="https://i.imgur.com/yvUjOI3.png" tvg-country="US",FTF Sports
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FTV" tvg-name="FTV (Bolivia)" tvg-logo="https://i.imgur.com/YOr1Oac.png" tvg-country="BO",FTV (Bolivia)
@@ -368,9 +374,9 @@ https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL",FightBox
 http://194.213.121.1:4321/udp/228.0.0.229:1234
 #EXTINF:-1 group-title="海外·体育" tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL",FightBox
-https://webtvstream.bhtelecom.ba/fightbox.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL",FightBox
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL",FightBox
+https://webtvstream.bhtelecom.ba/fightbox.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL",FightBox
 http://205.237.104.26:8080/stream/356/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Fite" tvg-name="Fite" tvg-logo="https://i.imgur.com/4w95NZQ.png" tvg-country="US",Fite
@@ -395,8 +401,6 @@ http://185.121.1.163:8083/FootballHD/index.m3u8
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="GloryKickboxing" tvg-name="Glory Kickboxing Poland" tvg-logo="https://i.imgur.com/tS7Ub7i.png" tvg-country="US",Glory Kickboxing Poland
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="GolfChannel" tvg-name="Golf Channel (Czech Republic)" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-country="CZ",Golf Channel (Czech Republic)
-https://tvsen6.aynaott.com/golfchannel/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="GolfChannel" tvg-name="Golf Channel (Czech Republic)" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-country="CZ",Golf Channel (Czech Republic)
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="GolfChannelLatinAmerica" tvg-name="Golf Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png" tvg-country="US",Golf Channel Latin America
@@ -479,6 +483,8 @@ http://31.148.48.15/Match_Igra_HD/index.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="MatchStrana" tvg-name="Match! Strana" tvg-logo="https://i.imgur.com/X02s2UE.png" tvg-country="RU",Match! Strana
 http://31.148.48.15/Match_Strana/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="MatchUltra" tvg-name="Match! Ultra" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" tvg-country="RU",Match! Ultra
+http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="MaxSport1" tvg-name="Max Sport 1" tvg-logo="https://i.imgur.com/0ohnpql.png" tvg-country="BG",Max Sport 1
 http://213.91.179.28:8000/play/a0as
 #EXTINF:-1 group-title="海外·体育" tvg-id="MaxSport2" tvg-name="Max Sport 2" tvg-logo="https://i.imgur.com/33m1wPN.png" tvg-country="BG",Max Sport 2
@@ -525,8 +531,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="OlympicChannel" tvg-name="Olympic Channel (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/wPQVVtj.png" tvg-country="ES",Olympic Channel (1080p) [Geo-blocked]
 https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="OmanSportsTV" tvg-name="Oman Sports TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/1omi7p8.png" tvg-country="OM",Oman Sports TV (1080p) [Not 24/7]
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="One2" tvg-name="One 2" tvg-logo="https://i.imgur.com/JQLhYEs.png" tvg-country="IL",One 2
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="OneGolf" tvg-name="One Golf" tvg-logo="https://i.imgur.com/7JhaEW5.png" tvg-country="PK",One Golf
@@ -570,19 +574,19 @@ https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVHandbollLive" tvg-name="Pluto TV Handboll Live" tvg-logo="https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/colorLogoPNG_1762169254016.png" tvg-country="SE",Pluto TV Handboll Live
 https://jmp2.uk/plu-686faf533ffa5e0c912688e7.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSnooker900" tvg-name="Pluto TV Snooker 900 (Sweden)" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="SE",Pluto TV Snooker 900 (Sweden)
-https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSnooker900" tvg-name="Pluto TV Snooker 900 (Sweden)" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="SE",Pluto TV Snooker 900 (Sweden)
-https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSnooker900" tvg-name="Pluto TV Snooker 900 (Sweden)" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="SE",Pluto TV Snooker 900 (Sweden)
 https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSnooker900" tvg-name="Pluto TV Snooker 900 (Sweden)" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="SE",Pluto TV Snooker 900 (Sweden)
 https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSnooker900" tvg-name="Pluto TV Snooker 900 (Sweden)" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="SE",Pluto TV Snooker 900 (Sweden)
+https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSnooker900" tvg-name="Pluto TV Snooker 900 (Sweden)" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" tvg-country="SE",Pluto TV Snooker 900 (Sweden)
+https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSport" tvg-name="Pluto TV Sport (Germany)" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png" tvg-country="DE",Pluto TV Sport (Germany)
-https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
+https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSport" tvg-name="Pluto TV Sport (Germany)" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png" tvg-country="DE",Pluto TV Sport (Germany)
 https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSport" tvg-name="Pluto TV Sport (Germany)" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png" tvg-country="DE",Pluto TV Sport (Germany)
-https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PlutoTVSport" tvg-name="Pluto TV Sport (Germany)" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png" tvg-country="DE",Pluto TV Sport (Germany)
 https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="PokerGo" tvg-name="PokerGo" tvg-logo="https://i.imgur.com/1603HED.png" tvg-country="US",PokerGo
@@ -692,9 +696,9 @@ https://livesptfm.com/SPTFM/Live/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Sport1" tvg-name="Sport1 (Czech Republic)" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ",Sport1 (Czech Republic)
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Sport1" tvg-name="Sport1 (Czech Republic)" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ",Sport1 (Czech Republic)
-http://88.212.7.14/live/sport1_hun/index.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Sport1" tvg-name="Sport1 (Czech Republic)" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ",Sport1 (Czech Republic)
 http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="Sport1" tvg-name="Sport1 (Czech Republic)" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ",Sport1 (Czech Republic)
+http://88.212.7.14/live/sport1_hun/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Sport1" tvg-name="Sport1 (Czech Republic)" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ",Sport1 (Czech Republic)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Sport1" tvg-name="Sport1 (Czech Republic)" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ",Sport1 (Czech Republic)
@@ -715,8 +719,6 @@ https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8
 https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="SportitaliaSolocalcio" tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="IT",Sportitalia Solocalcio
 https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Sportivnyy" tvg-name="Sportivnyy" tvg-logo="https://i.imgur.com/ujS6mMo.png" tvg-country="RU",Sportivnyy
-https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="SportsFirstTV" tvg-name="Sports First TV" tvg-logo="https://i.imgur.com/Vxnwrjm.png" tvg-country="US",Sports First TV
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="SportsTelevision" tvg-name="Sports Television (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/HvFpGeH.png" tvg-country="KP",Sports Television (1080p) [Not 24/7]
@@ -734,9 +736,9 @@ http://103.175.73.12:8080/live/151/151_0.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="StartTriumf" tvg-name="Start Triumf" tvg-logo="https://i.imgur.com/L9jTieL.png" tvg-country="RU",Start Triumf
 https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="Strongman" tvg-name="Strongman" tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-country="US",Strongman
-https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Strongman" tvg-name="Strongman" tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-country="US",Strongman
 https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="Strongman" tvg-name="Strongman" tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-country="US",Strongman
+https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="StrongmanChampionsLeague" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" tvg-country="UK",Strongman Champions League
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="SuperTennis" tvg-name="SuperTennis" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" tvg-country="IT",SuperTennis
@@ -764,9 +766,9 @@ https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TNTSports" tvg-name="TNT Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" tvg-country="CL",TNT Sports
 http://205.235.6.29:8000/play/a0xa/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TNTSportsPremium" tvg-name="TNT Sports Premium ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="CL",TNT Sports Premium ArgentinaHD
-http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1 group-title="海外·体育" tvg-id="TNTSportsPremium" tvg-name="TNT Sports Premium ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="CL",TNT Sports Premium ArgentinaHD
 https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="TNTSportsPremium" tvg-name="TNT Sports Premium ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="CL",TNT Sports Premium ArgentinaHD
+http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 group-title="海外·体育" tvg-id="TRSport" tvg-name="TR Sport" tvg-logo="https://i.imgur.com/ELXmaqg.png" tvg-country="IT",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TRTSpor" tvg-name="TRT Spor (1440p) [Geo-blocked]" tvg-logo="https://i.imgur.com/6tv0zxh.png" tvg-country="TR",TRT Spor (1440p) [Geo-blocked]
@@ -818,15 +820,13 @@ https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TheCowboyChannelCanada" tvg-name="The Cowboy Channel Canada" tvg-logo="https://i.imgur.com/xwntWOP.png" tvg-country="CA",The Cowboy Channel Canada
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TigoSports" tvg-name="Tigo Sports (Bolivia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-country="BO",Tigo Sports (Bolivia)
-http://186.33.57.100:8000/play/a2r7/index.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="TigoSports" tvg-name="Tigo Sports (Bolivia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-country="BO",Tigo Sports (Bolivia)
 http://186.33.57.100:8000/play/a1az/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="TigoSports" tvg-name="Tigo Sports (Bolivia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-country="BO",Tigo Sports (Bolivia)
+http://186.33.57.100:8000/play/a2r7/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TigoSportsPlus" tvg-name="Tigo Sports+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-country="PY",Tigo Sports+
 https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TivibuSpor" tvg-name="Tivibu Spor" tvg-logo="https://i.imgur.com/qvrKQY3.png" tvg-country="TR",Tivibu Spor
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="TourSpotTV" tvg-name="Tour Spot TV (1280p) [Not 24/7]" tvg-logo="https://imgur.com/khj869k.png" tvg-country="DO",Tour Spot TV (1280p) [Not 24/7]
-https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TraceSportStars" tvg-name="Trace Sport Stars" tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-country="FR",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="TraceSportStars" tvg-name="Trace Sport Stars" tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-country="FR",Trace Sport Stars
@@ -849,12 +849,12 @@ https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="VitalDrive" tvg-name="Vital Drive" tvg-logo="https://i.imgur.com/XoR9zLh.png" tvg-country="RU",Vital Drive
 https://autopilot.catcast.tv/content/37909/index.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="Volleyball" tvg-name="Volleyball" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" tvg-country="RU",Volleyball
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WSport" tvg-name="W-Sport" tvg-logo="https://i.imgur.com/K4GDwMp.png" tvg-country="ZA",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WAPATV42" tvg-name="WAPA-TV 4.2 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/5WNBFmp.png" tvg-country="PR",WAPA-TV 4.2 (720p) [Not 24/7]
 https://wapa.hostless.app/WAPA-TV-4-2.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="Willow" tvg-name="Willow" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" tvg-country="US",Willow
-https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WillowSports" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" tvg-country="US",Willow Sports
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WinSports" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" tvg-country="CO",Win Sports
@@ -864,9 +864,9 @@ http://190.61.42.218:9000/play/a01s/index.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WorldPokerTour" tvg-name="World Poker Tour" tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-country="US",World Poker Tour
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
 #EXTINF:-1 group-title="海外·体育" tvg-id="WorldPokerTour" tvg-name="World Poker Tour" tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-country="US",World Poker Tour
-https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
-#EXTINF:-1 group-title="海外·体育" tvg-id="WorldPokerTour" tvg-name="World Poker Tour" tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-country="US",World Poker Tour
 https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
+#EXTINF:-1 group-title="海外·体育" tvg-id="WorldPokerTour" tvg-name="World Poker Tour" tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-country="US",World Poker Tour
+https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WorldPokerTour" tvg-name="World Poker Tour" tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-country="US",World Poker Tour
 https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8
 #EXTINF:-1 group-title="海外·体育" tvg-id="WorldofFreesports" tvg-name="World of Freesports" tvg-logo="https://i.imgur.com/lta5Mog.png" tvg-country="DE",World of Freesports
