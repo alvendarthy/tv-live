@@ -42,7 +42,7 @@ http://200.115.96.61:9090/play/a0l2/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalCongreso" tvg-name="Canal Congreso" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" tvg-country="CO",Canal Congreso
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalGov" tvg-name="Canal Gov" tvg-logo="https://i.imgur.com/rHPY0Yv.png" tvg-country="BR",Canal Gov
-http://45.177.114.115/TV_BRASIL_2/index.m3u8
+https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalParlamento" tvg-name="Canal Parlamento (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-country="ES",Canal Parlamento (360p) [Not 24/7]
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="CanalParlamentodelCongresodeJalisco" tvg-name="Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fLpkHfZ.png" tvg-country="MX",Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]
@@ -227,6 +227,8 @@ https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd
 http://80.79.6.221:25461/smash/public/23
 #EXTINF:-1 group-title="海外·政务" tvg-id="PascoTV" tvg-name="Pasco TV" tvg-logo="https://i.imgur.com/CM91sME.png" tvg-country="US",Pasco TV
 https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="PrivescEuTV" tvg-name="Privesc.Eu TV" tvg-logo="https://i.imgur.com/ukBacSn.png" tvg-country="MD",Privesc.Eu TV
+https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="RadaTV" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" tvg-country="UA",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="RockyHillChannel16" tvg-name="Rocky Hill Channel 16" tvg-logo="https://i.imgur.com/2ZDcH2L.png" tvg-country="US",Rocky Hill Channel 16
@@ -249,16 +251,8 @@ https://cdn.pishow.tv/ott/live/39/master.m3u8
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 group-title="海外·政务" tvg-id="SenatoTV" tvg-name="Senato TV" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-country="IT",Senato TV
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="TVAssembleiaCeara" tvg-name="TV Assembleia Ceara" tvg-logo="https://i.imgur.com/UPa1tjs.png" tvg-country="BR",TV Assembleia Ceara
-https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="TVAssembleiaPiaui" tvg-name="TV Assembleia Piaui" tvg-logo="https://i.imgur.com/eMguSjM.png" tvg-country="BR",TV Assembleia Piaui
-https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVCamara" tvg-name="TV Camara (Brazil)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-country="BR",TV Camara (Brazil)
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
-#EXTINF:-1 group-title="海外·政务" tvg-id="TVCamara" tvg-name="TV Camara (Brazil)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-country="BR",TV Camara (Brazil)
-https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="TVCamaraSalvador" tvg-name="TV Camara Salvador (288p) [Not 24/7]" tvg-logo="https://i.imgur.com/VEXEzSx.png" tvg-country="BR",TV Camara Salvador (288p) [Not 24/7]
-https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVLegislativa" tvg-name="TV Legislativa (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-country="EC",TV Legislativa (1080p) [Not 24/7]
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVNRSR" tvg-name="TV NRSR (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hsJsu3I.png" tvg-country="SK",TV NRSR (720p) [Not 24/7]
@@ -277,10 +271,14 @@ https://tv-live.tpchannel.org/live/tv.m3u8
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch4/video.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="ThePeninsulaChannel" tvg-name="The Peninsula Channel" tvg-logo="https://i.imgur.com/Ybp6YKD.png" tvg-country="US",The Peninsula Channel
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch5/video.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerActualiteitenkanaal" tvg-name="Tweede Kamer: Actualiteitenkanaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Actualiteitenkanaal (1080p) [Not 24/7]
-https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerAlettaJacobszaal" tvg-name="Tweede Kamer: Aletta Jacobszaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Aletta Jacobszaal (1080p) [Not 24/7]
 https://livestreaming.b67buv2.tweedekamer.nl/live/alettajacobszaal/index.m3u8?hd=1&keyframes=1&subtitles=live
+#EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerEnquetezaal" tvg-name="Tweede Kamer: Enquetezaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Enquetezaal (1080p) [Not 24/7]
+https://livestreaming.b67buv2.tweedekamer.nl/live/enquetezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
+#EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerPlenairezaal" tvg-name="Tweede Kamer: Plenaire zaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Plenaire zaal (1080p) [Not 24/7]
+https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
+#EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerSuzeGroenewegzaal" tvg-name="Tweede Kamer: Suze Groenewegzaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Suze Groenewegzaal (1080p) [Not 24/7]
+https://livestreaming.b67buv2.tweedekamer.nl/live/suzegroenewegzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerThorbeckezaal" tvg-name="Tweede Kamer: Thorbeckezaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Thorbeckezaal (1080p) [Not 24/7]
 https://livestreaming.b67buv2.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerTilanuskamer" tvg-name="Tweede Kamer: Tilanuskamer (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Tilanuskamer (1080p) [Not 24/7]
