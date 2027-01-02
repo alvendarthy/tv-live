@@ -100,9 +100,9 @@ https://video.oct.dc.gov/out/u/DCN.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="DumaTV" tvg-name="Duma TV" tvg-logo="https://i.imgur.com/JvlO3PU.png" tvg-country="RU",Duma TV
 http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
-https://streams.prd.commavservices.eu/live/ebs/index.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
 https://rpn.bozztv.com/ebstv/ebstv/index.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="EbS" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE",EbS
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="EbSPlus" tvg-name="EbS+" tvg-logo="https://i.imgur.com/7V012zQ.png" tvg-country="BE",EbS+
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="FernandinaBeachChannel" tvg-name="Fernandina Beach Channel (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/9UfyekJ.png" tvg-country="US",Fernandina Beach Channel (720p) [Not 24/7]
@@ -183,8 +183,6 @@ https://reflect-npa.cablecast.tv/live-8/live/live.m3u8
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="NatickGovernmentChannel" tvg-name="Natick Government Channel" tvg-logo="https://i.imgur.com/eA2WSXa.png" tvg-country="US",Natick Government Channel
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="NationalAssemblyTV" tvg-name="National Assembly TV" tvg-logo="https://i.imgur.com/UKdB8vD.png" tvg-country="KR",National Assembly TV
-https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/kr/natv.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="OireachtasTV" tvg-name="Oireachtas TV" tvg-logo="https://i.imgur.com/aC4fsCI.png" tvg-country="IE",Oireachtas TV
 https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="OireachtasTVCommitteeRoom1" tvg-name="Oireachtas TV Committee Room 1" tvg-logo="https://i.imgur.com/JLYqKC0.jpg" tvg-country="IE",Oireachtas TV Committee Room 1
@@ -220,9 +218,9 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/psl/G0262_003/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="Parlamentsfernsehen1" tvg-name="Parlamentsfernsehen 1 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-country="DE",Parlamentsfernsehen 1 (1080p) [Not 24/7]
 https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="ParliamentTV" tvg-name="Parliament TV (Mongolia)" tvg-logo="https://i.imgur.com/OD7YKuz.jpeg" tvg-country="MN",Parliament TV (Mongolia)
-https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd
-#EXTINF:-1 group-title="海外·政务" tvg-id="ParliamentTV" tvg-name="Parliament TV (Mongolia)" tvg-logo="https://i.imgur.com/OD7YKuz.jpeg" tvg-country="MN",Parliament TV (Mongolia)
 https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="ParliamentTV" tvg-name="Parliament TV (Mongolia)" tvg-logo="https://i.imgur.com/OD7YKuz.jpeg" tvg-country="MN",Parliament TV (Mongolia)
+https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd
 #EXTINF:-1 group-title="海外·政务" tvg-id="ParliamentofMalta" tvg-name="Parliament of Malta [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/53/Logo_of_the_Parliament_of_Malta.png" tvg-country="MT",Parliament of Malta [Geo-blocked]
 http://80.79.6.221:25461/smash/public/23
 #EXTINF:-1 group-title="海外·政务" tvg-id="PascoTV" tvg-name="Pasco TV" tvg-logo="https://i.imgur.com/CM91sME.png" tvg-country="US",Pasco TV
@@ -253,6 +251,8 @@ https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVCamara" tvg-name="TV Camara (Brazil)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-country="BR",TV Camara (Brazil)
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
+#EXTINF:-1 group-title="海外·政务" tvg-id="TVCamara" tvg-name="TV Camara (Brazil)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-country="BR",TV Camara (Brazil)
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVLegislativa" tvg-name="TV Legislativa (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-country="EC",TV Legislativa (1080p) [Not 24/7]
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="TVNRSR" tvg-name="TV NRSR (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hsJsu3I.png" tvg-country="SK",TV NRSR (720p) [Not 24/7]
@@ -271,10 +271,10 @@ https://tv-live.tpchannel.org/live/tv.m3u8
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch4/video.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="ThePeninsulaChannel" tvg-name="The Peninsula Channel" tvg-logo="https://i.imgur.com/Ybp6YKD.png" tvg-country="US",The Peninsula Channel
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch5/video.m3u8
-#EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerAlettaJacobszaal" tvg-name="Tweede Kamer: Aletta Jacobszaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Aletta Jacobszaal (1080p) [Not 24/7]
-https://livestreaming.b67buv2.tweedekamer.nl/live/alettajacobszaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerTilanuskamer" tvg-name="Tweede Kamer: Tilanuskamer (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Tilanuskamer (1080p) [Not 24/7]
 https://livestream.tweedekamer.nl/live/tilanuskamer/73/prog_index.m3u8
+#EXTINF:-1 group-title="海外·政务" tvg-id="TweedeKamerWttewaallvanStoetwegenzaal" tvg-name="Tweede Kamer: Wttewaall van Stoetwegenzaal (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/X9fezZ8.png" tvg-country="NL",Tweede Kamer: Wttewaall van Stoetwegenzaal (1080p) [Not 24/7]
+https://livestreaming.b67buv2.tweedekamer.nl/live/wttewaallvanstoetwegenzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 group-title="海外·政务" tvg-id="YouDotGov" tvg-name="YouDotGov" tvg-logo="https://i.imgur.com/4Mc7baR.png" tvg-country="US",YouDotGov
 https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 group-title="海外·政务" tvg-id="YumaChannel72" tvg-name="Yuma Channel 72" tvg-logo="https://i.imgur.com/QsFBCWv.png" tvg-country="US",Yuma Channel 72
